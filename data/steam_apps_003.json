@@ -1,5 +1,9 @@
 [
     {
+        "appid": 1955230,
+        "name": "Penny’s Big Breakaway"
+    },
+    {
         "appid": 1955260,
         "name": "Nightmare Rooms VR"
     },
@@ -22150,6 +22154,10 @@
     {
         "appid": 2079610,
         "name": "Wand Out - A 3D Magical Gay Novel"
+    },
+    {
+        "appid": 2079620,
+        "name": "The Chronicles of Myrtana: Archolos — Hardcore Mode"
     },
     {
         "appid": 2079640,
@@ -83916,6 +83924,10 @@
         "name": "Figure Workshop"
     },
     {
+        "appid": 2359740,
+        "name": "Adults Only"
+    },
+    {
         "appid": 2359760,
         "name": "Wild Legion"
     },
@@ -120166,6 +120178,10 @@
     {
         "appid": 2528520,
         "name": "Jank Cube VR"
+    },
+    {
+        "appid": 2528540,
+        "name": "No te duermas en el Metro"
     },
     {
         "appid": 2528580,
@@ -199982,21 +199998,5 @@
     {
         "appid": 2929070,
         "name": "我在异界攒功德"
-    },
-    {
-        "appid": 2929080,
-        "name": "Antiyoy"
-    },
-    {
-        "appid": 2929110,
-        "name": "HOYO"
-    },
-    {
-        "appid": 2929120,
-        "name": "따님은 제가 데리고 있습니다"
-    },
-    {
-        "appid": 2929130,
-        "name": "Bloodwood Dungeon"
     }
 ]
