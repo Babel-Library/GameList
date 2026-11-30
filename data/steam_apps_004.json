@@ -1,5 +1,13 @@
 [
     {
+        "appid": 2929060,
+        "name": "Wild West Blast"
+    },
+    {
+        "appid": 2929070,
+        "name": "我在异界攒功德"
+    },
+    {
         "appid": 2929080,
         "name": "Antiyoy"
     },
@@ -6654,6 +6662,10 @@
     {
         "appid": 2961340,
         "name": "Secret Psychology"
+    },
+    {
+        "appid": 2961350,
+        "name": "Bladder Brigade"
     },
     {
         "appid": 2961360,
@@ -50708,6 +50720,10 @@
         "name": "Cherry Jump"
     },
     {
+        "appid": 3182410,
+        "name": "Space Cat Forever"
+    },
+    {
         "appid": 3182420,
         "name": "Isle of Birds"
     },
@@ -68358,6 +68374,10 @@
     {
         "appid": 3276980,
         "name": "Night shift: Warehouse"
+    },
+    {
+        "appid": 3276990,
+        "name": "Shelved: Supermarket Tidy Up!"
     },
     {
         "appid": 3277010,
@@ -89277,7 +89297,7 @@
     },
     {
         "appid": 3380320,
-        "name": "Non-Euclidean Minesweeper"
+        "name": "Minesweeper Ω"
     },
     {
         "appid": 3380330,
@@ -100641,7 +100661,7 @@
     },
     {
         "appid": 3437190,
-        "name": "Always With You: Meow & Mystery"
+        "name": "Always With You"
     },
     {
         "appid": 3437200,
@@ -119842,10 +119862,6 @@
     {
         "appid": 3543160,
         "name": "Sakura Arms ~Radiant Duels~ Characters \"Another\" Form"
-    },
-    {
-        "appid": 3543170,
-        "name": "Animal   Match"
     },
     {
         "appid": 3543180,
@@ -143405,7 +143421,7 @@
     },
     {
         "appid": 3662070,
-        "name": "AIVX PUSH"
+        "name": "AVXX PUSH"
     },
     {
         "appid": 3662120,
@@ -158770,6 +158786,10 @@
     {
         "appid": 3743690,
         "name": "Fatal Gaming"
+    },
+    {
+        "appid": 3743700,
+        "name": "Whisp Woods"
     },
     {
         "appid": 3743730,
@@ -185896,6 +185916,10 @@
         "name": "HEGGO"
     },
     {
+        "appid": 3885250,
+        "name": "Million Coins"
+    },
+    {
         "appid": 3885270,
         "name": "Naemo"
     },
@@ -199974,29 +199998,5 @@
     {
         "appid": 3954950,
         "name": "Backrooms: Rogue 0"
-    },
-    {
-        "appid": 3954970,
-        "name": "Untold Memories: Potter's Field"
-    },
-    {
-        "appid": 3954980,
-        "name": "Red Revolter"
-    },
-    {
-        "appid": 3954990,
-        "name": "S.A.N.D.Y. - Beach Cleaner"
-    },
-    {
-        "appid": 3955000,
-        "name": "Mars Training Camp"
-    },
-    {
-        "appid": 3955010,
-        "name": "Love Letter to a Vampyr"
-    },
-    {
-        "appid": 3955030,
-        "name": "Nonogram Piggy Valley"
     }
 ]
