@@ -1,5 +1,13 @@
 [
     {
+        "appid": 1955200,
+        "name": "Gate Builders"
+    },
+    {
+        "appid": 1955230,
+        "name": "Penny’s Big Breakaway"
+    },
+    {
         "appid": 1955260,
         "name": "Nightmare Rooms VR"
     },
@@ -3702,10 +3710,6 @@
     {
         "appid": 1970360,
         "name": "Model Builder: Expansion Pack no.1"
-    },
-    {
-        "appid": 1970400,
-        "name": "Master of War: Rule of Power"
     },
     {
         "appid": 1970440,
@@ -50872,10 +50876,6 @@
         "name": "LustyVerse: ShackBang"
     },
     {
-        "appid": 2208680,
-        "name": "Señorita Chupacabra"
-    },
-    {
         "appid": 2208701,
         "name": "Sherlock Holmes The Awakened - The Whispered Dreams Side Quest Pack"
     },
@@ -82868,10 +82868,6 @@
         "name": "天穹下的格林"
     },
     {
-        "appid": 2354760,
-        "name": "No Friends"
-    },
-    {
         "appid": 2354770,
         "name": "Oni Onsen"
     },
@@ -104222,10 +104218,6 @@
     {
         "appid": 2448000,
         "name": "Frog King"
-    },
-    {
-        "appid": 2448010,
-        "name": "Prison Architect 2 - Warden's Edition Upgrade"
     },
     {
         "appid": 2448020,
@@ -136561,7 +136553,7 @@
     },
     {
         "appid": 2613480,
-        "name": "LAN Party"
+        "name": "LAN Party "
     },
     {
         "appid": 2613490,
@@ -140074,6 +140066,10 @@
     {
         "appid": 2631630,
         "name": "Eroblast: Waifu Dating Sim"
+    },
+    {
+        "appid": 2631640,
+        "name": "Rollercoaster Survivors"
     },
     {
         "appid": 2631650,
@@ -143602,10 +143598,6 @@
     {
         "appid": 2649360,
         "name": "Boti: Byteland Overclocked - Click or Treat DLC"
-    },
-    {
-        "appid": 2649380,
-        "name": "Only Up Samarkand"
     },
     {
         "appid": 2649400,
@@ -165340,6 +165332,10 @@
         "name": "Survivaluck"
     },
     {
+        "appid": 2754450,
+        "name": "Stay Alive"
+    },
+    {
         "appid": 2754480,
         "name": "Exitus"
     },
@@ -165970,6 +165966,10 @@
     {
         "appid": 2757950,
         "name": "Project Cradle"
+    },
+    {
+        "appid": 2757970,
+        "name": "Lionheart: Dark Moon"
     },
     {
         "appid": 2757980,
@@ -172280,6 +172280,10 @@
         "name": "风流人生"
     },
     {
+        "appid": 2789010,
+        "name": "In Ruins"
+    },
+    {
         "appid": 2789020,
         "name": "Hibernaculum"
     },
@@ -177258,10 +177262,6 @@
     {
         "appid": 2814910,
         "name": "The Aquarium does not dance"
-    },
-    {
-        "appid": 2814920,
-        "name": "Blood Banner"
     },
     {
         "appid": 2814930,
@@ -186746,6 +186746,10 @@
     {
         "appid": 2861780,
         "name": "Liquidum - Secrets of the Deep"
+    },
+    {
+        "appid": 2861800,
+        "name": "Liquidum - Pandora's Box"
     },
     {
         "appid": 2861860,
@@ -199994,9 +199998,5 @@
     {
         "appid": 2929040,
         "name": "Fleetbreakers"
-    },
-    {
-        "appid": 2929050,
-        "name": "Feed My Raptor VR"
     }
 ]

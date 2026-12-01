@@ -1,5 +1,9 @@
 [
     {
+        "appid": 2929050,
+        "name": "Feed My Raptor VR"
+    },
+    {
         "appid": 2929060,
         "name": "Wild West Blast"
     },
@@ -12102,6 +12106,10 @@
     {
         "appid": 2988580,
         "name": "Yakuza 0 Director's Cut"
+    },
+    {
+        "appid": 2988610,
+        "name": "Boop n Burn"
     },
     {
         "appid": 2988620,
@@ -29205,7 +29213,7 @@
     },
     {
         "appid": 3074570,
-        "name": "Keena The Voidslayer"
+        "name": "Keena the VoidSlayer"
     },
     {
         "appid": 3074590,
@@ -67520,6 +67528,10 @@
         "name": "Swingularity"
     },
     {
+        "appid": 3272470,
+        "name": "Uh Oh Tornado!"
+    },
+    {
         "appid": 3272510,
         "name": "Eyes of Rain"
     },
@@ -82472,6 +82484,10 @@
         "name": "UltFoot: Football Manager"
     },
     {
+        "appid": 3347360,
+        "name": "\"Dr.\" Rob Grave's Bodybuilding Bash: The Video Game"
+    },
+    {
         "appid": 3347370,
         "name": "Morrigan's Isle"
     },
@@ -95244,6 +95260,10 @@
         "name": "Hentai Senpai: Goth Feet"
     },
     {
+        "appid": 3409380,
+        "name": "Till Journal's End"
+    },
+    {
         "appid": 3409390,
         "name": "Zen Beauty"
     },
@@ -100245,7 +100265,7 @@
     },
     {
         "appid": 3435400,
-        "name": "The End of Infinity Return"
+        "name": "Eternal Cocoon 3: The End of Infinity Return"
     },
     {
         "appid": 3435420,
@@ -103020,6 +103040,10 @@
         "name": "Altar"
     },
     {
+        "appid": 3448330,
+        "name": "HOLY WRIT"
+    },
+    {
         "appid": 3448340,
         "name": "Danger Horizon"
     },
@@ -104414,6 +104438,10 @@
     {
         "appid": 3455330,
         "name": "科技素"
+    },
+    {
+        "appid": 3455340,
+        "name": "アスターコード／ASTERCORD"
     },
     {
         "appid": 3455380,
@@ -106404,10 +106432,6 @@
         "name": "Behind The Backrooms : Lost Levels"
     },
     {
-        "appid": 3465390,
-        "name": "Only Up ！！！The King of Spring Stilts"
-    },
-    {
         "appid": 3465440,
         "name": "CitaDrill"
     },
@@ -106542,6 +106566,10 @@
     {
         "appid": 3466240,
         "name": "Valkyrie Iteration: Mecha Pilot Raising Pocket Simulator"
+    },
+    {
+        "appid": 3466250,
+        "name": "Kings Of Gold"
     },
     {
         "appid": 3466260,
@@ -115120,6 +115148,10 @@
         "name": "Mini Racer Car Shop Simulator - Prologue"
     },
     {
+        "appid": 3514420,
+        "name": "The Demon Lord Needs Parts"
+    },
+    {
         "appid": 3514440,
         "name": "No Time For Pants"
     },
@@ -119382,10 +119414,6 @@
     {
         "appid": 3540710,
         "name": "Deskie"
-    },
-    {
-        "appid": 3540720,
-        "name": "Dopdop Online"
     },
     {
         "appid": 3540740,
@@ -143240,6 +143268,10 @@
         "name": "Fantasy Grounds - Rappan Athuk"
     },
     {
+        "appid": 3660780,
+        "name": "Running Goo"
+    },
+    {
         "appid": 3660790,
         "name": "Sad Virus Foodland"
     },
@@ -150534,10 +150566,6 @@
     {
         "appid": 3698640,
         "name": "Chronicles from the Abyss"
-    },
-    {
-        "appid": 3698670,
-        "name": "My Name Is..."
     },
     {
         "appid": 3698680,
@@ -165948,6 +165976,10 @@
         "name": "Angel Legion-DLC Rebellious Spirit"
     },
     {
+        "appid": 3785890,
+        "name": "无暇赴死"
+    },
+    {
         "appid": 3785910,
         "name": "Bicycle Mechanic Simulator BMS"
     },
@@ -166566,6 +166598,10 @@
     {
         "appid": 3788650,
         "name": "Rosie Planet"
+    },
+    {
+        "appid": 3788710,
+        "name": "Omenbound"
     },
     {
         "appid": 3788720,
@@ -194496,10 +194532,6 @@
         "name": "Mini PacRunner"
     },
     {
-        "appid": 3928850,
-        "name": "Sweet Madeline"
-    },
-    {
         "appid": 3928860,
         "name": "疑影之间Shadows of Allegation"
     },
@@ -199966,37 +199998,5 @@
     {
         "appid": 3954740,
         "name": "Mandragora: Whispers of the Witch Tree - Digital Deluxe Upgrade"
-    },
-    {
-        "appid": 3954780,
-        "name": "Arrowburst"
-    },
-    {
-        "appid": 3954800,
-        "name": "Campfire Harmony"
-    },
-    {
-        "appid": 3954820,
-        "name": "Omicrox"
-    },
-    {
-        "appid": 3954850,
-        "name": "Prescribe and Pray"
-    },
-    {
-        "appid": 3954920,
-        "name": "Saving Songburg™"
-    },
-    {
-        "appid": 3954930,
-        "name": "10 calls"
-    },
-    {
-        "appid": 3954940,
-        "name": "Ironsphere"
-    },
-    {
-        "appid": 3954950,
-        "name": "Backrooms: Rogue 0"
     }
 ]

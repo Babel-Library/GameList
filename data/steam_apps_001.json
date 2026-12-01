@@ -828,6 +828,10 @@
         "name": "Stubbs the Zombie in Rebel Without a Pulse"
     },
     {
+        "appid": 7830,
+        "name": "Men of War™"
+    },
+    {
         "appid": 7840,
         "name": "Death Track®: Resurrection"
     },
@@ -1198,6 +1202,10 @@
     {
         "appid": 11450,
         "name": "Overlord™"
+    },
+    {
+        "appid": 11480,
+        "name": "Soldiers: Heroes of World War II - Enhanced Edition"
     },
     {
         "appid": 11550,
@@ -18468,6 +18476,10 @@
         "name": "El Matador"
     },
     {
+        "appid": 289300,
+        "name": "Faces of War"
+    },
+    {
         "appid": 289320,
         "name": "Fairy Tale About Father Frost, Ivan and Nastya"
     },
@@ -28785,7 +28797,7 @@
     },
     {
         "appid": 341110,
-        "name": "Unraveled: Tale of the Shipbreaker's Daughter"
+        "name": "I Was Born Something"
     },
     {
         "appid": 341120,
@@ -72813,7 +72825,7 @@
     },
     {
         "appid": 549100,
-        "name": "GravNewton"
+        "name": "Gravnewton"
     },
     {
         "appid": 549110,
@@ -143008,10 +143020,6 @@
         "name": "Beat Stickman: Infinity Clones"
     },
     {
-        "appid": 866020,
-        "name": "Growtopia"
-    },
-    {
         "appid": 866040,
         "name": "kicker"
     },
@@ -192168,6 +192176,10 @@
         "name": "Wally and the FANTASTIC PREDATORS"
     },
     {
+        "appid": 1077460,
+        "name": "Cyber Maze Phantom Blaster"
+    },
+    {
         "appid": 1077470,
         "name": "Syntherapy"
     },
@@ -199986,17 +199998,5 @@
     {
         "appid": 1109565,
         "name": "RPG Maker MV - Samurai Force 8bit Tracks Vol.1"
-    },
-    {
-        "appid": 1109570,
-        "name": "《文字遊戲》"
-    },
-    {
-        "appid": 1109630,
-        "name": "コイカツ！ / Koikatsu Party VR"
-    },
-    {
-        "appid": 1109650,
-        "name": "Hentai Girls Mosaic"
     }
 ]
