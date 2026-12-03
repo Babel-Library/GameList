@@ -45360,6 +45360,10 @@
         "name": "Vectromirror 0™"
     },
     {
+        "appid": 1296570,
+        "name": "Social Scape"
+    },
+    {
         "appid": 1296580,
         "name": "Finger Guessing King"
     },
@@ -68505,7 +68509,7 @@
     },
     {
         "appid": 1404520,
-        "name": "Death Blonde"
+        "name": "Junkernauts"
     },
     {
         "appid": 1404530,
@@ -104801,7 +104805,7 @@
     },
     {
         "appid": 1564240,
-        "name": "Gob"
+        "name": "Gob (2021)"
     },
     {
         "appid": 1564280,
@@ -129162,6 +129166,10 @@
     {
         "appid": 1673310,
         "name": "If The Dream Of Star"
+    },
+    {
+        "appid": 1673320,
+        "name": "Survivor"
     },
     {
         "appid": 1673360,
@@ -154220,6 +154228,10 @@
         "name": "Little Red Rocket Ship"
     },
     {
+        "appid": 1757270,
+        "name": "Offlands"
+    },
+    {
         "appid": 1757300,
         "name": "Jump Space"
     },
@@ -156546,10 +156558,6 @@
     {
         "appid": 1769280,
         "name": "LTO Arcade"
-    },
-    {
-        "appid": 1769310,
-        "name": "Mmo Game Maker"
     },
     {
         "appid": 1769320,
@@ -169666,6 +169674,10 @@
     {
         "appid": 1821980,
         "name": "Последний рассвет"
+    },
+    {
+        "appid": 1822000,
+        "name": "2D6 Golf by Armaan Khan"
     },
     {
         "appid": 1822010,
@@ -199986,17 +199998,5 @@
     {
         "appid": 1955110,
         "name": "Star Stuff"
-    },
-    {
-        "appid": 1955120,
-        "name": "Nemire"
-    },
-    {
-        "appid": 1955150,
-        "name": "Lux Ex: Cyber Initiation"
-    },
-    {
-        "appid": 1955160,
-        "name": "MEARTH"
     }
 ]

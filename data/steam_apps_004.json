@@ -1,5 +1,17 @@
 [
     {
+        "appid": 2929010,
+        "name": "Nippon Island: The Flight"
+    },
+    {
+        "appid": 2929020,
+        "name": "A Twisted Place"
+    },
+    {
+        "appid": 2929040,
+        "name": "Fleetbreakers"
+    },
+    {
         "appid": 2929050,
         "name": "Feed My Raptor VR"
     },
@@ -48436,6 +48448,10 @@
         "name": "Ghosts of Tabor - Creator Charms Pack"
     },
     {
+        "appid": 3170240,
+        "name": "Beltane"
+    },
+    {
         "appid": 3170250,
         "name": "Running Wizard"
     },
@@ -66241,7 +66257,7 @@
     },
     {
         "appid": 3265000,
-        "name": "Death City"
+        "name": "Eternal Cocoon 2: Death City"
     },
     {
         "appid": 3265020,
@@ -70644,14 +70660,6 @@
         "name": "Jolly's Park"
     },
     {
-        "appid": 3289620,
-        "name": "Monster Hunter Wilds - Character Edit Voucher: Three-Voucher Pack"
-    },
-    {
-        "appid": 3289630,
-        "name": "Monster Hunter Wilds - Character Edit Voucher: Single Voucher (Free Trial Version)"
-    },
-    {
         "appid": 3289640,
         "name": "Monster Hunter Wilds - Alma Outfit: Spring Blossom Kimono"
     },
@@ -71786,6 +71794,10 @@
     {
         "appid": 3295060,
         "name": "Pick My Heart: Chapter 2 - Zeus's Secrets"
+    },
+    {
+        "appid": 3295070,
+        "name": "Fading Hope - Gas Station"
     },
     {
         "appid": 3295110,
@@ -80256,18 +80268,6 @@
         "name": "DOORMS"
     },
     {
-        "appid": 3336850,
-        "name": "Monster Hunter Wilds - Palico Edit Voucher: Three-Voucher Pack"
-    },
-    {
-        "appid": 3336860,
-        "name": "Monster Hunter Wilds - Palico Edit Voucher: Single Voucher (Free Trial Version)"
-    },
-    {
-        "appid": 3336890,
-        "name": "Monster Hunter Wilds - Character & Palico Edit Voucher: Three-Voucher Pack"
-    },
-    {
         "appid": 3336910,
         "name": "Monster Hunter Wilds - Pendant: Felyne Mint Chocolate"
     },
@@ -83754,6 +83754,10 @@
     {
         "appid": 3353450,
         "name": "Rev. NOiR"
+    },
+    {
+        "appid": 3353460,
+        "name": "Nancy Drew: #29 The Silent Spy Strategy Guide"
     },
     {
         "appid": 3353470,
@@ -100882,6 +100886,10 @@
     {
         "appid": 3438430,
         "name": "Quodan: Treachery on the Arheid"
+    },
+    {
+        "appid": 3438450,
+        "name": "Wurloks"
     },
     {
         "appid": 3438460,
@@ -118898,6 +118906,10 @@
     {
         "appid": 3537650,
         "name": "天降神兵(Soldiers from the sky)"
+    },
+    {
+        "appid": 3537670,
+        "name": "Just Spell It!"
     },
     {
         "appid": 3537680,
@@ -143145,7 +143157,7 @@
     },
     {
         "appid": 3660160,
-        "name": "To Shake, or Not to Shake"
+        "name": "To Shake, or Not to Shake: A Bartender Mystery"
     },
     {
         "appid": 3660210,
@@ -149550,6 +149562,10 @@
     {
         "appid": 3693060,
         "name": "Galacia Auto Card"
+    },
+    {
+        "appid": 3693100,
+        "name": "牧宗图"
     },
     {
         "appid": 3693140,
@@ -159528,6 +159544,10 @@
         "name": "Monster Hunter Wilds - Gesture: Tea Time"
     },
     {
+        "appid": 3747870,
+        "name": "Monster Hunter Wilds - Pendant: ICHIRAN FELYNE・BLACK"
+    },
+    {
         "appid": 3747880,
         "name": "Void : EMMA | 空：艾玛"
     },
@@ -159638,10 +159658,6 @@
     {
         "appid": 3748520,
         "name": "SPRAWL zero"
-    },
-    {
-        "appid": 3748540,
-        "name": "Cronos: The New Dawn - Deluxe Edition Upgrade"
     },
     {
         "appid": 3748590,
@@ -163010,6 +163026,10 @@
     {
         "appid": 3767530,
         "name": "Monster Hunter Wilds - Pendant: Green Poltercat"
+    },
+    {
+        "appid": 3767540,
+        "name": "Monster Hunter Wilds - Pendant: ICHIRAN FELYNE・RED"
     },
     {
         "appid": 3767550,
@@ -167254,6 +167274,10 @@
     {
         "appid": 3792240,
         "name": "MY HERO ACADEMIA: All’s Justice - Playable Character Izuku Midoriya Overlay Full Style"
+    },
+    {
+        "appid": 3792250,
+        "name": "MY HERO ACADEMIA: All’s Justice - Playable Character Nezu"
     },
     {
         "appid": 3792270,
@@ -176905,7 +176929,7 @@
     },
     {
         "appid": 3842360,
-        "name": "VALKYRA: Red Meridian"
+        "name": "ASHFORD"
     },
     {
         "appid": 3842370,
@@ -199974,29 +199998,5 @@
     {
         "appid": 3954610,
         "name": "Madman's Dice"
-    },
-    {
-        "appid": 3954630,
-        "name": "谍影：余烬"
-    },
-    {
-        "appid": 3954650,
-        "name": "Sugardew Island - Easter Costume"
-    },
-    {
-        "appid": 3954660,
-        "name": "Sugardew Island - Christmas Costume"
-    },
-    {
-        "appid": 3954670,
-        "name": "Sugardew Island - Vintage Farmer Outfit"
-    },
-    {
-        "appid": 3954680,
-        "name": "Sugardew Island - Halloween Costume"
-    },
-    {
-        "appid": 3954740,
-        "name": "Mandragora: Whispers of the Witch Tree - Digital Deluxe Upgrade"
     }
 ]
