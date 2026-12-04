@@ -21757,7 +21757,7 @@
     },
     {
         "appid": 307570,
-        "name": "A Golden Wake"
+        "name": "A Golden Wake (2014)"
     },
     {
         "appid": 307580,
@@ -112132,10 +112132,6 @@
         "name": "Umiro"
     },
     {
-        "appid": 727790,
-        "name": "DEAD TARGET VR: Zombie Intensified"
-    },
-    {
         "appid": 727800,
         "name": "Voxel Tank VR"
     },
@@ -147238,10 +147234,6 @@
     {
         "appid": 885150,
         "name": "Capcom Beat 'Em Up Bundle"
-    },
-    {
-        "appid": 885160,
-        "name": "BOTSU"
     },
     {
         "appid": 885190,
@@ -199998,5 +199990,13 @@
     {
         "appid": 1109565,
         "name": "RPG Maker MV - Samurai Force 8bit Tracks Vol.1"
+    },
+    {
+        "appid": 1109570,
+        "name": "《文字遊戲》"
+    },
+    {
+        "appid": 1109630,
+        "name": "コイカツ！ / Koikatsu Party VR"
     }
 ]

@@ -1,9 +1,5 @@
 [
     {
-        "appid": 1955120,
-        "name": "Nemire"
-    },
-    {
         "appid": 1955150,
         "name": "Lux Ex: Cyber Initiation"
     },
@@ -50744,6 +50740,10 @@
         "name": "Mihirha's Legacy"
     },
     {
+        "appid": 2207860,
+        "name": "The Craft of the Fold"
+    },
+    {
         "appid": 2207900,
         "name": "The Work of Your Hands"
     },
@@ -50802,10 +50802,6 @@
     {
         "appid": 2208130,
         "name": "Frog Story : The Power Tongue"
-    },
-    {
-        "appid": 2208140,
-        "name": "BattleZ"
     },
     {
         "appid": 2208180,
@@ -54324,6 +54320,10 @@
         "name": "Zombie Rollerz: The Last Ship"
     },
     {
+        "appid": 2224150,
+        "name": "Party Words - Deck Pack 3"
+    },
+    {
         "appid": 2224160,
         "name": "Citadel Stormer 2"
     },
@@ -54957,7 +54957,7 @@
     },
     {
         "appid": 2226950,
-        "name": "LINKODE"
+        "name": "LINKODE: Code Recipe"
     },
     {
         "appid": 2226960,
@@ -82828,6 +82828,10 @@
         "name": "EXODUS: Sunflower on the Horizon"
     },
     {
+        "appid": 2354480,
+        "name": "Black Sector Online"
+    },
+    {
         "appid": 2354510,
         "name": "Fantasy Grounds - Arcadia Issue 010"
     },
@@ -107580,10 +107584,6 @@
         "name": "Escape the Dark Tower"
     },
     {
-        "appid": 2465100,
-        "name": "Transmuters"
-    },
-    {
         "appid": 2465110,
         "name": "HEAVY Sword"
     },
@@ -121146,6 +121146,10 @@
     {
         "appid": 2532910,
         "name": "Dash or Die"
+    },
+    {
+        "appid": 2532920,
+        "name": "Darkshaper: Caesar"
     },
     {
         "appid": 2532930,
@@ -138006,6 +138010,10 @@
     {
         "appid": 2621160,
         "name": "Battle Wizard Attack"
+    },
+    {
+        "appid": 2621180,
+        "name": "InnerQuest"
     },
     {
         "appid": 2621220,
@@ -199990,13 +199998,5 @@
     {
         "appid": 2928950,
         "name": "Cats in Heat - Sunshine Resort"
-    },
-    {
-        "appid": 2928990,
-        "name": "KILLCOLOR"
-    },
-    {
-        "appid": 2929000,
-        "name": "Topac Battle - Supporter Pack"
     }
 ]

@@ -1,13 +1,5 @@
 [
     {
-        "appid": 1109570,
-        "name": "《文字遊戲》"
-    },
-    {
-        "appid": 1109630,
-        "name": "コイカツ！ / Koikatsu Party VR"
-    },
-    {
         "appid": 1109650,
         "name": "Hentai Girls Mosaic"
     },
@@ -115616,6 +115608,10 @@
         "name": "MR 333"
     },
     {
+        "appid": 1610420,
+        "name": "Whispering Nature"
+    },
+    {
         "appid": 1610430,
         "name": "OPG: Clan Wars"
     },
@@ -160660,10 +160656,6 @@
         "name": "Horny Goddesses Quiz"
     },
     {
-        "appid": 1787000,
-        "name": "The Medieval Psychologist"
-    },
-    {
         "appid": 1787010,
         "name": "Campground Owner"
     },
@@ -167182,6 +167174,10 @@
     {
         "appid": 1811360,
         "name": "Unnatural "
+    },
+    {
+        "appid": 1811370,
+        "name": "Carrier Crew"
     },
     {
         "appid": 1811380,
@@ -187280,10 +187276,6 @@
         "name": "Blackout"
     },
     {
-        "appid": 1900630,
-        "name": "SHADOWS IN THE DARK"
-    },
-    {
         "appid": 1900650,
         "name": "A Night With Gigsjaw VR"
     },
@@ -198828,6 +198820,10 @@
         "name": "Cyber Bay"
     },
     {
+        "appid": 1950120,
+        "name": "Primal Rush"
+    },
+    {
         "appid": 1950130,
         "name": "引力魔方测试 - TestDemo"
     },
@@ -199998,5 +199994,9 @@
     {
         "appid": 1955110,
         "name": "Star Stuff"
+    },
+    {
+        "appid": 1955120,
+        "name": "Nemire"
     }
 ]
