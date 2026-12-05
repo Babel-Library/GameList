@@ -14036,6 +14036,10 @@
         "name": "Train Simulator: Bulleid Q1 Class Loco Add-On"
     },
     {
+        "appid": 258679,
+        "name": "Train Simulator: CrossCountry Class 220 'Voyager' DEMU Add-On"
+    },
+    {
         "appid": 258741,
         "name": "RPG Maker VX Ace - Survival Horror Music Pack"
     },
@@ -199994,9 +199998,5 @@
     {
         "appid": 1109570,
         "name": "《文字遊戲》"
-    },
-    {
-        "appid": 1109630,
-        "name": "コイカツ！ / Koikatsu Party VR"
     }
 ]

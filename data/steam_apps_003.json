@@ -2172,6 +2172,10 @@
         "name": "Gasnator"
     },
     {
+        "appid": 1963960,
+        "name": "Blocko"
+    },
+    {
         "appid": 1963990,
         "name": "Deliver Us From Evil (DUFE) - Masquerade"
     },
@@ -52040,6 +52044,10 @@
         "name": "Blocktiful"
     },
     {
+        "appid": 2213690,
+        "name": "Magriculture"
+    },
+    {
         "appid": 2213700,
         "name": "Sintopia"
     },
@@ -64164,6 +64172,10 @@
         "name": "Maze / Break"
     },
     {
+        "appid": 2268180,
+        "name": "Croquis City"
+    },
+    {
         "appid": 2268200,
         "name": "WakaVR"
     },
@@ -70156,6 +70168,10 @@
         "name": "Valravn"
     },
     {
+        "appid": 2297520,
+        "name": "Titans of Time"
+    },
+    {
         "appid": 2297530,
         "name": "Gabenwood 3: 99 Hidden Yen"
     },
@@ -72878,6 +72894,10 @@
     {
         "appid": 2310500,
         "name": "Ortheo's Interdimensional Jam Session"
+    },
+    {
+        "appid": 2310540,
+        "name": "Balalaika"
     },
     {
         "appid": 2310550,
@@ -113620,6 +113640,10 @@
         "name": "Electation"
     },
     {
+        "appid": 2495050,
+        "name": "Merge Adventure: Magic Puzzles"
+    },
+    {
         "appid": 2495080,
         "name": "Hexxaris"
     },
@@ -132806,10 +132830,6 @@
     {
         "appid": 2594110,
         "name": "Endure The Swarm"
-    },
-    {
-        "appid": 2594150,
-        "name": "Solas City Heroes - Rise of the succubus"
     },
     {
         "appid": 2594180,
@@ -186972,6 +186992,10 @@
         "name": "Become the Moon"
     },
     {
+        "appid": 2862910,
+        "name": "POTION BAZAAR"
+    },
+    {
         "appid": 2862960,
         "name": "Scary Stories"
     },
@@ -199974,29 +199998,5 @@
     {
         "appid": 2928820,
         "name": "Elf World Adventure 2"
-    },
-    {
-        "appid": 2928830,
-        "name": "Blenderman"
-    },
-    {
-        "appid": 2928880,
-        "name": "Alchemy Mastery"
-    },
-    {
-        "appid": 2928900,
-        "name": "DATING OF THE FUTURE"
-    },
-    {
-        "appid": 2928930,
-        "name": "Mineclearer VR"
-    },
-    {
-        "appid": 2928940,
-        "name": "Yarn Guardians"
-    },
-    {
-        "appid": 2928950,
-        "name": "Cats in Heat - Sunshine Resort"
     }
 ]

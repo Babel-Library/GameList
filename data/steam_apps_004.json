@@ -1,5 +1,29 @@
 [
     {
+        "appid": 2928830,
+        "name": "Blenderman"
+    },
+    {
+        "appid": 2928880,
+        "name": "Alchemy Mastery"
+    },
+    {
+        "appid": 2928900,
+        "name": "DATING OF THE FUTURE"
+    },
+    {
+        "appid": 2928930,
+        "name": "Mineclearer VR"
+    },
+    {
+        "appid": 2928940,
+        "name": "Yarn Guardians"
+    },
+    {
+        "appid": 2928950,
+        "name": "Cats in Heat - Sunshine Resort"
+    },
+    {
         "appid": 2928990,
         "name": "KILLCOLOR"
     },
@@ -7778,10 +7802,6 @@
     {
         "appid": 2967190,
         "name": "Priest With a Gun"
-    },
-    {
-        "appid": 2967210,
-        "name": "Wild Harmony"
     },
     {
         "appid": 2967220,
@@ -18344,6 +18364,10 @@
         "name": "Neon City Hacker"
     },
     {
+        "appid": 3020080,
+        "name": "Celestial Tower"
+    },
+    {
         "appid": 3020100,
         "name": "Quentin Playtime"
     },
@@ -26130,6 +26154,10 @@
     {
         "appid": 3060050,
         "name": "Pixel Puzzles Ultimate: Amusement Park"
+    },
+    {
+        "appid": 3060060,
+        "name": "Titanium Nephilim"
     },
     {
         "appid": 3060080,
@@ -41346,6 +41374,10 @@
     {
         "appid": 3134170,
         "name": "ISEKAI FRONTLINE : ASCENSION"
+    },
+    {
+        "appid": 3134190,
+        "name": "Way Out"
     },
     {
         "appid": 3134280,
@@ -65104,6 +65136,10 @@
         "name": "Your Story: Games with Death"
     },
     {
+        "appid": 3257790,
+        "name": "Farked"
+    },
+    {
         "appid": 3257830,
         "name": "DreadHaunt - Supporter Pack"
     },
@@ -87072,6 +87108,10 @@
         "name": "Someone is behind you"
     },
     {
+        "appid": 3368950,
+        "name": "Syco Realm Survival"
+    },
+    {
         "appid": 3368980,
         "name": "Cat Rescue"
     },
@@ -100872,6 +100912,10 @@
         "name": "Fantasy Grounds - Deadlands: The Weird West: Map Pack 1: Grand Saloon"
     },
     {
+        "appid": 3437990,
+        "name": "Spark Cup"
+    },
+    {
         "appid": 3438010,
         "name": "Fantasy Grounds - D&D Classics: World of Greyhawk Fantasy Game Setting (1E)"
     },
@@ -111781,7 +111825,7 @@
     },
     {
         "appid": 3495250,
-        "name": "Glory On Pluto: Galactic Engineers"
+        "name": "Glory On Pluto: Starbound Engineers"
     },
     {
         "appid": 3495280,
@@ -133373,7 +133417,7 @@
     },
     {
         "appid": 3610120,
-        "name": "Mead & Glory"
+        "name": "Final Pint"
     },
     {
         "appid": 3610130,
@@ -157329,7 +157373,7 @@
     },
     {
         "appid": 3734940,
-        "name": "Hextalia"
+        "name": "Hextalia: Tower Defense"
     },
     {
         "appid": 3734980,
@@ -159053,7 +159097,7 @@
     },
     {
         "appid": 3744500,
-        "name": "VrmFrontView: Donation + Bonus Assets"
+        "name": "VrmFrontView: Pro Unlock + Bonus Assets"
     },
     {
         "appid": 3744510,
@@ -178190,6 +178234,10 @@
     {
         "appid": 3848270,
         "name": "Yacht Dice Family"
+    },
+    {
+        "appid": 3848310,
+        "name": "Typosss"
     },
     {
         "appid": 3848320,
@@ -199429,7 +199477,7 @@
     },
     {
         "appid": 3951320,
-        "name": "Sellsword Tales"
+        "name": "Sellsword Tales: Act I"
     },
     {
         "appid": 3951330,
@@ -199950,53 +199998,5 @@
     {
         "appid": 3953930,
         "name": "The HELL : Aztec Pestilence 1540 "
-    },
-    {
-        "appid": 3953940,
-        "name": "Death Rose"
-    },
-    {
-        "appid": 3953950,
-        "name": "The HELL : Nordic Winter 536 "
-    },
-    {
-        "appid": 3954000,
-        "name": "Le Mans Ultimate - ELMS Pack 1"
-    },
-    {
-        "appid": 3954010,
-        "name": "Le Mans Ultimate - ELMS Pack 2"
-    },
-    {
-        "appid": 3954020,
-        "name": "Le Mans Ultimate - ELMS Pack 3"
-    },
-    {
-        "appid": 3954050,
-        "name": "5 Girls, 1 Honey -  Prologue"
-    },
-    {
-        "appid": 3954070,
-        "name": "Session Notes: Route 404"
-    },
-    {
-        "appid": 3954080,
-        "name": "Buscabit: A treasure hunter adventure"
-    },
-    {
-        "appid": 3954090,
-        "name": "134 and counting"
-    },
-    {
-        "appid": 3954100,
-        "name": "Yandere Goth Delinquent Trouble 2"
-    },
-    {
-        "appid": 3954110,
-        "name": "Grand Sands"
-    },
-    {
-        "appid": 3954130,
-        "name": "Baked Blood Tavern"
     }
 ]
