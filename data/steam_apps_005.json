@@ -1,5 +1,37 @@
 [
     {
+        "appid": 3953580,
+        "name": "Vendigo Corporation"
+    },
+    {
+        "appid": 3953600,
+        "name": "Thug Life"
+    },
+    {
+        "appid": 3953690,
+        "name": "Testimonium"
+    },
+    {
+        "appid": 3953700,
+        "name": "Your Judgment, Inquisitor"
+    },
+    {
+        "appid": 3953710,
+        "name": "Is Anybody There?"
+    },
+    {
+        "appid": 3953720,
+        "name": "MaLaTang"
+    },
+    {
+        "appid": 3953730,
+        "name": "失败作 Wrecked"
+    },
+    {
+        "appid": 3953840,
+        "name": "Baduk Challenge (Go Challenge)"
+    },
+    {
         "appid": 3953850,
         "name": "Obscurinth"
     },
@@ -1510,6 +1542,10 @@
     {
         "appid": 3961430,
         "name": "Mythos"
+    },
+    {
+        "appid": 3961440,
+        "name": "Asteroids 2027"
     },
     {
         "appid": 3961470,
@@ -8722,6 +8758,10 @@
     {
         "appid": 3999300,
         "name": "Supermrket: Donuts!!"
+    },
+    {
+        "appid": 3999330,
+        "name": "Waterhead"
     },
     {
         "appid": 3999350,
@@ -17233,7 +17273,7 @@
     },
     {
         "appid": 4048150,
-        "name": "Entrance No.9"
+        "name": "THE TENTH STOP"
     },
     {
         "appid": 4048160,
@@ -31076,6 +31116,10 @@
         "name": "Silhouette"
     },
     {
+        "appid": 4124310,
+        "name": "九龍寨城"
+    },
+    {
         "appid": 4124320,
         "name": "Road to Jukai"
     },
@@ -35486,6 +35530,10 @@
     {
         "appid": 4147630,
         "name": "Utawarerumono: ZAN 2 - DLC Beachwear: Oshtor"
+    },
+    {
+        "appid": 4147640,
+        "name": "Space Hunter"
     },
     {
         "appid": 4147690,
@@ -48001,7 +48049,7 @@
     },
     {
         "appid": 4212900,
-        "name": "Super Sticker Studio - Creative Fun for Everyone"
+        "name": "Super Sticker Studio"
     },
     {
         "appid": 4212910,
@@ -50764,10 +50812,6 @@
         "name": "MOMO Crash - Xmas Pack DLC"
     },
     {
-        "appid": 4226480,
-        "name": "NEON HEX"
-    },
-    {
         "appid": 4226490,
         "name": "Craftia Elements"
     },
@@ -51265,7 +51309,7 @@
     },
     {
         "appid": 4229030,
-        "name": "ブルーメリアの海月亭"
+        "name": "On Deck at the Bouncing Jellyfish"
     },
     {
         "appid": 4229040,
@@ -68545,7 +68589,7 @@
     },
     {
         "appid": 4318460,
-        "name": "The Incident Room"
+        "name": "Long is the Night"
     },
     {
         "appid": 4318490,
@@ -86084,10 +86128,6 @@
         "name": "Mansion University"
     },
     {
-        "appid": 4424740,
-        "name": "Agent of Strange: Arrival"
-    },
-    {
         "appid": 4424750,
         "name": "Moeka: Exposure’s Temptation"
     },
@@ -90776,6 +90816,14 @@
         "name": "Field Supply: NVA Boat Crew Uniform"
     },
     {
+        "appid": 4447990,
+        "name": "Field Supply: ANZAC & NVA"
+    },
+    {
+        "appid": 4448000,
+        "name": "Field Supply: Green Berets & Navy SEALs"
+    },
+    {
         "appid": 4448010,
         "name": "Hell Let Loose: Vietnam - 2026 Field Supplies"
     },
@@ -91481,7 +91529,7 @@
     },
     {
         "appid": 4451950,
-        "name": "SPACEFIGHTER - The Bullet Hell"
+        "name": "Space Fighter"
     },
     {
         "appid": 4451960,
@@ -96736,6 +96784,10 @@
         "name": "Forgetting"
     },
     {
+        "appid": 4485670,
+        "name": "Cambell's Oddity Box - PrimeDuel"
+    },
+    {
         "appid": 4485690,
         "name": "Monster Travels"
     },
@@ -99461,7 +99513,7 @@
     },
     {
         "appid": 4496780,
-        "name": "轻灵音乐"
+        "name": "Ling Player"
     },
     {
         "appid": 4496800,
@@ -101378,6 +101430,10 @@
     {
         "appid": 4505600,
         "name": "Final Stand Waves"
+    },
+    {
+        "appid": 4505630,
+        "name": "ROBOTS EVERYWHERE! - Digital Extras"
     },
     {
         "appid": 4505670,
@@ -104593,7 +104649,7 @@
     },
     {
         "appid": 4523820,
-        "name": "Broken Dagger"
+        "name": "Erydor"
     },
     {
         "appid": 4523920,
@@ -107550,6 +107606,10 @@
     {
         "appid": 4538910,
         "name": "Rogue Mate"
+    },
+    {
+        "appid": 4538920,
+        "name": "Recyclapse"
     },
     {
         "appid": 4538930,
@@ -121696,6 +121756,10 @@
         "name": "Rats Survivors"
     },
     {
+        "appid": 4613400,
+        "name": "Disposable X"
+    },
+    {
         "appid": 4613450,
         "name": "山河捍卫者"
     },
@@ -125274,6 +125338,10 @@
     {
         "appid": 4633490,
         "name": "VHS-Aliens – Part 3 of the VHS Horror Series"
+    },
+    {
+        "appid": 4633510,
+        "name": "MoonDrifters"
     },
     {
         "appid": 4633540,
@@ -145196,6 +145264,10 @@
         "name": "My Futa Kitsune Mommy"
     },
     {
+        "appid": 4753900,
+        "name": "Monster Girl Love Hotel"
+    },
+    {
         "appid": 4753930,
         "name": "Heart of a Hero - Chapter 1"
     },
@@ -160329,7 +160401,7 @@
     },
     {
         "appid": 4842890,
-        "name": "Wayang: Path of Shadow"
+        "name": "Wayang: Path of Shadows"
     },
     {
         "appid": 4842910,
@@ -162489,7 +162561,7 @@
     },
     {
         "appid": 4853860,
-        "name": "Bardio"
+        "name": "Bardio: Tabletop RPG Soundboard"
     },
     {
         "appid": 4853930,
@@ -172380,6 +172452,10 @@
         "name": "霸业封神传奇"
     },
     {
+        "appid": 4907680,
+        "name": "Heroes of the Pitch"
+    },
+    {
         "appid": 4907700,
         "name": "Awaiting Pickup"
     },
@@ -175384,6 +175460,10 @@
         "name": "Run While You Still Can"
     },
     {
+        "appid": 4922770,
+        "name": "Card Game Engine"
+    },
+    {
         "appid": 4922800,
         "name": "Fake Snake"
     },
@@ -178181,7 +178261,7 @@
     },
     {
         "appid": 4937550,
-        "name": "Parallax: Axis"
+        "name": "PARALLAX: AXIS"
     },
     {
         "appid": 4937570,
@@ -180793,7 +180873,7 @@
     },
     {
         "appid": 4951170,
-        "name": "Bonds of Flame and Fate"
+        "name": "Bonds of Flame and Fate: Boys Love (BL) Visual Novel"
     },
     {
         "appid": 4951180,
@@ -184856,6 +184936,10 @@
         "name": "Xydorth"
     },
     {
+        "appid": 4972640,
+        "name": "Archlord"
+    },
+    {
         "appid": 4972650,
         "name": "Detective Club: Carnival of Secrets Collector's Edition"
     },
@@ -188740,6 +188824,10 @@
         "name": "Evertrail"
     },
     {
+        "appid": 4994120,
+        "name": "The Edutainment Vortex Diner - Appreciation Donation"
+    },
+    {
         "appid": 4994150,
         "name": "Cat Stack"
     },
@@ -189258,6 +189346,10 @@
     {
         "appid": 4997010,
         "name": "Fuckin' Behind the Shop with Nya~"
+    },
+    {
+        "appid": 4997040,
+        "name": "flowersfall"
     },
     {
         "appid": 4997050,
@@ -197300,6 +197392,10 @@
         "name": "Layoff Revenge!"
     },
     {
+        "appid": 5041710,
+        "name": "Liberty"
+    },
+    {
         "appid": 5041720,
         "name": "Debt Wish"
     },
@@ -199600,6 +199696,10 @@
         "name": "Kumatopia"
     },
     {
+        "appid": 5054130,
+        "name": "We Will Mine Baby Mine"
+    },
+    {
         "appid": 5054160,
         "name": "Hordia"
     },
@@ -199898,105 +199998,5 @@
     {
         "appid": 5056260,
         "name": "BUNNYBALL: Arcade Basketball Roguelike"
-    },
-    {
-        "appid": 5056270,
-        "name": "Normal Human Jobs"
-    },
-    {
-        "appid": 5056300,
-        "name": "Souls for Relics"
-    },
-    {
-        "appid": 5056320,
-        "name": "Fantorob"
-    },
-    {
-        "appid": 5056360,
-        "name": "Crypt Survivor"
-    },
-    {
-        "appid": 5056370,
-        "name": "We Are Good Delivery"
-    },
-    {
-        "appid": 5056380,
-        "name": "Sand Bingo"
-    },
-    {
-        "appid": 5056390,
-        "name": "Dead of the Brain"
-    },
-    {
-        "appid": 5056400,
-        "name": "Pro Birder"
-    },
-    {
-        "appid": 5056410,
-        "name": "The Pass"
-    },
-    {
-        "appid": 5056490,
-        "name": "SUMOLYGONS"
-    },
-    {
-        "appid": 5056520,
-        "name": "RLG:Origins"
-    },
-    {
-        "appid": 5056530,
-        "name": "Desire's Burgers Artbook"
-    },
-    {
-        "appid": 5056540,
-        "name": "Invincible VS - Like Father, Like Son - Skin Bundle"
-    },
-    {
-        "appid": 5056550,
-        "name": "Invincible VS - Atom Eve - Everyday Eve Skin"
-    },
-    {
-        "appid": 5056560,
-        "name": "Invincible VS - Angstrom - Multitudes Skin"
-    },
-    {
-        "appid": 5056570,
-        "name": "A Week to Remember"
-    },
-    {
-        "appid": 5056630,
-        "name": "Last Ditch Effort"
-    },
-    {
-        "appid": 5056670,
-        "name": "Give It Up for The Last Time!"
-    },
-    {
-        "appid": 5056700,
-        "name": "挂机猫猫传 - 家有萌宠"
-    },
-    {
-        "appid": 5056740,
-        "name": "RESET ARENA"
-    },
-    {
-        "appid": 5056760,
-        "name": "Long Dives"
-    },
-    {
-        "appid": 5056770,
-        "name": "Stream Snipers"
-    },
-    {
-        "appid": 5056810,
-        "name": "The Pass - Well Regarded Pack"
-    },
-    {
-        "appid": 5056820,
-        "name": "The Pass - Hugely Regarded Pack"
-    },
-    {
-        "appid": 5056840,
-        "name": "Toybox Tactics"
     }
 ]

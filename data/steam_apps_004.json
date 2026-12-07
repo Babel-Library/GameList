@@ -1,5 +1,17 @@
 [
     {
+        "appid": 2928750,
+        "name": "Shout Seven"
+    },
+    {
+        "appid": 2928770,
+        "name": "Carnival"
+    },
+    {
+        "appid": 2928790,
+        "name": "Alpine"
+    },
+    {
         "appid": 2928800,
         "name": "Weapon Builder"
     },
@@ -114064,6 +114076,10 @@
         "name": "No More Grudges"
     },
     {
+        "appid": 3507850,
+        "name": "TOONSOULS WORLD"
+    },
+    {
         "appid": 3507880,
         "name": "ゆるゆる生配信する推しは100万回死ぬ｜My Fav Chill Streamer Dies a Million Times"
     },
@@ -134764,6 +134780,10 @@
         "name": "The people of Sea, Sun & Salt"
     },
     {
+        "appid": 3617220,
+        "name": "異狩機關九課"
+    },
+    {
         "appid": 3617250,
         "name": "Cursed Apartment"
     },
@@ -142942,6 +142962,10 @@
     {
         "appid": 3658340,
         "name": "Portal to Nowhere"
+    },
+    {
+        "appid": 3658350,
+        "name": "Music Studio Tycoon"
     },
     {
         "appid": 3658370,
@@ -185732,6 +185756,10 @@
         "name": "FireBirds: Drone Simulator"
     },
     {
+        "appid": 3883460,
+        "name": "MatchAlp"
+    },
+    {
         "appid": 3883470,
         "name": "SOR.OP: Dark Shades"
     },
@@ -186578,6 +186606,10 @@
     {
         "appid": 3887600,
         "name": "Hit! Spin! Watermelon Party"
+    },
+    {
+        "appid": 3887610,
+        "name": "Heralds of Trinity"
     },
     {
         "appid": 3887620,
@@ -199966,37 +199998,5 @@
     {
         "appid": 3953570,
         "name": "Blinkhead"
-    },
-    {
-        "appid": 3953580,
-        "name": "Vendigo Corporation"
-    },
-    {
-        "appid": 3953600,
-        "name": "Thug Life"
-    },
-    {
-        "appid": 3953690,
-        "name": "Testimonium"
-    },
-    {
-        "appid": 3953700,
-        "name": "Your Judgment, Inquisitor"
-    },
-    {
-        "appid": 3953710,
-        "name": "Is Anybody There?"
-    },
-    {
-        "appid": 3953720,
-        "name": "MaLaTang"
-    },
-    {
-        "appid": 3953730,
-        "name": "失败作 Wrecked"
-    },
-    {
-        "appid": 3953840,
-        "name": "Baduk Challenge (Go Challenge)"
     }
 ]
