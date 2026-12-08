@@ -35576,10 +35576,6 @@
         "name": "Fated Souls"
     },
     {
-        "appid": 370810,
-        "name": "Universal Combat - The Lyrius Conflict"
-    },
-    {
         "appid": 370870,
         "name": "Dark Future: Blood Red States (Classic)"
     },
@@ -44705,7 +44701,7 @@
     },
     {
         "appid": 412930,
-        "name": "Farm Mania: Hot Vacation"
+        "name": "Farm Mania 3"
     },
     {
         "appid": 412970,
@@ -71534,6 +71530,10 @@
     {
         "appid": 543350,
         "name": "The Night The Carsons Disappeared"
+    },
+    {
+        "appid": 543360,
+        "name": "Relaxation balls"
     },
     {
         "appid": 543380,
@@ -113866,10 +113866,6 @@
     {
         "appid": 736220,
         "name": "Squad 44"
-    },
-    {
-        "appid": 736230,
-        "name": "Salt Thrust"
     },
     {
         "appid": 736240,
@@ -199998,5 +199994,9 @@
     {
         "appid": 1109570,
         "name": "《文字遊戲》"
+    },
+    {
+        "appid": 1109630,
+        "name": "コイカツ！ / Koikatsu Party VR"
     }
 ]

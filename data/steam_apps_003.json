@@ -58744,6 +58744,10 @@
         "name": "Frosty's Cold Hard Produce!"
     },
     {
+        "appid": 2243870,
+        "name": "Protectors of Balance - The Beginning"
+    },
+    {
         "appid": 2243880,
         "name": "The Specter Chronicles: Episode 1 - The False Prophet"
     },
@@ -114556,6 +114560,10 @@
         "name": "Garten of Banban 6"
     },
     {
+        "appid": 2499810,
+        "name": "Alpaca Story - Founder Session (Early Access)"
+    },
+    {
         "appid": 2499820,
         "name": "Robinson Alchemy"
     },
@@ -126056,6 +126064,10 @@
         "name": "ReactFuse: Stolen Minds"
     },
     {
+        "appid": 2558030,
+        "name": "FallNight"
+    },
+    {
         "appid": 2558050,
         "name": "Emberrush"
     },
@@ -135138,10 +135150,6 @@
     {
         "appid": 2605770,
         "name": "Unsolved Case: Above the Law DLC"
-    },
-    {
-        "appid": 2605780,
-        "name": "奇謀三國"
     },
     {
         "appid": 2605790,
@@ -165400,6 +165408,10 @@
         "name": "Stay Alive"
     },
     {
+        "appid": 2754460,
+        "name": "Sgt. Smiles"
+    },
+    {
         "appid": 2754480,
         "name": "Exitus"
     },
@@ -185524,6 +185536,10 @@
         "name": "Astro Miner: Moons DLC"
     },
     {
+        "appid": 2854940,
+        "name": "Anthro-Terra"
+    },
+    {
         "appid": 2854980,
         "name": "MADNESS"
     },
@@ -199982,21 +199998,5 @@
     {
         "appid": 2928640,
         "name": "Countryball: World 1930"
-    },
-    {
-        "appid": 2928670,
-        "name": "Call of the Grave"
-    },
-    {
-        "appid": 2928690,
-        "name": "Wandness: WandCraft Survivor"
-    },
-    {
-        "appid": 2928700,
-        "name": "三日危情，独家的记忆"
-    },
-    {
-        "appid": 2928740,
-        "name": "Not Alone"
     }
 ]

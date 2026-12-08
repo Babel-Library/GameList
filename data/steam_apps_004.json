@@ -1,5 +1,21 @@
 [
     {
+        "appid": 2928670,
+        "name": "Call of the Grave"
+    },
+    {
+        "appid": 2928690,
+        "name": "Wandness: WandCraft Survivor"
+    },
+    {
+        "appid": 2928700,
+        "name": "三日危情，独家的记忆"
+    },
+    {
+        "appid": 2928740,
+        "name": "Not Alone"
+    },
+    {
         "appid": 2928750,
         "name": "Shout Seven"
     },
@@ -40312,10 +40328,6 @@
         "name": "Ostrom"
     },
     {
-        "appid": 3128270,
-        "name": "Light Night Street"
-    },
-    {
         "appid": 3128280,
         "name": "Cats & Dice"
     },
@@ -68148,6 +68160,10 @@
         "name": "Fantasy Grounds - Seven Worlds Module 4: Broken Circle"
     },
     {
+        "appid": 3274960,
+        "name": "Big Fish, Small Pond"
+    },
+    {
         "appid": 3274980,
         "name": "Fantasy Grounds - Stone Mother's Assault"
     },
@@ -77425,7 +77441,7 @@
     },
     {
         "appid": 3322800,
-        "name": "幸运之海"
+        "name": "悟空：破生死"
     },
     {
         "appid": 3322820,
@@ -82701,7 +82717,7 @@
     },
     {
         "appid": 3347960,
-        "name": "BackRooms X"
+        "name": "Backrooms X"
     },
     {
         "appid": 3347970,
@@ -84174,10 +84190,6 @@
     {
         "appid": 3354980,
         "name": "Scary Shadow Spot - Bitter Glass"
-    },
-    {
-        "appid": 3354990,
-        "name": "THE NAUGHTY LIST CURSE"
     },
     {
         "appid": 3355010,
@@ -94382,6 +94394,10 @@
     {
         "appid": 3404270,
         "name": "Sheepdog"
+    },
+    {
+        "appid": 3404280,
+        "name": "Mess with the Boss"
     },
     {
         "appid": 3404310,
@@ -121941,7 +121957,7 @@
     },
     {
         "appid": 3553100,
-        "name": "Paddle Panic"
+        "name": "Little Firefighters"
     },
     {
         "appid": 3553110,
@@ -124890,6 +124906,10 @@
     {
         "appid": 3567660,
         "name": "Funfair Billionaire"
+    },
+    {
+        "appid": 3567700,
+        "name": "MYTHOLOGY"
     },
     {
         "appid": 3567710,
@@ -151240,6 +151260,10 @@
         "name": "Mycofall"
     },
     {
+        "appid": 3701200,
+        "name": "Prostranstvo"
+    },
+    {
         "appid": 3701210,
         "name": "Ferry Good Day"
     },
@@ -153134,6 +153158,10 @@
     {
         "appid": 3711790,
         "name": "Otter Yakuza"
+    },
+    {
+        "appid": 3711800,
+        "name": "Pet or Threat?"
     },
     {
         "appid": 3711830,
@@ -178864,10 +178892,6 @@
         "name": "Noir : Cosmos"
     },
     {
-        "appid": 3851180,
-        "name": "Bang Business"
-    },
-    {
         "appid": 3851220,
         "name": "Palland: Creature Tamer World"
     },
@@ -179209,7 +179233,7 @@
     },
     {
         "appid": 3852830,
-        "name": "HYVE"
+        "name": "HYVE TCG"
     },
     {
         "appid": 3852860,
@@ -199974,29 +199998,5 @@
     {
         "appid": 3953500,
         "name": "Funkels"
-    },
-    {
-        "appid": 3953510,
-        "name": "Site61"
-    },
-    {
-        "appid": 3953520,
-        "name": "MU: Dark Epoch"
-    },
-    {
-        "appid": 3953530,
-        "name": "Only One Brain Left"
-    },
-    {
-        "appid": 3953540,
-        "name": "Monster Emblem: Vision Impossible"
-    },
-    {
-        "appid": 3953550,
-        "name": "STAR GORE Western Garrison"
-    },
-    {
-        "appid": 3953570,
-        "name": "Blinkhead"
     }
 ]
