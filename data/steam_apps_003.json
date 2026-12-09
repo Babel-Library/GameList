@@ -1,5 +1,17 @@
 [
     {
+        "appid": 1955040,
+        "name": "The Aquatic Messenger"
+    },
+    {
+        "appid": 1955090,
+        "name": "KeepUp Survival - Tropical Island Map"
+    },
+    {
+        "appid": 1955100,
+        "name": "怯懦 Cowardice"
+    },
+    {
         "appid": 1955110,
         "name": "Star Stuff"
     },
@@ -11606,6 +11618,10 @@
     {
         "appid": 2007790,
         "name": "普帕高中 PUPA"
+    },
+    {
+        "appid": 2007800,
+        "name": "Ninja Cat Ascent Complete Edition"
     },
     {
         "appid": 2007820,
@@ -47716,10 +47732,6 @@
         "name": "Criminal Expert"
     },
     {
-        "appid": 2194670,
-        "name": "Naval Battle Online"
-    },
-    {
         "appid": 2194690,
         "name": "Blazing War World"
     },
@@ -54546,6 +54558,10 @@
     {
         "appid": 2224803,
         "name": "Kingdom Draw - Elf Power Pack"
+    },
+    {
+        "appid": 2224840,
+        "name": "The Lost Isle"
     },
     {
         "appid": 2224850,
@@ -68477,7 +68493,7 @@
     },
     {
         "appid": 2288730,
-        "name": "Wastelan Wars"
+        "name": "Vault Town"
     },
     {
         "appid": 2288760,
@@ -102904,6 +102920,10 @@
         "name": "Dinogen Online: Hunter Bundle"
     },
     {
+        "appid": 2442370,
+        "name": "Realmwright"
+    },
+    {
         "appid": 2442380,
         "name": "SNK VS. CAPCOM SVC CHAOS"
     },
@@ -113332,10 +113352,6 @@
         "name": "Blazing Dragon"
     },
     {
-        "appid": 2493590,
-        "name": "Shattered Time"
-    },
-    {
         "appid": 2493600,
         "name": "Simil"
     },
@@ -114290,6 +114306,10 @@
     {
         "appid": 2498220,
         "name": "Lost In Winter"
+    },
+    {
+        "appid": 2498240,
+        "name": "Boosteroids"
     },
     {
         "appid": 2498260,
@@ -127977,7 +127997,7 @@
     },
     {
         "appid": 2567210,
-        "name": "Real Boxing: Steel Champions VR"
+        "name": "KNOCKTRON: Robot Boxing VR"
     },
     {
         "appid": 2567230,
@@ -128994,6 +129014,10 @@
     {
         "appid": 2572690,
         "name": "囚われホテル"
+    },
+    {
+        "appid": 2572710,
+        "name": "iSnooker"
     },
     {
         "appid": 2572800,
@@ -135633,7 +135657,7 @@
     },
     {
         "appid": 2608230,
-        "name": "Ticket to Ride®: Round the World Ticket"
+        "name": "Ticket to Ride®: Season Pass 1"
     },
     {
         "appid": 2608250,
@@ -156117,7 +156141,7 @@
     },
     {
         "appid": 2707980,
-        "name": "PUNK"
+        "name": "DRÓN: Rogue Planet"
     },
     {
         "appid": 2707990,
@@ -171564,6 +171588,10 @@
         "name": "Is it different or not?"
     },
     {
+        "appid": 2784900,
+        "name": "Salt and Sacrilege"
+    },
+    {
         "appid": 2784910,
         "name": "Amulet"
     },
@@ -173118,10 +173146,6 @@
     {
         "appid": 2793200,
         "name": "Habitatrix"
-    },
-    {
-        "appid": 2793210,
-        "name": "Bestiary Survivors"
     },
     {
         "appid": 2793220,
@@ -177778,6 +177802,10 @@
     {
         "appid": 2817110,
         "name": "Relic"
+    },
+    {
+        "appid": 2817120,
+        "name": "Substrata"
     },
     {
         "appid": 2817140,
@@ -188086,6 +188114,10 @@
     {
         "appid": 2868440,
         "name": "Fantasy Grounds - Pathfinder Society Scenario #5-06: Ukuja, The First Wall"
+    },
+    {
+        "appid": 2868480,
+        "name": "Watch Out!"
     },
     {
         "appid": 2868490,
@@ -199966,37 +199998,5 @@
     {
         "appid": 2928550,
         "name": "RPG Developer Bakin Layout Data Classy"
-    },
-    {
-        "appid": 2928560,
-        "name": "RPG Developer Bakin Layout Data Comic"
-    },
-    {
-        "appid": 2928570,
-        "name": "Néro & Sci ∫ Integral Edition"
-    },
-    {
-        "appid": 2928590,
-        "name": "Gaia"
-    },
-    {
-        "appid": 2928600,
-        "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2"
-    },
-    {
-        "appid": 2928610,
-        "name": "There's no Socks"
-    },
-    {
-        "appid": 2928620,
-        "name": "0 2 8"
-    },
-    {
-        "appid": 2928630,
-        "name": "DACHstudio Puzzle Box - Illumarie's fantastic characters"
-    },
-    {
-        "appid": 2928640,
-        "name": "Countryball: World 1930"
     }
 ]

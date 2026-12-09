@@ -1,5 +1,9 @@
 [
     {
+        "appid": 1109630,
+        "name": "コイカツ！ / Koikatsu Party VR"
+    },
+    {
         "appid": 1109650,
         "name": "Hentai Girls Mosaic"
     },
@@ -2789,7 +2793,7 @@
     },
     {
         "appid": 1120370,
-        "name": "場外人生"
+        "name": "Mini Life 場外人生"
     },
     {
         "appid": 1120390,
@@ -11337,7 +11341,7 @@
     },
     {
         "appid": 1155220,
-        "name": "METEORA"
+        "name": "METEORA : The Race Against Spacetime"
     },
     {
         "appid": 1155230,
@@ -36585,7 +36589,7 @@
     },
     {
         "appid": 1259890,
-        "name": "Northern Tale 5: Revival"
+        "name": "Northern Tale 5"
     },
     {
         "appid": 1259900,
@@ -60601,7 +60605,7 @@
     },
     {
         "appid": 1368690,
-        "name": "阴阳罗盘：秦陵"
+        "name": "蛊婆：东海地宫"
     },
     {
         "appid": 1368700,
@@ -70422,6 +70426,10 @@
     {
         "appid": 1412850,
         "name": "Spacelines from the Far Out"
+    },
+    {
+        "appid": 1412860,
+        "name": "Elementality"
     },
     {
         "appid": 1412870,
@@ -98972,6 +98980,10 @@
         "name": "Kuro Tactics"
     },
     {
+        "appid": 1538290,
+        "name": "Forgotten Echoes"
+    },
+    {
         "appid": 1538300,
         "name": "HASTE: Real-Time Card Combat"
     },
@@ -112254,6 +112266,10 @@
     {
         "appid": 1594583,
         "name": "Damage x2 - Chroma Quaternion"
+    },
+    {
+        "appid": 1594590,
+        "name": "Rune Land"
     },
     {
         "appid": 1594610,
@@ -167520,10 +167536,6 @@
         "name": "HornyWars. Adult Only"
     },
     {
-        "appid": 1812640,
-        "name": "Path of Life"
-    },
-    {
         "appid": 1812650,
         "name": "Pixel Game Maker Series Biggerman.io"
     },
@@ -171486,6 +171498,10 @@
     {
         "appid": 1829650,
         "name": "Sekai to Sekai no Mannaka de"
+    },
+    {
+        "appid": 1829690,
+        "name": "Stalk by Stalk"
     },
     {
         "appid": 1829700,
@@ -177561,7 +177577,7 @@
     },
     {
         "appid": 1856270,
-        "name": "Brolections 2022"
+        "name": "Brolections 2027"
     },
     {
         "appid": 1856300,
@@ -189320,10 +189336,6 @@
         "name": "Geballer"
     },
     {
-        "appid": 1910280,
-        "name": "Cold Engines"
-    },
-    {
         "appid": 1910310,
         "name": "Wukong"
     },
@@ -199986,17 +199998,5 @@
     {
         "appid": 1955030,
         "name": "SCP: EVENT CLASSIFIED"
-    },
-    {
-        "appid": 1955040,
-        "name": "The Aquatic Messenger"
-    },
-    {
-        "appid": 1955090,
-        "name": "KeepUp Survival - Tropical Island Map"
-    },
-    {
-        "appid": 1955100,
-        "name": "怯懦 Cowardice"
     }
 ]

@@ -4233,7 +4233,7 @@
     },
     {
         "appid": 46370,
-        "name": "Rig n Roll"
+        "name": "Rig'n'Roll"
     },
     {
         "appid": 46380,
@@ -10645,11 +10645,11 @@
     },
     {
         "appid": 230330,
-        "name": "FINAL FANTASY® XI: Ultimate Collection Seekers Edition"
+        "name": "FINAL FANTASY XI"
     },
     {
         "appid": 230350,
-        "name": "FINAL FANTASY®  XI: Ultimate Collection Seekers Edition"
+        "name": "FINAL FANTASY XI"
     },
     {
         "appid": 230410,
@@ -45169,7 +45169,7 @@
     },
     {
         "appid": 415390,
-        "name": "Viking Saga: The Cursed Ring"
+        "name": "Viking Saga"
     },
     {
         "appid": 415400,
@@ -45393,7 +45393,7 @@
     },
     {
         "appid": 416340,
-        "name": "Viking Saga: New World"
+        "name": "Viking Saga 2"
     },
     {
         "appid": 416360,
@@ -76156,10 +76156,6 @@
         "name": "Fumiko!"
     },
     {
-        "appid": 563830,
-        "name": "Historium VR - Relive the history of Bruges"
-    },
-    {
         "appid": 563840,
         "name": "LOST EMBER"
     },
@@ -78377,7 +78373,7 @@
     },
     {
         "appid": 573720,
-        "name": "Viking Saga: Epic Adventure"
+        "name": "Viking Saga 3"
     },
     {
         "appid": 573730,
@@ -106840,6 +106836,10 @@
         "name": "NASCAR Heat 2 - Free September Toyota Pack"
     },
     {
+        "appid": 703450,
+        "name": "One Man's Poison"
+    },
+    {
         "appid": 703461,
         "name": "RPG Maker MV - Wonderland Music Pack"
     },
@@ -109729,7 +109729,7 @@
     },
     {
         "appid": 716570,
-        "name": "Spellburst!"
+        "name": "Spellflurry"
     },
     {
         "appid": 716580,
@@ -138569,7 +138569,7 @@
     },
     {
         "appid": 846870,
-        "name": "Yooka-Laylee and the Impossible Lair"
+        "name": "Yooka-Laylee and the Impossible Lair: Definitive Edition"
     },
     {
         "appid": 846880,
@@ -140246,6 +140246,10 @@
     {
         "appid": 854080,
         "name": "Dread Trials"
+    },
+    {
+        "appid": 854100,
+        "name": "Cue The Thunder"
     },
     {
         "appid": 854120,
@@ -199994,9 +199998,5 @@
     {
         "appid": 1109570,
         "name": "《文字遊戲》"
-    },
-    {
-        "appid": 1109630,
-        "name": "コイカツ！ / Koikatsu Party VR"
     }
 ]
