@@ -1,9 +1,5 @@
 [
     {
-        "appid": 1955040,
-        "name": "The Aquatic Messenger"
-    },
-    {
         "appid": 1955090,
         "name": "KeepUp Survival - Tropical Island Map"
     },
@@ -205,7 +201,7 @@
     },
     {
         "appid": 1956260,
-        "name": "Cities Virtual Reality"
+        "name": "Cites Virtual Reality, PANCAKES NOW INCLUDED!!!"
     },
     {
         "appid": 1956270,
@@ -15786,10 +15782,6 @@
     {
         "appid": 2028270,
         "name": "Super Vecter Elite Turbo"
-    },
-    {
-        "appid": 2028850,
-        "name": "Bioshock Infinite: Columbia's Finest"
     },
     {
         "appid": 2050040,
@@ -42170,10 +42162,6 @@
     {
         "appid": 2170490,
         "name": "Kind Heart Defenders"
-    },
-    {
-        "appid": 2170500,
-        "name": "Voxella"
     },
     {
         "appid": 2170520,
@@ -114092,6 +114080,10 @@
         "name": "PUSHER - Drug Tycoon"
     },
     {
+        "appid": 2497230,
+        "name": "Deeds Never Crown"
+    },
+    {
         "appid": 2497300,
         "name": "Political Mastery"
     },
@@ -128310,6 +128302,10 @@
     {
         "appid": 2568660,
         "name": "家出王女 - 全年齢版ストーリー&グラフィック追加 DLC"
+    },
+    {
+        "appid": 2568670,
+        "name": "Hollowrift"
     },
     {
         "appid": 2568690,
@@ -173488,6 +173484,10 @@
         "name": "Fantasy Grounds - Devin Night Pack 203: Elemental Undead"
     },
     {
+        "appid": 2794940,
+        "name": "Cultivation Quest"
+    },
+    {
         "appid": 2794960,
         "name": "The Erebus Accord"
     },
@@ -176502,6 +176502,10 @@
     {
         "appid": 2810270,
         "name": "My Rusty Submarine - New Waters"
+    },
+    {
+        "appid": 2810300,
+        "name": "Abstract Strategy Games 40 in 1"
     },
     {
         "appid": 2810320,
@@ -189297,7 +189301,7 @@
     },
     {
         "appid": 2874710,
-        "name": "Football Manager Lifestyle"
+        "name": "Open World Football: Manager's Life"
     },
     {
         "appid": 2874730,
@@ -193398,6 +193402,10 @@
     {
         "appid": 2893990,
         "name": "Ninjas on Trampolines"
+    },
+    {
+        "appid": 2894000,
+        "name": "Vote for Us!"
     },
     {
         "appid": 2894010,
@@ -199990,13 +199998,5 @@
     {
         "appid": 2928520,
         "name": "Recycling Center Simulator"
-    },
-    {
-        "appid": 2928530,
-        "name": "RPG Developer Bakin Layout Data Sci-Fi"
-    },
-    {
-        "appid": 2928550,
-        "name": "RPG Developer Bakin Layout Data Classy"
     }
 ]

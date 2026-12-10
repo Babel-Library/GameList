@@ -809,7 +809,7 @@
     },
     {
         "appid": 7670,
-        "name": "BioShock™"
+        "name": "BioShock™ (2007)"
     },
     {
         "appid": 7730,
@@ -921,7 +921,7 @@
     },
     {
         "appid": 8870,
-        "name": "BioShock Infinite"
+        "name": "BioShock Infinite: Legacy Edition"
     },
     {
         "appid": 8880,
@@ -8676,22 +8676,6 @@
         "name": "Air Conflicts: Pacific Carriers"
     },
     {
-        "appid": 214930,
-        "name": "BioShock Infinite: Clash in the Clouds"
-    },
-    {
-        "appid": 214931,
-        "name": "BioShock Infinite: Burial at Sea - Episode One"
-    },
-    {
-        "appid": 214932,
-        "name": "BioShock Infinite: Burial at Sea - Episode Two"
-    },
-    {
-        "appid": 214933,
-        "name": "BioShock Infinite - Season Pass"
-    },
-    {
         "appid": 214950,
         "name": "Total War: ROME II - Emperor Edition"
     },
@@ -12178,10 +12162,6 @@
     {
         "appid": 244590,
         "name": "Epigenesis"
-    },
-    {
-        "appid": 244610,
-        "name": "BioShock 2: Minerva’s Den"
     },
     {
         "appid": 244690,
@@ -44037,11 +44017,11 @@
     },
     {
         "appid": 409710,
-        "name": "BioShock™ Remastered"
+        "name": "BioShock: Legacy Edition"
     },
     {
         "appid": 409720,
-        "name": "BioShock™ 2 Remastered"
+        "name": "BioShock 2: Legacy Edition"
     },
     {
         "appid": 409730,
@@ -67832,10 +67812,6 @@
         "name": "Birthdays the Beginning"
     },
     {
-        "appid": 525720,
-        "name": "BioShock 2: Minerva's Den Remastered"
-    },
-    {
         "appid": 525730,
         "name": "Fantasy Grounds - New Gods of Mankind - Anointed: Token Pack - Beasts of Naalrinnon Pack"
     },
@@ -88552,6 +88528,10 @@
         "name": "Fantasy Grounds - Cardstock Cowboys: Horrors of the Weird West (Token Pack)"
     },
     {
+        "appid": 619090,
+        "name": "Battle Pirates"
+    },
+    {
         "appid": 619100,
         "name": "Spirit Guide Crucible"
     },
@@ -96798,6 +96778,10 @@
     {
         "appid": 658090,
         "name": "Galaxy Crash"
+    },
+    {
+        "appid": 658100,
+        "name": "Ace of Protectors 2"
     },
     {
         "appid": 658120,
@@ -146129,7 +146113,7 @@
     },
     {
         "appid": 879610,
-        "name": "Girl Mod | GIRLS VR (create + pose in VR)"
+        "name": "Girl Mod | Character Creator"
     },
     {
         "appid": 879620,
@@ -199998,5 +199982,21 @@
     {
         "appid": 1109570,
         "name": "《文字遊戲》"
+    },
+    {
+        "appid": 1109630,
+        "name": "コイカツ！ / Koikatsu Party VR"
+    },
+    {
+        "appid": 1109650,
+        "name": "Hentai Girls Mosaic"
+    },
+    {
+        "appid": 1109660,
+        "name": "Age of Fear 5: The Day of the Rat"
+    },
+    {
+        "appid": 1109680,
+        "name": "Regiments"
     }
 ]

@@ -1,5 +1,13 @@
 [
     {
+        "appid": 2928530,
+        "name": "RPG Developer Bakin Layout Data Sci-Fi"
+    },
+    {
+        "appid": 2928550,
+        "name": "RPG Developer Bakin Layout Data Classy"
+    },
+    {
         "appid": 2928560,
         "name": "RPG Developer Bakin Layout Data Comic"
     },
@@ -7006,6 +7014,10 @@
     {
         "appid": 2962520,
         "name": "紫羅蘭之歌"
+    },
+    {
+        "appid": 2962530,
+        "name": "星覺少女"
     },
     {
         "appid": 2962550,
@@ -35832,10 +35844,6 @@
         "name": "El Conquista"
     },
     {
-        "appid": 3106160,
-        "name": "A-Train 9 V5.0 : Japan Train Simulator Ultimate Edition"
-    },
-    {
         "appid": 3106200,
         "name": "Muramasa Burden"
     },
@@ -37429,7 +37437,7 @@
     },
     {
         "appid": 3113920,
-        "name": "Super Animals TD"
+        "name": "Barnhaven TD"
     },
     {
         "appid": 3113940,
@@ -39397,7 +39405,7 @@
     },
     {
         "appid": 3123420,
-        "name": "领航员计划 Navigator Project"
+        "name": "Navigator Project"
     },
     {
         "appid": 3123450,
@@ -52646,6 +52654,10 @@
     {
         "appid": 3191370,
         "name": "Summer Snow Day"
+    },
+    {
+        "appid": 3191380,
+        "name": "Dotz"
     },
     {
         "appid": 3191390,
@@ -71642,6 +71654,10 @@
     {
         "appid": 3293420,
         "name": "JENNY"
+    },
+    {
+        "appid": 3293440,
+        "name": "Spellblade"
     },
     {
         "appid": 3293460,
@@ -91260,6 +91276,10 @@
         "name": "Jailbreak Assault"
     },
     {
+        "appid": 3389160,
+        "name": "Dicegeon"
+    },
+    {
         "appid": 3389200,
         "name": "我的恋爱逃生攻略 Love to Live"
     },
@@ -102897,7 +102917,7 @@
     },
     {
         "appid": 3446850,
-        "name": "Skufs VS Quadrobers"
+        "name": "Men VS Furries: Co-op"
     },
     {
         "appid": 3446860,
@@ -108782,6 +108802,10 @@
     {
         "appid": 3478060,
         "name": "宫三国"
+    },
+    {
+        "appid": 3478070,
+        "name": "Mechshire Saga"
     },
     {
         "appid": 3478100,
@@ -120740,6 +120764,10 @@
         "name": "WEGO World War II: Stalingrad"
     },
     {
+        "appid": 3547060,
+        "name": "Alley Rats"
+    },
+    {
         "appid": 3547120,
         "name": "Squars: Incremental Defense"
     },
@@ -122666,6 +122694,10 @@
     {
         "appid": 3556570,
         "name": "Free Solitaire - Nature"
+    },
+    {
+        "appid": 3556580,
+        "name": "Duckets"
     },
     {
         "appid": 3556600,
@@ -126524,6 +126556,10 @@
         "name": "Sudden Attack Zero Point"
     },
     {
+        "appid": 3576090,
+        "name": "Birchwood"
+    },
+    {
         "appid": 3576110,
         "name": "Memories with You"
     },
@@ -128418,6 +128454,10 @@
     {
         "appid": 3584870,
         "name": "Lucha Chess"
+    },
+    {
+        "appid": 3584880,
+        "name": "L7 PROJECT"
     },
     {
         "appid": 3584900,
@@ -145076,6 +145116,10 @@
         "name": "Sky & Soul"
     },
     {
+        "appid": 3668000,
+        "name": "Wardens of the Wall"
+    },
+    {
         "appid": 3668050,
         "name": "FIND KITTENS 3: Steampunk - Coloring Book"
     },
@@ -146442,10 +146486,6 @@
     {
         "appid": 3675540,
         "name": "The Darkness Delivers"
-    },
-    {
-        "appid": 3675560,
-        "name": "Airport Security Simulator"
     },
     {
         "appid": 3675570,
@@ -148082,6 +148122,10 @@
     {
         "appid": 3684540,
         "name": "Capybara Cafe  Chronicles"
+    },
+    {
+        "appid": 3684560,
+        "name": "Semantichords"
     },
     {
         "appid": 3684590,
@@ -155630,6 +155674,10 @@
     {
         "appid": 3725010,
         "name": "Cloud Popper (Toddler/Early Years Game)"
+    },
+    {
+        "appid": 3725020,
+        "name": "GuaraPotion Deckbuilder"
     },
     {
         "appid": 3725050,
@@ -163404,6 +163452,10 @@
         "name": "Pinballers"
     },
     {
+        "appid": 3768470,
+        "name": "Hall Pass"
+    },
+    {
         "appid": 3768490,
         "name": "Quantum Threshold"
     },
@@ -167074,6 +167126,10 @@
     {
         "appid": 3789690,
         "name": "The Great Serpent Beholds"
+    },
+    {
+        "appid": 3789710,
+        "name": "THE ARMED SIBLINGS"
     },
     {
         "appid": 3789730,
@@ -173705,7 +173761,7 @@
     },
     {
         "appid": 3824590,
-        "name": "Decision Point: Battlegroup Operational Simulator"
+        "name": "Decision Point"
     },
     {
         "appid": 3824600,
@@ -176654,10 +176710,6 @@
     {
         "appid": 3839680,
         "name": "BLIGHTFALL"
-    },
-    {
-        "appid": 3839690,
-        "name": "Valley"
     },
     {
         "appid": 3839710,
@@ -184769,7 +184821,7 @@
     },
     {
         "appid": 3879020,
-        "name": "Rinny Platformer Rage Game"
+        "name": "Blazin' Rinny"
     },
     {
         "appid": 3879060,
@@ -186482,6 +186534,10 @@
     {
         "appid": 3886540,
         "name": "Plosk"
+    },
+    {
+        "appid": 3886550,
+        "name": "Twin Peaks: The Game"
     },
     {
         "appid": 3886560,
@@ -191384,6 +191440,10 @@
         "name": "Hentai Bae Sunny"
     },
     {
+        "appid": 3911580,
+        "name": "Eclipse"
+    },
+    {
         "appid": 3911600,
         "name": "SCRATCH CO."
     },
@@ -194672,6 +194732,10 @@
         "name": "Still House"
     },
     {
+        "appid": 3927860,
+        "name": "Omenwake"
+    },
+    {
         "appid": 3927890,
         "name": "Fleet Craft"
     },
@@ -194986,6 +195050,10 @@
     {
         "appid": 3929510,
         "name": "Killer Situation"
+    },
+    {
+        "appid": 3929520,
+        "name": "Last Morsel"
     },
     {
         "appid": 3929530,
@@ -199930,73 +199998,5 @@
     {
         "appid": 3953020,
         "name": "Silence of the Truth: Origins"
-    },
-    {
-        "appid": 3953050,
-        "name": "广式双马尾的报恩"
-    },
-    {
-        "appid": 3953060,
-        "name": "银河守卫战 Galaxy Defense War"
-    },
-    {
-        "appid": 3953070,
-        "name": "DATA DUTY"
-    },
-    {
-        "appid": 3953080,
-        "name": "Melon Bounce"
-    },
-    {
-        "appid": 3953110,
-        "name": "The Uninvited 2: Let Nothing You Dismay"
-    },
-    {
-        "appid": 3953120,
-        "name": "Snapshots"
-    },
-    {
-        "appid": 3953130,
-        "name": "独鸢恋章-Floral Ink from Hibiscus"
-    },
-    {
-        "appid": 3953140,
-        "name": "The Canary"
-    },
-    {
-        "appid": 3953160,
-        "name": "Human Farm - Investigation -"
-    },
-    {
-        "appid": 3953180,
-        "name": "Mamorukun ReCurse! ART BOOK -FULULU JIGOKUDANI'S DAIMEIKAI REIWA KETTEIBAN-"
-    },
-    {
-        "appid": 3953190,
-        "name": "Catch These Hands"
-    },
-    {
-        "appid": 3953220,
-        "name": "Afterschool: Reel Danger"
-    },
-    {
-        "appid": 3953240,
-        "name": "Gay Sex Simulator"
-    },
-    {
-        "appid": 3953250,
-        "name": "Sweet Pet"
-    },
-    {
-        "appid": 3953280,
-        "name": "BIRDHOUSE"
-    },
-    {
-        "appid": 3953330,
-        "name": "Hentai Tales: Office Sex Handler"
-    },
-    {
-        "appid": 3953340,
-        "name": "Meow's Meow"
     }
 ]

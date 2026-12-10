@@ -1,21 +1,5 @@
 [
     {
-        "appid": 1109630,
-        "name": "コイカツ！ / Koikatsu Party VR"
-    },
-    {
-        "appid": 1109650,
-        "name": "Hentai Girls Mosaic"
-    },
-    {
-        "appid": 1109660,
-        "name": "Age of Fear 5: The Day of the Rat"
-    },
-    {
-        "appid": 1109680,
-        "name": "Regiments"
-    },
-    {
         "appid": 1109690,
         "name": "Asterix & Obelix XXL 3  - The Crystal Menhir"
     },
@@ -50872,6 +50856,10 @@
         "name": "CHALICE"
     },
     {
+        "appid": 1328330,
+        "name": "Unbroken Soul"
+    },
+    {
         "appid": 1328340,
         "name": "TIGER GAME ASSETS GAME ICONS"
     },
@@ -77549,7 +77537,7 @@
     },
     {
         "appid": 1443510,
-        "name": "Syberia: the World Before - Pre-Purchase Bonus - Digital Artbook"
+        "name": "Syberia: the World Before - Digital Artbook"
     },
     {
         "appid": 1443530,
@@ -87444,6 +87432,10 @@
         "name": "Shadow Lost"
     },
     {
+        "appid": 1486680,
+        "name": "The Eldwaters"
+    },
+    {
         "appid": 1486690,
         "name": "Flower in the Snow - Resurrection"
     },
@@ -92597,7 +92589,7 @@
     },
     {
         "appid": 1508790,
-        "name": "仙妖宗门"
+        "name": "Shot and Blade"
     },
     {
         "appid": 1508800,
@@ -144168,6 +144160,10 @@
         "name": "Crysis Remastered"
     },
     {
+        "appid": 1715140,
+        "name": "Glimmerdeep"
+    },
+    {
         "appid": 1715160,
         "name": "Howloween Hero"
     },
@@ -169724,10 +169720,6 @@
         "name": "萌宠方块派对 Yippy cube"
     },
     {
-        "appid": 1822090,
-        "name": "寻光 Find the Light"
-    },
-    {
         "appid": 1822100,
         "name": "Mirror Party Ringtone"
     },
@@ -186616,6 +186608,10 @@
         "name": "Rail Route: The Story of Jozic"
     },
     {
+        "appid": 1896910,
+        "name": "Avalons"
+    },
+    {
         "appid": 1896930,
         "name": "Elephant's Graveyard"
     },
@@ -193061,7 +193057,7 @@
     },
     {
         "appid": 1927200,
-        "name": "near the fear"
+        "name": "Near The Fear"
     },
     {
         "appid": 1927220,
@@ -199197,7 +199193,7 @@
     },
     {
         "appid": 1951840,
-        "name": "Dungeoneer"
+        "name": "Undetermined"
     },
     {
         "appid": 1951870,
@@ -199998,5 +199994,9 @@
     {
         "appid": 1955030,
         "name": "SCP: EVENT CLASSIFIED"
+    },
+    {
+        "appid": 1955040,
+        "name": "The Aquatic Messenger"
     }
 ]
