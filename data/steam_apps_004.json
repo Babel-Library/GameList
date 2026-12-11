@@ -1,5 +1,33 @@
 [
     {
+        "appid": 2928450,
+        "name": "BRUTUS MAXIMUS"
+    },
+    {
+        "appid": 2928460,
+        "name": "Gemwielders"
+    },
+    {
+        "appid": 2928470,
+        "name": "WW2: Bunker Simulator - Origins"
+    },
+    {
+        "appid": 2928480,
+        "name": "BossCrafter"
+    },
+    {
+        "appid": 2928490,
+        "name": "Melon Man"
+    },
+    {
+        "appid": 2928500,
+        "name": "Endless Casual Drive"
+    },
+    {
+        "appid": 2928520,
+        "name": "Recycling Center Simulator"
+    },
+    {
         "appid": 2928530,
         "name": "RPG Developer Bakin Layout Data Sci-Fi"
     },
@@ -5412,12 +5440,20 @@
         "name": "One Room Nightmare"
     },
     {
+        "appid": 2955110,
+        "name": "Power Water Rangers"
+    },
+    {
         "appid": 2955120,
         "name": "Card Summoner"
     },
     {
         "appid": 2955150,
         "name": "Deals With Witch"
+    },
+    {
+        "appid": 2955170,
+        "name": "Bird Hunt: Idle Rampage"
     },
     {
         "appid": 2955180,
@@ -7017,7 +7053,7 @@
     },
     {
         "appid": 2962530,
-        "name": "星覺少女"
+        "name": "The Luminary Maidens"
     },
     {
         "appid": 2962550,
@@ -18604,6 +18640,10 @@
         "name": "GastroRun"
     },
     {
+        "appid": 3020900,
+        "name": "Delivery Girl Wants to Be a Hero!"
+    },
+    {
         "appid": 3020950,
         "name": "Creature Park"
     },
@@ -19506,6 +19546,10 @@
     {
         "appid": 3025910,
         "name": "Birdcage: A Tale of Sorrow"
+    },
+    {
+        "appid": 3025960,
+        "name": "Pure Nylon"
     },
     {
         "appid": 3025980,
@@ -55360,6 +55404,10 @@
         "name": "Steel Division 2 - Reinforcement Pack #15 - Valley of Death"
     },
     {
+        "appid": 3204570,
+        "name": "C2135"
+    },
+    {
         "appid": 3204580,
         "name": "喜丧-美术设定集"
     },
@@ -59410,6 +59458,10 @@
     {
         "appid": 3225690,
         "name": "Agent Forest"
+    },
+    {
+        "appid": 3225710,
+        "name": "The Fall of Sil Myrrha"
     },
     {
         "appid": 3225720,
@@ -74836,6 +74888,10 @@
         "name": "Aether Abyss"
     },
     {
+        "appid": 3308730,
+        "name": "Metropolis Origins"
+    },
+    {
         "appid": 3308800,
         "name": "银河先锋"
     },
@@ -83656,6 +83712,10 @@
         "name": "Dragon Fist VR - Masters of Death"
     },
     {
+        "appid": 3352230,
+        "name": "Mine Match"
+    },
+    {
         "appid": 3352240,
         "name": "Raiders of Blackveil"
     },
@@ -83706,6 +83766,10 @@
     {
         "appid": 3352480,
         "name": "Northgard - Hafgufa, Clan of the Turtle"
+    },
+    {
+        "appid": 3352490,
+        "name": "Besiege Together"
     },
     {
         "appid": 3352560,
@@ -84694,6 +84758,10 @@
     {
         "appid": 3357310,
         "name": "ASUKA x Redline Reverie"
+    },
+    {
+        "appid": 3357320,
+        "name": "SCORCHFRONT"
     },
     {
         "appid": 3357330,
@@ -96805,7 +96873,7 @@
     },
     {
         "appid": 3416330,
-        "name": "Tapestry - Digital Edition"
+        "name": "Tapestry"
     },
     {
         "appid": 3416350,
@@ -108442,6 +108510,10 @@
     {
         "appid": 3475750,
         "name": "FLOWorlds"
+    },
+    {
+        "appid": 3475760,
+        "name": "The Heart of panelka"
     },
     {
         "appid": 3475770,
@@ -129632,6 +129704,10 @@
         "name": "Bloodright"
     },
     {
+        "appid": 3590800,
+        "name": "Moorpi's Lab"
+    },
+    {
         "appid": 3590820,
         "name": "珠宝之王"
     },
@@ -147942,6 +148018,10 @@
     {
         "appid": 3683610,
         "name": "Strip Me Down: Office Worker"
+    },
+    {
+        "appid": 3683640,
+        "name": "Rage Climb: The Tower!"
     },
     {
         "appid": 3683680,
@@ -174685,7 +174765,7 @@
     },
     {
         "appid": 3829590,
-        "name": "Stilton's Spire"
+        "name": "Mice To Mars"
     },
     {
         "appid": 3829600,
@@ -188916,6 +188996,10 @@
         "name": "Dobro Goranku"
     },
     {
+        "appid": 3898030,
+        "name": "Summer Daze: Ifeyo's Adventure"
+    },
+    {
         "appid": 3898040,
         "name": "Nations"
     },
@@ -199914,89 +199998,5 @@
     {
         "appid": 3952460,
         "name": "NEON"
-    },
-    {
-        "appid": 3952490,
-        "name": "Fantasy Formula"
-    },
-    {
-        "appid": 3952510,
-        "name": "Volley Guns"
-    },
-    {
-        "appid": 3952520,
-        "name": "Haggle Battle"
-    },
-    {
-        "appid": 3952540,
-        "name": "Birdseed"
-    },
-    {
-        "appid": 3952570,
-        "name": "They Walk Beyond"
-    },
-    {
-        "appid": 3952590,
-        "name": "Noah & The Cosmic Cleanup"
-    },
-    {
-        "appid": 3952620,
-        "name": "Snack Shop Simulator"
-    },
-    {
-        "appid": 3952630,
-        "name": "RHL 20XX"
-    },
-    {
-        "appid": 3952640,
-        "name": "Virtual Fighter Maneuvers"
-    },
-    {
-        "appid": 3952680,
-        "name": "Backrooms Maze 2D"
-    },
-    {
-        "appid": 3952720,
-        "name": "Destiny 2: Triumphant Rewards Silver Bundle"
-    },
-    {
-        "appid": 3952760,
-        "name": "Fuga: Melodies of Steel (Manga) Vol. 8"
-    },
-    {
-        "appid": 3952790,
-        "name": "Desktop Rave: Idle Audio Club"
-    },
-    {
-        "appid": 3952820,
-        "name": "Desserted"
-    },
-    {
-        "appid": 3952880,
-        "name": "Chill & Reel"
-    },
-    {
-        "appid": 3952890,
-        "name": "By Your Hands"
-    },
-    {
-        "appid": 3952930,
-        "name": "仙旅异闻录"
-    },
-    {
-        "appid": 3952960,
-        "name": "Lythia: Sigil of Lust - Additional Adult Story & Graphics DLC"
-    },
-    {
-        "appid": 3952990,
-        "name": "Chrono Impact"
-    },
-    {
-        "appid": 3953000,
-        "name": "Action Study Runner"
-    },
-    {
-        "appid": 3953020,
-        "name": "Silence of the Truth: Origins"
     }
 ]

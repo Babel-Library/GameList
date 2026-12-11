@@ -1,5 +1,9 @@
 [
     {
+        "appid": 1109680,
+        "name": "Regiments"
+    },
+    {
         "appid": 1109690,
         "name": "Asterix & Obelix XXL 3  - The Crystal Menhir"
     },
@@ -4317,7 +4321,7 @@
     },
     {
         "appid": 1124680,
-        "name": "SLIME LOL"
+        "name": "Slime Forever"
     },
     {
         "appid": 1124700,
@@ -11614,10 +11618,6 @@
     {
         "appid": 1156330,
         "name": "Dead Simple 21"
-    },
-    {
-        "appid": 1156350,
-        "name": "Epifrog"
     },
     {
         "appid": 1156360,
@@ -142124,6 +142124,10 @@
         "name": "Annihilate The Spance"
     },
     {
+        "appid": 1706370,
+        "name": "Artificial General Intelligence"
+    },
+    {
         "appid": 1706390,
         "name": "renderB"
     },
@@ -179068,6 +179072,10 @@
         "name": "B-1LL1"
     },
     {
+        "appid": 1863640,
+        "name": "Anarchy Golf"
+    },
+    {
         "appid": 1863650,
         "name": "Van Van Up!"
     },
@@ -199990,13 +199998,5 @@
     {
         "appid": 1955010,
         "name": "Hard Ball Wikie"
-    },
-    {
-        "appid": 1955030,
-        "name": "SCP: EVENT CLASSIFIED"
-    },
-    {
-        "appid": 1955040,
-        "name": "The Aquatic Messenger"
     }
 ]

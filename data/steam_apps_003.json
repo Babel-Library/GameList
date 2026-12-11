@@ -1,5 +1,13 @@
 [
     {
+        "appid": 1955030,
+        "name": "SCP: EVENT CLASSIFIED"
+    },
+    {
+        "appid": 1955040,
+        "name": "The Aquatic Messenger"
+    },
+    {
         "appid": 1955090,
         "name": "KeepUp Survival - Tropical Island Map"
     },
@@ -52644,10 +52652,6 @@
         "name": "Bubble Siege"
     },
     {
-        "appid": 2216570,
-        "name": "PROJECT NULL"
-    },
-    {
         "appid": 2216580,
         "name": "Lost in Darkness"
     },
@@ -54890,6 +54894,10 @@
     {
         "appid": 2226510,
         "name": "Rune Monsters"
+    },
+    {
+        "appid": 2226530,
+        "name": "Project Cerebrate"
     },
     {
         "appid": 2226550,
@@ -80724,10 +80732,6 @@
         "name": "Scrap Warden"
     },
     {
-        "appid": 2344890,
-        "name": "破洞小世界 呆望窗  Hole Small World"
-    },
-    {
         "appid": 2344930,
         "name": "Endless Tower"
     },
@@ -96272,6 +96276,10 @@
         "name": "Holy Ship"
     },
     {
+        "appid": 2411680,
+        "name": "Back 4 Blood 2"
+    },
+    {
         "appid": 2411700,
         "name": "Tribe XR - Lifetime Subscription"
     },
@@ -107950,6 +107958,10 @@
     {
         "appid": 2467230,
         "name": "锚点降临-近未来科幻RPG"
+    },
+    {
+        "appid": 2467240,
+        "name": "Lost Order"
     },
     {
         "appid": 2467250,
@@ -127909,7 +127921,7 @@
     },
     {
         "appid": 2566870,
-        "name": "Plinko : Ball Falling 3D-2D"
+        "name": "Plinko : Ball Fall"
     },
     {
         "appid": 2566880,
@@ -129386,6 +129398,10 @@
     {
         "appid": 2574690,
         "name": "Clarent Saga: Prologue"
+    },
+    {
+        "appid": 2574710,
+        "name": "Tales of the Abyss Reprise"
     },
     {
         "appid": 2574760,
@@ -154496,6 +154512,10 @@
         "name": "X4: Timelines"
     },
     {
+        "appid": 2700350,
+        "name": "Navalis"
+    },
+    {
         "appid": 2700370,
         "name": "Vector Bias"
     },
@@ -157548,6 +157568,10 @@
         "name": "SysOps Simulator"
     },
     {
+        "appid": 2715540,
+        "name": "STAR WARS: Knights of the Old Republic Remake™"
+    },
+    {
         "appid": 2715550,
         "name": "Crown of Exile"
     },
@@ -159106,10 +159130,6 @@
     {
         "appid": 2722740,
         "name": "Watermelon Suika Game"
-    },
-    {
-        "appid": 2722760,
-        "name": "Intruder Alert"
     },
     {
         "appid": 2722770,
@@ -165061,7 +165081,7 @@
     },
     {
         "appid": 2752400,
-        "name": "Ai Chan powered by OpenAI"
+        "name": "DiPA"
     },
     {
         "appid": 2752440,
@@ -170848,6 +170868,10 @@
         "name": "Waven - Drhell's Bells Pack"
     },
     {
+        "appid": 2781080,
+        "name": "AUTO KILLER MECHA"
+    },
+    {
         "appid": 2781120,
         "name": "Temporal Distortion"
     },
@@ -172206,6 +172230,10 @@
     {
         "appid": 2788160,
         "name": "Sakura Bunny Girls 2"
+    },
+    {
+        "appid": 2788170,
+        "name": "Mergers & Annihilations"
     },
     {
         "appid": 2788200,
@@ -177366,6 +177394,10 @@
     {
         "appid": 2814910,
         "name": "The Aquarium does not dance"
+    },
+    {
+        "appid": 2814920,
+        "name": "Dead Eden"
     },
     {
         "appid": 2814930,
@@ -183326,10 +183358,6 @@
     {
         "appid": 2844360,
         "name": "Mischief"
-    },
-    {
-        "appid": 2844400,
-        "name": "Miner Clicker"
     },
     {
         "appid": 2844430,
@@ -199970,33 +199998,5 @@
     {
         "appid": 2928430,
         "name": "Bullet Rain"
-    },
-    {
-        "appid": 2928450,
-        "name": "BRUTUS MAXIMUS"
-    },
-    {
-        "appid": 2928460,
-        "name": "Gemwielders"
-    },
-    {
-        "appid": 2928470,
-        "name": "WW2: Bunker Simulator - Origins"
-    },
-    {
-        "appid": 2928480,
-        "name": "BossCrafter"
-    },
-    {
-        "appid": 2928490,
-        "name": "Melon Man"
-    },
-    {
-        "appid": 2928500,
-        "name": "Endless Casual Drive"
-    },
-    {
-        "appid": 2928520,
-        "name": "Recycling Center Simulator"
     }
 ]

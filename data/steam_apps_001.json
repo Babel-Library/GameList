@@ -56424,6 +56424,10 @@
         "name": "Roomie Romance"
     },
     {
+        "appid": 467730,
+        "name": "Dungeon Lord"
+    },
+    {
         "appid": 467740,
         "name": "Swim Meet"
     },
@@ -89798,10 +89802,6 @@
     {
         "appid": 623920,
         "name": "Chicago 1930 : The Prohibition"
-    },
-    {
-        "appid": 623930,
-        "name": "Solaria Moon"
     },
     {
         "appid": 623940,
@@ -146484,6 +146484,10 @@
         "name": "Plumber: the Pipe Rush"
     },
     {
+        "appid": 881630,
+        "name": "Return of Warrior"
+    },
+    {
         "appid": 881660,
         "name": "Pinball Wicked - Supporter Upgrade"
     },
@@ -199994,9 +199998,5 @@
     {
         "appid": 1109660,
         "name": "Age of Fear 5: The Day of the Rat"
-    },
-    {
-        "appid": 1109680,
-        "name": "Regiments"
     }
 ]
