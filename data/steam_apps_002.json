@@ -18168,6 +18168,10 @@
         "name": "Elette Fragments"
     },
     {
+        "appid": 1181370,
+        "name": "Chronofarm"
+    },
+    {
         "appid": 1181390,
         "name": "ID-EGO"
     },
@@ -58128,10 +58132,6 @@
         "name": "Zombies Must Die"
     },
     {
-        "appid": 1359860,
-        "name": "SKYLECT"
-    },
-    {
         "appid": 1359880,
         "name": "Krum - Battle Arena - Yatur Warrior Skin"
     },
@@ -86294,6 +86294,10 @@
     {
         "appid": 1481880,
         "name": "Invincible Fins"
+    },
+    {
+        "appid": 1481890,
+        "name": "Black Ocean"
     },
     {
         "appid": 1481900,
@@ -160744,6 +160748,10 @@
         "name": "Hamster Blitz!"
     },
     {
+        "appid": 1787200,
+        "name": "Like Riding a Bike"
+    },
+    {
         "appid": 1787210,
         "name": "YOKAIWARE"
     },
@@ -199990,13 +199998,5 @@
     {
         "appid": 1954990,
         "name": "Wieldo"
-    },
-    {
-        "appid": 1955000,
-        "name": "3D PUZZLE - Alchemist House"
-    },
-    {
-        "appid": 1955010,
-        "name": "Hard Ball Wikie"
     }
 ]
