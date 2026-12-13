@@ -1,5 +1,13 @@
 [
     {
+        "appid": 2928330,
+        "name": "MASH VP! Re:VISION"
+    },
+    {
+        "appid": 2928340,
+        "name": "Holy Clash Cards"
+    },
+    {
         "appid": 2928350,
         "name": "Wolfstone Pine"
     },
@@ -20394,6 +20402,10 @@
     {
         "appid": 3030470,
         "name": "You Belong in the Stars"
+    },
+    {
+        "appid": 3030480,
+        "name": "Slibe"
     },
     {
         "appid": 3030490,
@@ -49944,6 +49956,10 @@
         "name": "Magic Construct - 魔力构造"
     },
     {
+        "appid": 3176990,
+        "name": "Enchanted Village"
+    },
+    {
         "appid": 3177010,
         "name": "Don't Mess With Bober"
     },
@@ -59094,6 +59110,10 @@
     {
         "appid": 3223470,
         "name": "Conquero : Rise or Kneel"
+    },
+    {
+        "appid": 3223480,
+        "name": "Nomad Doctrine: MMO RTS"
     },
     {
         "appid": 3223490,
@@ -102914,6 +102934,10 @@
     {
         "appid": 3446270,
         "name": "波粒狂潮 Infinity Boli"
+    },
+    {
+        "appid": 3446280,
+        "name": "ScubaGlyphs"
     },
     {
         "appid": 3446300,
@@ -177688,6 +177712,10 @@
         "name": "Bank"
     },
     {
+        "appid": 3844050,
+        "name": "Keycap Rogue"
+    },
+    {
         "appid": 3844060,
         "name": "LightSouls"
     },
@@ -199970,33 +199998,5 @@
     {
         "appid": 3952040,
         "name": "Until It Ends"
-    },
-    {
-        "appid": 3952050,
-        "name": "Turtle Game"
-    },
-    {
-        "appid": 3952070,
-        "name": "Nitro Turtles"
-    },
-    {
-        "appid": 3952080,
-        "name": "FEARSFROMARS"
-    },
-    {
-        "appid": 3952090,
-        "name": "DICERAY"
-    },
-    {
-        "appid": 3952110,
-        "name": "Laurel's Day"
-    },
-    {
-        "appid": 3952130,
-        "name": "Skadi Tower"
-    },
-    {
-        "appid": 3952140,
-        "name": "Scarred Steel"
     }
 ]

@@ -88249,7 +88249,7 @@
     },
     {
         "appid": 2377480,
-        "name": "Suds"
+        "name": "The Suds"
     },
     {
         "appid": 2377490,
@@ -123430,6 +123430,10 @@
     {
         "appid": 2544690,
         "name": "Summer Sprint"
+    },
+    {
+        "appid": 2544700,
+        "name": "Varkij: Dream and Nightmare Artbook"
     },
     {
         "appid": 2544720,
@@ -189812,6 +189816,10 @@
         "name": "Fluxed"
     },
     {
+        "appid": 2876690,
+        "name": "CoreVR Mature DLC"
+    },
+    {
         "appid": 2876700,
         "name": "Don't Mind Liam"
     },
@@ -199990,13 +199998,5 @@
     {
         "appid": 2928280,
         "name": "Crime Simulator: Playgrounds"
-    },
-    {
-        "appid": 2928330,
-        "name": "MASH VP! Re:VISION"
-    },
-    {
-        "appid": 2928340,
-        "name": "Holy Clash Cards"
     }
 ]

@@ -1,5 +1,33 @@
 [
     {
+        "appid": 3952050,
+        "name": "Turtle Game"
+    },
+    {
+        "appid": 3952070,
+        "name": "Nitro Turtles"
+    },
+    {
+        "appid": 3952080,
+        "name": "FEARSFROMARS"
+    },
+    {
+        "appid": 3952090,
+        "name": "DICERAY"
+    },
+    {
+        "appid": 3952110,
+        "name": "Laurel's Day"
+    },
+    {
+        "appid": 3952130,
+        "name": "Skadi Tower"
+    },
+    {
+        "appid": 3952140,
+        "name": "Scarred Steel"
+    },
+    {
         "appid": 3952160,
         "name": "Detective Pig"
     },
@@ -15106,6 +15134,10 @@
     {
         "appid": 4033840,
         "name": "Vicky The Fox"
+    },
+    {
+        "appid": 4033850,
+        "name": "Broken Harbours"
     },
     {
         "appid": 4033920,
@@ -55836,6 +55868,10 @@
         "name": "WildBorn"
     },
     {
+        "appid": 4251390,
+        "name": "Path To Idle"
+    },
+    {
         "appid": 4251400,
         "name": "Live Rise!!: 4K Fever - Official Beatmaps Pack"
     },
@@ -56402,6 +56438,10 @@
     {
         "appid": 4254050,
         "name": "Retroneer"
+    },
+    {
+        "appid": 4254080,
+        "name": "Runefell"
     },
     {
         "appid": 4254090,
@@ -64986,6 +65026,10 @@
     {
         "appid": 4297640,
         "name": "Incretyper"
+    },
+    {
+        "appid": 4297650,
+        "name": "Stressed Bob VR"
     },
     {
         "appid": 4297670,
@@ -90212,6 +90256,10 @@
         "name": "Pawn Pleasure"
     },
     {
+        "appid": 4443540,
+        "name": "Fickle"
+    },
+    {
         "appid": 4443560,
         "name": "The Tape: Origins"
     },
@@ -109920,6 +109968,10 @@
         "name": "The Great Hebrew Rescue"
     },
     {
+        "appid": 4547100,
+        "name": "Natural Causes"
+    },
+    {
         "appid": 4547110,
         "name": "Vaethorn: Realm of Legends"
     },
@@ -112810,6 +112862,10 @@
     {
         "appid": 4562310,
         "name": "Ultimate Classic Car Racing 2"
+    },
+    {
+        "appid": 4562370,
+        "name": "LOWBORN"
     },
     {
         "appid": 4562390,
@@ -117074,6 +117130,10 @@
     {
         "appid": 4584550,
         "name": "Nightmaze"
+    },
+    {
+        "appid": 4584590,
+        "name": "Dear Diary"
     },
     {
         "appid": 4584610,
@@ -137872,6 +137932,10 @@
         "name": "Aptacris : Dipolos Anomalia"
     },
     {
+        "appid": 4704280,
+        "name": "Getaway Gang"
+    },
+    {
         "appid": 4704300,
         "name": "City Cleaning 2"
     },
@@ -153436,6 +153500,10 @@
         "name": "Mr. E's Magic Maze"
     },
     {
+        "appid": 4800170,
+        "name": "Equilateral Rush"
+    },
+    {
         "appid": 4800210,
         "name": "Shadows of Absence"
     },
@@ -156022,6 +156090,10 @@
     {
         "appid": 4817090,
         "name": "BitBuddy"
+    },
+    {
+        "appid": 4817110,
+        "name": "RPG Reactor"
     },
     {
         "appid": 4817150,
@@ -168512,6 +168584,10 @@
         "name": "The Pathbound Wayfarer"
     },
     {
+        "appid": 4882270,
+        "name": "Vestigia"
+    },
+    {
         "appid": 4882280,
         "name": "Tidy Up: Spaceship"
     },
@@ -180380,6 +180456,10 @@
         "name": "温泉井"
     },
     {
+        "appid": 4944050,
+        "name": "UPWASH"
+    },
+    {
         "appid": 4944070,
         "name": "HITMAN WOA - The Getaway Pack"
     },
@@ -188968,6 +189048,22 @@
         "name": "Roulettegeddon"
     },
     {
+        "appid": 4990480,
+        "name": "Congratulations On Your Purchase - Say My Name"
+    },
+    {
+        "appid": 4990490,
+        "name": "Congratulations On Your Purchase - Reserved For You"
+    },
+    {
+        "appid": 4990500,
+        "name": "Congratulations On Your Purchase - The Private Fitting"
+    },
+    {
+        "appid": 4990510,
+        "name": "Congratulations On Your Purchase - The Spotlight Follows You"
+    },
+    {
         "appid": 4990520,
         "name": "NOODS Maker"
     },
@@ -193218,6 +193314,10 @@
     {
         "appid": 5014080,
         "name": "藏凶镇"
+    },
+    {
+        "appid": 5014140,
+        "name": "Sojourney"
     },
     {
         "appid": 5014200,
@@ -199898,105 +199998,5 @@
     {
         "appid": 5050460,
         "name": "Butterfly Æffect: Papillons à Quatre Mains"
-    },
-    {
-        "appid": 5050500,
-        "name": "层界异闻录"
-    },
-    {
-        "appid": 5050510,
-        "name": "Attention Shoppers"
-    },
-    {
-        "appid": 5050520,
-        "name": "Moving Company Simulator"
-    },
-    {
-        "appid": 5050550,
-        "name": "Ponzi Simulator"
-    },
-    {
-        "appid": 5050580,
-        "name": "Uninstall Me"
-    },
-    {
-        "appid": 5050590,
-        "name": "Irish Sport Manager"
-    },
-    {
-        "appid": 5050610,
-        "name": "The Count is Down for Blood"
-    },
-    {
-        "appid": 5050630,
-        "name": "Cube on a Leash"
-    },
-    {
-        "appid": 5050640,
-        "name": "Package Piles: Tidy Up The Warehouse!"
-    },
-    {
-        "appid": 5050650,
-        "name": "Broken Orbits"
-    },
-    {
-        "appid": 5050660,
-        "name": "The House on Grisewood"
-    },
-    {
-        "appid": 5050670,
-        "name": "Rude Supermarket Simulator"
-    },
-    {
-        "appid": 5050690,
-        "name": "Five Nights with Dino"
-    },
-    {
-        "appid": 5050710,
-        "name": "Labhorror"
-    },
-    {
-        "appid": 5050720,
-        "name": "Minesweeper 3D"
-    },
-    {
-        "appid": 5050730,
-        "name": "Seal & Sentence"
-    },
-    {
-        "appid": 5050740,
-        "name": "The Peas"
-    },
-    {
-        "appid": 5050840,
-        "name": "Jumper"
-    },
-    {
-        "appid": 5050850,
-        "name": "Animation.exe"
-    },
-    {
-        "appid": 5050870,
-        "name": "Dragon Decimator"
-    },
-    {
-        "appid": 5050950,
-        "name": "Spelly Zombie"
-    },
-    {
-        "appid": 5050960,
-        "name": "Hentiles"
-    },
-    {
-        "appid": 5050970,
-        "name": "Dwarf Wars"
-    },
-    {
-        "appid": 5050980,
-        "name": "Hitherto: School of Swordcery and Shieldjuration"
-    },
-    {
-        "appid": 5051020,
-        "name": "Sanitecty"
     }
 ]
