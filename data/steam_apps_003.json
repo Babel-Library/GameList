@@ -87580,10 +87580,6 @@
         "name": "Laruaville Match 3 Puzzle"
     },
     {
-        "appid": 2375440,
-        "name": "《蜀山：初章》买断版"
-    },
-    {
         "appid": 2375450,
         "name": "Flavor Favor"
     },
@@ -100464,10 +100460,6 @@
         "name": "ikuzo"
     },
     {
-        "appid": 2431630,
-        "name": "《蜀山：初章》买断版豪华DLC"
-    },
-    {
         "appid": 2431640,
         "name": "gravity"
     },
@@ -100642,6 +100634,10 @@
     {
         "appid": 2432401,
         "name": "Overpass 2 - Career Starter Pack"
+    },
+    {
+        "appid": 2432420,
+        "name": "25Finz Adventure"
     },
     {
         "appid": 2432430,
@@ -101638,10 +101634,6 @@
     {
         "appid": 2436750,
         "name": "Baro Kart"
-    },
-    {
-        "appid": 2436790,
-        "name": "Sound Monster Soundboard"
     },
     {
         "appid": 2436810,
@@ -140073,7 +140065,7 @@
     },
     {
         "appid": 2631080,
-        "name": "Extraktion 1943"
+        "name": "Rail Resistance 1943"
     },
     {
         "appid": 2631090,
@@ -149142,6 +149134,10 @@
     {
         "appid": 2674550,
         "name": "Electric Alps"
+    },
+    {
+        "appid": 2674560,
+        "name": "Air Chall"
     },
     {
         "appid": 2674580,
@@ -159106,6 +159102,10 @@
     {
         "appid": 2722510,
         "name": "Welcome to the Karoshi Club Manga"
+    },
+    {
+        "appid": 2722540,
+        "name": "初夜"
     },
     {
         "appid": 2722550,
@@ -182088,6 +182088,10 @@
         "name": "Mission Rovee"
     },
     {
+        "appid": 2838070,
+        "name": "Bong Wizard"
+    },
+    {
         "appid": 2838090,
         "name": "Aim Camp"
     },
@@ -199994,9 +199998,5 @@
     {
         "appid": 2928270,
         "name": "TIME SOUL"
-    },
-    {
-        "appid": 2928280,
-        "name": "Crime Simulator: Playgrounds"
     }
 ]

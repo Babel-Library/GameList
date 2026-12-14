@@ -1,5 +1,9 @@
 [
     {
+        "appid": 2928280,
+        "name": "Crime Simulator: Playgrounds"
+    },
+    {
         "appid": 2928330,
         "name": "MASH VP! Re:VISION"
     },
@@ -2397,7 +2401,7 @@
     },
     {
         "appid": 2940620,
-        "name": "Cards of Eternity: The Wheel of Time"
+        "name": "Cards of Eternity"
     },
     {
         "appid": 2940630,
@@ -6578,6 +6582,10 @@
     {
         "appid": 2959800,
         "name": "Succubus - Tormentress"
+    },
+    {
+        "appid": 2959810,
+        "name": "Fatesplit"
     },
     {
         "appid": 2959820,
@@ -13238,6 +13246,10 @@
     {
         "appid": 2993820,
         "name": "Galaxy Chronicle: Echoes of Stearone"
+    },
+    {
+        "appid": 2993900,
+        "name": "Windhold"
     },
     {
         "appid": 2993920,
@@ -20410,6 +20422,10 @@
     {
         "appid": 3030490,
         "name": "Direction!LevelUP!"
+    },
+    {
+        "appid": 3030510,
+        "name": "Above Korr"
     },
     {
         "appid": 3030530,
@@ -37845,7 +37861,7 @@
     },
     {
         "appid": 3115480,
-        "name": "Diviner"
+        "name": "Diviner: Made Dark"
     },
     {
         "appid": 3115490,
@@ -43680,6 +43696,10 @@
         "name": "Homini et Armi: The End of Knights"
     },
     {
+        "appid": 3144930,
+        "name": "Jimothy Sim-othy Pro"
+    },
+    {
         "appid": 3144950,
         "name": "Pet Lands"
     },
@@ -48402,6 +48422,10 @@
     {
         "appid": 3169010,
         "name": "Rpg Forever - Serens Quest"
+    },
+    {
+        "appid": 3169020,
+        "name": "StarHawker"
     },
     {
         "appid": 3169030,
@@ -99252,6 +99276,10 @@
         "name": "Expedition: Shadow World"
     },
     {
+        "appid": 3428490,
+        "name": "Drawn to Scale"
+    },
+    {
         "appid": 3428500,
         "name": "Help Rococo"
     },
@@ -136492,10 +136520,6 @@
         "name": "Adiverboz"
     },
     {
-        "appid": 3623890,
-        "name": "Launch Dude"
-    },
-    {
         "appid": 3623910,
         "name": "The Runics"
     },
@@ -155436,6 +155460,10 @@
         "name": "Cosmodrill"
     },
     {
+        "appid": 3722680,
+        "name": "Slotrunner"
+    },
+    {
         "appid": 3722690,
         "name": "Fields of Mine"
     },
@@ -156242,6 +156270,10 @@
     {
         "appid": 3726940,
         "name": "Pickle Panic"
+    },
+    {
+        "appid": 3726950,
+        "name": "GLIP"
     },
     {
         "appid": 3726970,
@@ -160294,6 +160326,10 @@
     {
         "appid": 3749980,
         "name": "Heist.exe"
+    },
+    {
+        "appid": 3750030,
+        "name": "DELTA '87"
     },
     {
         "appid": 3750070,
@@ -166764,10 +166800,6 @@
         "name": "The Lustful Touch"
     },
     {
-        "appid": 3787030,
-        "name": "Mawang: Dark Lord Defence"
-    },
-    {
         "appid": 3787050,
         "name": "It Works: Electronics Repair Simulator"
     },
@@ -170480,6 +170512,10 @@
         "name": "Taste of the Sea"
     },
     {
+        "appid": 3807450,
+        "name": "Dungeon Again"
+    },
+    {
         "appid": 3807470,
         "name": "Midnight Yammy | 8-Bit Trickster Show"
     },
@@ -170850,6 +170886,10 @@
     {
         "appid": 3809460,
         "name": "Scila e il Drago Diamante"
+    },
+    {
+        "appid": 3809500,
+        "name": "100 Cats Lost in the 19th Century Find & Color"
     },
     {
         "appid": 3809520,
@@ -175670,6 +175710,10 @@
     {
         "appid": 3833530,
         "name": "hololive Holo's Hanafuda DLC: Usada Pekora & Houshou Marine Set"
+    },
+    {
+        "appid": 3833540,
+        "name": "Just a Game"
     },
     {
         "appid": 3833550,
@@ -196520,6 +196564,10 @@
         "name": "Puzzle Nature"
     },
     {
+        "appid": 3936150,
+        "name": "The Initiation: A Modern Crime Game"
+    },
+    {
         "appid": 3936190,
         "name": "Freshly Folded: Laundry Shop"
     },
@@ -199950,53 +199998,5 @@
     {
         "appid": 3951880,
         "name": "Samuel Prince Attorney at Law Chapter 2"
-    },
-    {
-        "appid": 3951900,
-        "name": "Insurgency: Sandstorm - Jackal Gear Set"
-    },
-    {
-        "appid": 3951910,
-        "name": "Insurgency: Sandstorm - GRS Operator Gear Set"
-    },
-    {
-        "appid": 3951920,
-        "name": "Insurgency: Sandstorm - Jezzail Weapon Skin Set"
-    },
-    {
-        "appid": 3951930,
-        "name": "Insurgency: Sandstorm - Canyon Weapon Skin Set"
-    },
-    {
-        "appid": 3951950,
-        "name": "Lethal Haven"
-    },
-    {
-        "appid": 3951960,
-        "name": "Sorceress Services"
-    },
-    {
-        "appid": 3951970,
-        "name": "Saturn Quest: The Loneliness Of Captain Navigator"
-    },
-    {
-        "appid": 3951990,
-        "name": "By The Orchid 蘭因"
-    },
-    {
-        "appid": 3952000,
-        "name": "Nullis"
-    },
-    {
-        "appid": 3952010,
-        "name": "Jump Frog"
-    },
-    {
-        "appid": 3952030,
-        "name": "Grow Idle Land"
-    },
-    {
-        "appid": 3952040,
-        "name": "Until It Ends"
     }
 ]
