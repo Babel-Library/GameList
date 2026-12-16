@@ -1,5 +1,61 @@
 [
     {
+        "appid": 2928040,
+        "name": "The Legend of Baboo"
+    },
+    {
+        "appid": 2928050,
+        "name": "Carpe Dino: Seize the Date"
+    },
+    {
+        "appid": 2928070,
+        "name": "Bob the Block: Rebooted"
+    },
+    {
+        "appid": 2928080,
+        "name": "Ezerath 3D"
+    },
+    {
+        "appid": 2928090,
+        "name": "Dungeon Mercenaries"
+    },
+    {
+        "appid": 2928100,
+        "name": "Oasis"
+    },
+    {
+        "appid": 2928110,
+        "name": "Grave Dodgers"
+    },
+    {
+        "appid": 2928130,
+        "name": "梦恋依心 Yixin"
+    },
+    {
+        "appid": 2928140,
+        "name": "Pig Rush"
+    },
+    {
+        "appid": 2928170,
+        "name": "Venture to the Vile -Original Comic-"
+    },
+    {
+        "appid": 2928190,
+        "name": "There is NO PLAN B"
+    },
+    {
+        "appid": 2928200,
+        "name": "Permanence Break"
+    },
+    {
+        "appid": 2928220,
+        "name": "Triptych Book I: Blockhead"
+    },
+    {
+        "appid": 2928270,
+        "name": "TIME SOUL"
+    },
+    {
         "appid": 2928280,
         "name": "Crime Simulator: Playgrounds"
     },
@@ -3926,6 +3982,10 @@
     {
         "appid": 2947900,
         "name": "Priest Simulator: Her Ghost DLC"
+    },
+    {
+        "appid": 2947910,
+        "name": "Priest Simulator: Wolf Moon"
     },
     {
         "appid": 2947920,
@@ -16768,6 +16828,10 @@
         "name": "Aztlan Codex"
     },
     {
+        "appid": 3011610,
+        "name": "Privateer Online"
+    },
+    {
         "appid": 3011620,
         "name": "Glow up 1"
     },
@@ -24726,6 +24790,10 @@
     {
         "appid": 3052450,
         "name": "Morimens"
+    },
+    {
+        "appid": 3052460,
+        "name": "エロゲ会社の禁断のセクハラ事情～狙われた新人イラストレーター～デラックス"
     },
     {
         "appid": 3052480,
@@ -43753,7 +43821,7 @@
     },
     {
         "appid": 3145370,
-        "name": "Muffles' Life Sentence"
+        "name": "Muffles' Life Sentence: Definitive Edition"
     },
     {
         "appid": 3145430,
@@ -53450,6 +53518,10 @@
     {
         "appid": 3194440,
         "name": "The Judas Ghost"
+    },
+    {
+        "appid": 3194450,
+        "name": "XTREME LEADERBOARDING"
     },
     {
         "appid": 3194460,
@@ -92212,6 +92284,10 @@
         "name": "Typeshot"
     },
     {
+        "appid": 3393020,
+        "name": "Forma Setback"
+    },
+    {
         "appid": 3393030,
         "name": "AnderKant 2"
     },
@@ -99812,6 +99888,10 @@
         "name": "Slow Roads"
     },
     {
+        "appid": 3431310,
+        "name": "Crushed Nuts"
+    },
+    {
         "appid": 3431340,
         "name": "Call of Ponchy : Mahjong Warfare"
     },
@@ -106737,7 +106817,7 @@
     },
     {
         "appid": 3464900,
-        "name": "Vanguard Princess (Modern)"
+        "name": "Vanguard Princess EX"
     },
     {
         "appid": 3464950,
@@ -108066,6 +108146,10 @@
     {
         "appid": 3472930,
         "name": "Ogrewatch"
+    },
+    {
+        "appid": 3472950,
+        "name": "Antilight"
     },
     {
         "appid": 3472960,
@@ -111802,10 +111886,6 @@
     {
         "appid": 3493730,
         "name": "炎上棉HOT糖"
-    },
-    {
-        "appid": 3493740,
-        "name": "Drawn to Lordskeep"
     },
     {
         "appid": 3493760,
@@ -115674,6 +115754,10 @@
     {
         "appid": 3515500,
         "name": "The Proprietor"
+    },
+    {
+        "appid": 3515520,
+        "name": "Battle at the End of the World"
     },
     {
         "appid": 3515530,
@@ -131825,7 +131909,7 @@
     },
     {
         "appid": 3601150,
-        "name": "1！2！3！Battle Card!"
+        "name": "Blind Fuse"
     },
     {
         "appid": 3601160,
@@ -138752,10 +138836,6 @@
         "name": "Bryan's Indie Collection"
     },
     {
-        "appid": 3635220,
-        "name": "Zynga Poker ™ – Texas Holdem"
-    },
-    {
         "appid": 3635230,
         "name": "StarShipdle"
     },
@@ -141458,6 +141538,10 @@
     {
         "appid": 3649590,
         "name": "逃走中 ハンターVS逃走者!キミはどっちで勝利できるか!?"
+    },
+    {
+        "appid": 3649600,
+        "name": "Release The Swamp"
     },
     {
         "appid": 3649610,
@@ -144685,7 +144769,7 @@
     },
     {
         "appid": 3665040,
-        "name": "Monster Quest"
+        "name": "Monster Rush"
     },
     {
         "appid": 3665050,
@@ -160360,6 +160444,10 @@
         "name": "Rumours of a Roman Empire Artbook"
     },
     {
+        "appid": 3750210,
+        "name": "Scourge of War - Pipe Creek"
+    },
+    {
         "appid": 3750220,
         "name": "Scourge of War - Antietam"
     },
@@ -161737,7 +161825,7 @@
     },
     {
         "appid": 3757830,
-        "name": "cLocked In"
+        "name": "Clocked In"
     },
     {
         "appid": 3757920,
@@ -171037,7 +171125,7 @@
     },
     {
         "appid": 3810050,
-        "name": "Rabona"
+        "name": "Stepball"
     },
     {
         "appid": 3810120,
@@ -176265,7 +176353,7 @@
     },
     {
         "appid": 3836390,
-        "name": "Bold Ideas 2 My Desktop"
+        "name": "Bold Desktop"
     },
     {
         "appid": 3836440,
@@ -180272,6 +180360,10 @@
         "name": "Hentai Tales: Slave App - Arrogant Sisters"
     },
     {
+        "appid": 3856170,
+        "name": "The Probe"
+    },
+    {
         "appid": 3856180,
         "name": "Harmonic Convergence"
     },
@@ -183824,6 +183916,10 @@
         "name": "Last Breath"
     },
     {
+        "appid": 3873070,
+        "name": "Monster Jam Mania™"
+    },
+    {
         "appid": 3873100,
         "name": "Coffie Simulator - Prologue"
     },
@@ -186804,6 +186900,10 @@
         "name": "Fantasy Grounds - Starfinder 2 RPG - Murder in Metal City"
     },
     {
+        "appid": 3886830,
+        "name": "Vanquish Karn"
+    },
+    {
         "appid": 3886860,
         "name": "Suika Sprunki Edition"
     },
@@ -188476,6 +188576,10 @@
         "name": "Blue Hawaii Aniki's Soft Ore Demand vol.1"
     },
     {
+        "appid": 3895040,
+        "name": "Zombie Huntdown"
+    },
+    {
         "appid": 3895050,
         "name": "Chronia: The Rotcore"
     },
@@ -188666,6 +188770,10 @@
     {
         "appid": 3896040,
         "name": "WOODROT"
+    },
+    {
+        "appid": 3896060,
+        "name": "Sea of Conquest: Pirate War"
     },
     {
         "appid": 3896070,
@@ -196492,6 +196600,10 @@
         "name": "Onimusha: WotS - Outfit for Musashi: Red Armor"
     },
     {
+        "appid": 3935750,
+        "name": "Onimusha: WotS - Outfit for Musashi: Oni Heavy Armor"
+    },
+    {
         "appid": 3935760,
         "name": "Onimusha: WotS - Oni Gauntlet: Crimson Lotus"
     },
@@ -196536,8 +196648,16 @@
         "name": "Onimusha: WotS - Materials Pack: Red Souls I"
     },
     {
+        "appid": 3935920,
+        "name": "Onimusha: WotS - Materials Pack: Offerings I"
+    },
+    {
         "appid": 3935960,
         "name": "All At Once"
+    },
+    {
+        "appid": 3935970,
+        "name": "Onimusha: WotS - Materials Pack: Enhancements I"
     },
     {
         "appid": 3936020,
@@ -197358,6 +197478,10 @@
     {
         "appid": 3939770,
         "name": "Ada: Tainted Soil: Prologue"
+    },
+    {
+        "appid": 3939790,
+        "name": "迷你团（MiniTeam）"
     },
     {
         "appid": 3939810,
@@ -199874,129 +199998,5 @@
     {
         "appid": 3951290,
         "name": "Chopped toys"
-    },
-    {
-        "appid": 3951310,
-        "name": "The Misadventures of Spaceman Biff"
-    },
-    {
-        "appid": 3951320,
-        "name": "Sellsword Tales: Act I"
-    },
-    {
-        "appid": 3951330,
-        "name": "Champions of The Cosmos"
-    },
-    {
-        "appid": 3951340,
-        "name": "Tiny Bakery"
-    },
-    {
-        "appid": 3951350,
-        "name": "Ashes"
-    },
-    {
-        "appid": 3951360,
-        "name": "3-Bit Explorer"
-    },
-    {
-        "appid": 3951400,
-        "name": "Black Shadow"
-    },
-    {
-        "appid": 3951430,
-        "name": "魔星兄弟2"
-    },
-    {
-        "appid": 3951450,
-        "name": "Escape the Void"
-    },
-    {
-        "appid": 3951460,
-        "name": "Furry Detective Blacktail and the Case of the Blood Moon"
-    },
-    {
-        "appid": 3951470,
-        "name": "Farm by the Black Hole"
-    },
-    {
-        "appid": 3951480,
-        "name": "Instances Workers"
-    },
-    {
-        "appid": 3951490,
-        "name": "The King is Watching: Crowns of History"
-    },
-    {
-        "appid": 3951530,
-        "name": "Eunoia"
-    },
-    {
-        "appid": 3951570,
-        "name": "Find 100 Ducks and Blast Them...IN SPACE!!!"
-    },
-    {
-        "appid": 3951600,
-        "name": "Neon Tea"
-    },
-    {
-        "appid": 3951620,
-        "name": "CharaRoll"
-    },
-    {
-        "appid": 3951630,
-        "name": "The Day of the Jellyfish"
-    },
-    {
-        "appid": 3951650,
-        "name": "UNBEATABLE - Breakout Edition Upgrade"
-    },
-    {
-        "appid": 3951660,
-        "name": "Life Slash Death"
-    },
-    {
-        "appid": 3951670,
-        "name": "Landoff"
-    },
-    {
-        "appid": 3951680,
-        "name": "The Floor Above"
-    },
-    {
-        "appid": 3951700,
-        "name": "Do NOT say 21!"
-    },
-    {
-        "appid": 3951740,
-        "name": "What Makes a Hero"
-    },
-    {
-        "appid": 3951770,
-        "name": "Slingbox"
-    },
-    {
-        "appid": 3951780,
-        "name": "LifeDie"
-    },
-    {
-        "appid": 3951790,
-        "name": "Eyes of Hellfire Friend's Pass"
-    },
-    {
-        "appid": 3951810,
-        "name": "Cheater's Table"
-    },
-    {
-        "appid": 3951850,
-        "name": "Fantasy Grounds - Starfinder 2 RPG - GM Core"
-    },
-    {
-        "appid": 3951870,
-        "name": "ClickTown"
-    },
-    {
-        "appid": 3951880,
-        "name": "Samuel Prince Attorney at Law Chapter 2"
     }
 ]

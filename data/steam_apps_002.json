@@ -1,25 +1,5 @@
 [
     {
-        "appid": 1109680,
-        "name": "Regiments"
-    },
-    {
-        "appid": 1109690,
-        "name": "Asterix & Obelix XXL 3  - The Crystal Menhir"
-    },
-    {
-        "appid": 1109700,
-        "name": "Last warrior"
-    },
-    {
-        "appid": 1109720,
-        "name": "DOTORI"
-    },
-    {
-        "appid": 1109740,
-        "name": "Kakuro"
-    },
-    {
         "appid": 1109750,
         "name": "Terracotta - Shards of Doom"
     },
@@ -8048,6 +8028,10 @@
         "name": "Dodge Rocket"
     },
     {
+        "appid": 1141480,
+        "name": "Head Coach Football"
+    },
+    {
         "appid": 1141500,
         "name": "Fantasy Grounds - Protomen of the Black Bog Post-Apocalyptic Savage Tale (SWADE)"
     },
@@ -8290,10 +8274,6 @@
     {
         "appid": 1142410,
         "name": "Kamile: The Fall"
-    },
-    {
-        "appid": 1142440,
-        "name": "Thanks For Listening"
     },
     {
         "appid": 1142450,
@@ -10186,6 +10166,14 @@
     {
         "appid": 1150160,
         "name": "KobberParty - Castle Explorer"
+    },
+    {
+        "appid": 1150190,
+        "name": "Street Fighter V - Champion Edition Upgrade Kit"
+    },
+    {
+        "appid": 1150195,
+        "name": "Street Fighter V - Champion Edition Special Color"
     },
     {
         "appid": 1150230,
@@ -15666,6 +15654,10 @@
     {
         "appid": 1172530,
         "name": "Daylife in Japan - Pixel Art Jigsaw Puzzle"
+    },
+    {
+        "appid": 1172540,
+        "name": "Street Fighter V - Champion Edition Special Wallpapers"
     },
     {
         "appid": 1172600,
@@ -27284,6 +27276,10 @@
         "name": "孟德大小姐与自爆少年THREE KINGDOM FANTASY"
     },
     {
+        "appid": 1217420,
+        "name": "Blix"
+    },
+    {
         "appid": 1217440,
         "name": "Cold Winter Morning"
     },
@@ -30638,6 +30634,10 @@
     {
         "appid": 1233090,
         "name": "Mommy - Artbook"
+    },
+    {
+        "appid": 1233100,
+        "name": "Street Fighter V - Capcom Pro Tour: 2020 Premier Pass"
     },
     {
         "appid": 1233120,
@@ -35486,6 +35486,10 @@
     {
         "appid": 1254870,
         "name": "High Strategy: Urukon"
+    },
+    {
+        "appid": 1254880,
+        "name": "Fathomless"
     },
     {
         "appid": 1254890,
@@ -64444,6 +64448,10 @@
         "name": "This Game is Trash"
     },
     {
+        "appid": 1385060,
+        "name": "Stagehands!"
+    },
+    {
         "appid": 1385070,
         "name": "Truck Life-TaiWan"
     },
@@ -64538,6 +64546,10 @@
     {
         "appid": 1385590,
         "name": "Spark The Battle Dog"
+    },
+    {
+        "appid": 1385600,
+        "name": "非安全区"
     },
     {
         "appid": 1385620,
@@ -68690,6 +68702,14 @@
     {
         "appid": 1405390,
         "name": "Synthwave Glider"
+    },
+    {
+        "appid": 1405400,
+        "name": "Street Fighter V - SFL2020 UYU Costumes Bundle"
+    },
+    {
+        "appid": 1405401,
+        "name": "Street Fighter V - SFL2020 NASR Costumes Bundle"
     },
     {
         "appid": 1405440,
@@ -84424,6 +84444,10 @@
         "name": "G.NOM"
     },
     {
+        "appid": 1473430,
+        "name": "Street Fighter V - Season 5 Premium Pass"
+    },
+    {
         "appid": 1473440,
         "name": "Yuhha: Stolen Treasure WALLPAPER PACK"
     },
@@ -84614,6 +84638,10 @@
     {
         "appid": 1474220,
         "name": "Wonder Defense: Chapter Earth"
+    },
+    {
+        "appid": 1474240,
+        "name": "Street Fighter V - Season 5 Special Wallpapers"
     },
     {
         "appid": 1474280,
@@ -91342,6 +91370,10 @@
     {
         "appid": 1503000,
         "name": "The Chaos Gene"
+    },
+    {
+        "appid": 1503030,
+        "name": "Street Fighter V - Capcom Pro Tour: 2021 Premier Pass"
     },
     {
         "appid": 1503040,
@@ -118860,6 +118892,10 @@
         "name": "Surgeball"
     },
     {
+        "appid": 1626700,
+        "name": "Moti and the Monsoon"
+    },
+    {
         "appid": 1626710,
         "name": "Ray Attack"
     },
@@ -131550,6 +131586,10 @@
     {
         "appid": 1680690,
         "name": "Castle of Delights"
+    },
+    {
+        "appid": 1680700,
+        "name": "Purgo box"
     },
     {
         "appid": 1680750,
@@ -153157,7 +153197,7 @@
     },
     {
         "appid": 1752510,
-        "name": "Spellscape Survivor"
+        "name": "Spellscape"
     },
     {
         "appid": 1752530,
@@ -154358,10 +154398,6 @@
     {
         "appid": 1757820,
         "name": "Hidden Object Hunt Classic"
-    },
-    {
-        "appid": 1757830,
-        "name": "元宇宙-原始世界"
     },
     {
         "appid": 1757890,
@@ -157390,10 +157426,6 @@
     {
         "appid": 1773620,
         "name": "Cloudburst"
-    },
-    {
-        "appid": 1773630,
-        "name": "Kill Spree®"
     },
     {
         "appid": 1773700,
@@ -169360,6 +169392,10 @@
         "name": "Soul Tolerance: Prologue"
     },
     {
+        "appid": 1820440,
+        "name": "The Depths Are Hungry"
+    },
+    {
         "appid": 1820460,
         "name": "Lands of Rage"
     },
@@ -170678,6 +170714,10 @@
     {
         "appid": 1825930,
         "name": "孤岛海妖 The Sea-demon"
+    },
+    {
+        "appid": 1825950,
+        "name": "Street Fighter V - Capcom Pro Tour: 2022 Premier Pass"
     },
     {
         "appid": 1825970,
@@ -198065,7 +198105,7 @@
     },
     {
         "appid": 1947290,
-        "name": "Oroboro"
+        "name": "Babushka and the Forest Folk"
     },
     {
         "appid": 1947300,
@@ -199209,7 +199249,7 @@
     },
     {
         "appid": 1951840,
-        "name": "Undetermined"
+        "name": "Dungeoneer"
     },
     {
         "appid": 1951870,
@@ -199958,45 +199998,5 @@
     {
         "appid": 1954810,
         "name": "World of Warships — Long Live the King"
-    },
-    {
-        "appid": 1954830,
-        "name": "MILK ME DARLING"
-    },
-    {
-        "appid": 1954840,
-        "name": "Fractured Sanity"
-    },
-    {
-        "appid": 1954880,
-        "name": "剑冢 Swords Tomb"
-    },
-    {
-        "appid": 1954900,
-        "name": "Numina - Part 2"
-    },
-    {
-        "appid": 1954910,
-        "name": "Alienate! (A Trivia Game)"
-    },
-    {
-        "appid": 1954920,
-        "name": "World of Warships — Way of the Warrior"
-    },
-    {
-        "appid": 1954930,
-        "name": "Stronghold’s Dungeon"
-    },
-    {
-        "appid": 1954950,
-        "name": "Order of Battle: Allies Victorious"
-    },
-    {
-        "appid": 1954980,
-        "name": "Coloring Pixels - Tarot Pack"
-    },
-    {
-        "appid": 1954990,
-        "name": "Wieldo"
     }
 ]
