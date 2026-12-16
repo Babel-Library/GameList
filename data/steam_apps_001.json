@@ -138201,7 +138201,7 @@
     },
     {
         "appid": 845350,
-        "name": "Color Path"
+        "name": "Color Path Remastered"
     },
     {
         "appid": 845370,
@@ -165310,10 +165310,6 @@
     {
         "appid": 964240,
         "name": "夜之归途 Night Homing"
-    },
-    {
-        "appid": 964290,
-        "name": "妄想症 Deliver Me Cosplay Album"
     },
     {
         "appid": 964320,
@@ -198361,7 +198357,7 @@
     },
     {
         "appid": 1103140,
-        "name": "Reverie"
+        "name": "Reverie: Audio Visualizer"
     },
     {
         "appid": 1103160,
@@ -199998,5 +199994,9 @@
     {
         "appid": 1109740,
         "name": "Kakuro"
+    },
+    {
+        "appid": 1109750,
+        "name": "Terracotta - Shards of Doom"
     }
 ]

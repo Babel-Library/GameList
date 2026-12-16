@@ -1,5 +1,21 @@
 [
     {
+        "appid": 2927990,
+        "name": "Sleeping With Sakuya Izayoi - ASMR DLC"
+    },
+    {
+        "appid": 2928000,
+        "name": "MX vs ATV Legends - 2024 AMA Pro Motocross Championship"
+    },
+    {
+        "appid": 2928010,
+        "name": "Zenatria"
+    },
+    {
+        "appid": 2928020,
+        "name": "Scunners Run"
+    },
+    {
         "appid": 2928040,
         "name": "The Legend of Baboo"
     },
@@ -8356,6 +8372,10 @@
         "name": "Last Box Standing May Go On"
     },
     {
+        "appid": 2968720,
+        "name": "Floodline Bois"
+    },
+    {
         "appid": 2968730,
         "name": "Mr Snuggles Dungeon Adventure"
     },
@@ -9510,6 +9530,10 @@
     {
         "appid": 2973250,
         "name": "Theurgy Architect"
+    },
+    {
+        "appid": 2973260,
+        "name": "Room 1890: Spot the Anomaly"
     },
     {
         "appid": 2973290,
@@ -49105,7 +49129,7 @@
     },
     {
         "appid": 3171930,
-        "name": "SHOJING ショウジング"
+        "name": "SHOJING"
     },
     {
         "appid": 3171990,
@@ -78804,6 +78828,10 @@
         "name": "Fantasy Grounds - Cyberpunk RED - Tales of the RED: Hope Reborn"
     },
     {
+        "appid": 3328160,
+        "name": "暖暖小天地(Cozyland)"
+    },
+    {
         "appid": 3328170,
         "name": "Guesslings"
     },
@@ -80406,6 +80434,10 @@
     {
         "appid": 3335540,
         "name": "Psychological Challenge"
+    },
+    {
+        "appid": 3335590,
+        "name": "The Pack Survives"
     },
     {
         "appid": 3335600,
@@ -85125,7 +85157,7 @@
     },
     {
         "appid": 3358340,
-        "name": "Witchblood"
+        "name": "Witchveil"
     },
     {
         "appid": 3358360,
@@ -102104,6 +102136,10 @@
         "name": "Bonerooms - Early Adopter Bonus"
     },
     {
+        "appid": 3441930,
+        "name": "Dungeonrite Idle"
+    },
+    {
         "appid": 3441950,
         "name": "The Cenozoic Era - Vibrant Eye Color Pack"
     },
@@ -112173,7 +112209,7 @@
     },
     {
         "appid": 3495250,
-        "name": "Glory On Pluto: Starbound Engineers"
+        "name": "Glory On Pluto"
     },
     {
         "appid": 3495280,
@@ -131577,7 +131613,7 @@
     },
     {
         "appid": 3599490,
-        "name": "Kanka"
+        "name": "Hailback"
     },
     {
         "appid": 3599510,
@@ -140342,6 +140378,10 @@
     {
         "appid": 3643350,
         "name": "Destroy All Letters - Space Adventure"
+    },
+    {
+        "appid": 3643410,
+        "name": "Nazi Zombies - Map Pack 1"
     },
     {
         "appid": 3643430,
@@ -159456,6 +159496,10 @@
         "name": "Desktop Music Engine"
     },
     {
+        "appid": 3744130,
+        "name": "AMBER LOOP"
+    },
+    {
         "appid": 3744170,
         "name": "Copy: Two Man Too Many"
     },
@@ -177098,6 +177142,10 @@
     {
         "appid": 3840200,
         "name": "Increvaders"
+    },
+    {
+        "appid": 3840210,
+        "name": "Fools Rush"
     },
     {
         "appid": 3840230,
@@ -199950,53 +199998,5 @@
     {
         "appid": 3950910,
         "name": "007 First Light - Silent Anchor (Exclusive Outfit) "
-    },
-    {
-        "appid": 3950930,
-        "name": "007 First Light - Agent's Mark (Weapon Skin)"
-    },
-    {
-        "appid": 3950940,
-        "name": "She Hungers"
-    },
-    {
-        "appid": 3950950,
-        "name": "Shadowbound"
-    },
-    {
-        "appid": 3950980,
-        "name": "地牢饿徒"
-    },
-    {
-        "appid": 3951050,
-        "name": "The House: Mystery Escape"
-    },
-    {
-        "appid": 3951190,
-        "name": "High On Life VR"
-    },
-    {
-        "appid": 3951210,
-        "name": "Fast Food Girlfriend"
-    },
-    {
-        "appid": 3951230,
-        "name": "Myrkwood: Offshoot"
-    },
-    {
-        "appid": 3951260,
-        "name": "Miner to Die"
-    },
-    {
-        "appid": 3951270,
-        "name": "Suck It Up"
-    },
-    {
-        "appid": 3951280,
-        "name": "Calamon"
-    },
-    {
-        "appid": 3951290,
-        "name": "Chopped toys"
     }
 ]

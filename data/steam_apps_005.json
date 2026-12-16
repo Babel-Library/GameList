@@ -1,5 +1,53 @@
 [
     {
+        "appid": 3950930,
+        "name": "007 First Light - Agent's Mark (Weapon Skin)"
+    },
+    {
+        "appid": 3950940,
+        "name": "She Hungers"
+    },
+    {
+        "appid": 3950950,
+        "name": "Shadowbound"
+    },
+    {
+        "appid": 3950980,
+        "name": "地牢饿徒"
+    },
+    {
+        "appid": 3951050,
+        "name": "The House: Mystery Escape"
+    },
+    {
+        "appid": 3951190,
+        "name": "High On Life VR"
+    },
+    {
+        "appid": 3951210,
+        "name": "Fast Food Girlfriend"
+    },
+    {
+        "appid": 3951230,
+        "name": "Myrkwood: Offshoot"
+    },
+    {
+        "appid": 3951260,
+        "name": "Miner to Die"
+    },
+    {
+        "appid": 3951270,
+        "name": "Suck It Up"
+    },
+    {
+        "appid": 3951280,
+        "name": "Calamon"
+    },
+    {
+        "appid": 3951290,
+        "name": "Chopped toys"
+    },
+    {
         "appid": 3951310,
         "name": "The Misadventures of Spaceman Biff"
     },
@@ -986,6 +1034,10 @@
     {
         "appid": 3956280,
         "name": "Flying Aces: Legend of the Red Baron"
+    },
+    {
+        "appid": 3956290,
+        "name": "Toys for the FX Artist"
     },
     {
         "appid": 3956310,
@@ -13708,6 +13760,10 @@
         "name": "Spaceport Kingdom"
     },
     {
+        "appid": 4024210,
+        "name": "Cavern Garden"
+    },
+    {
         "appid": 4024220,
         "name": "Steel Hail"
     },
@@ -15612,10 +15668,6 @@
         "name": "Trigonometric Equations"
     },
     {
-        "appid": 4035300,
-        "name": "서유기 런: Wukong Run"
-    },
-    {
         "appid": 4035320,
         "name": "Chessmate"
     },
@@ -17510,6 +17562,10 @@
     {
         "appid": 4046370,
         "name": "Ling House: Echoes Within"
+    },
+    {
+        "appid": 4046380,
+        "name": "OverPick: Warehouse Chaos"
     },
     {
         "appid": 4046390,
@@ -40904,6 +40960,10 @@
         "name": "4DEAD"
     },
     {
+        "appid": 4172760,
+        "name": "Card Chef"
+    },
+    {
         "appid": 4172780,
         "name": "My Wife Threw Out My Card Collection (So I Bought a Dump to Find Them All) ⭐ - Supporter Pack"
     },
@@ -57572,6 +57632,10 @@
         "name": "Pixel Valkyrie"
     },
     {
+        "appid": 4258860,
+        "name": "Soulbrand"
+    },
+    {
         "appid": 4258870,
         "name": "Melody Friends"
     },
@@ -67174,6 +67238,10 @@
     {
         "appid": 4307360,
         "name": "Fallen Adventurer Anna"
+    },
+    {
+        "appid": 4307370,
+        "name": "Curving Stone Statues"
     },
     {
         "appid": 4307380,
@@ -76960,6 +77028,10 @@
         "name": "Skyreap"
     },
     {
+        "appid": 4364900,
+        "name": "Fountain Simulator"
+    },
+    {
         "appid": 4364910,
         "name": "Ruins of Dawn"
     },
@@ -79454,6 +79526,10 @@
     {
         "appid": 4379970,
         "name": "你的妹妹"
+    },
+    {
+        "appid": 4379990,
+        "name": "TonTon Galaxy"
     },
     {
         "appid": 4380000,
@@ -83742,6 +83818,10 @@
     {
         "appid": 4405470,
         "name": "Fantasy Grounds - Deadlands: Dark Ages - Sins of the Father"
+    },
+    {
+        "appid": 4405500,
+        "name": "The Weight"
     },
     {
         "appid": 4405520,
@@ -97653,7 +97733,7 @@
     },
     {
         "appid": 4486200,
-        "name": "Milf Diner Sim"
+        "name": "Whore Waitress Sim"
     },
     {
         "appid": 4486210,
@@ -105057,7 +105137,7 @@
     },
     {
         "appid": 4521510,
-        "name": "Pokorama"
+        "name": "Pokoje"
     },
     {
         "appid": 4521520,
@@ -106317,7 +106397,7 @@
     },
     {
         "appid": 4528400,
-        "name": "方寸海洋物语"
+        "name": "方寸海洋世界"
     },
     {
         "appid": 4528420,
@@ -113098,6 +113178,10 @@
     {
         "appid": 4561840,
         "name": "Broken Masks"
+    },
+    {
+        "appid": 4561860,
+        "name": "Meander"
     },
     {
         "appid": 4561870,
@@ -121390,6 +121474,10 @@
     {
         "appid": 4606620,
         "name": "National Transit"
+    },
+    {
+        "appid": 4606650,
+        "name": "Bob's Dungeon"
     },
     {
         "appid": 4606660,
@@ -130046,6 +130134,10 @@
     {
         "appid": 4657410,
         "name": "LaryWaves Studio"
+    },
+    {
+        "appid": 4657420,
+        "name": "Moonlit Survivors"
     },
     {
         "appid": 4657430,
@@ -138980,6 +139072,10 @@
         "name": "Potato Dominion Clicker"
     },
     {
+        "appid": 4708000,
+        "name": "Dustrata"
+    },
+    {
         "appid": 4708010,
         "name": "Mountkin"
     },
@@ -141669,7 +141765,7 @@
     },
     {
         "appid": 4726120,
-        "name": "The Shotgun Game: Buckshot Survivors"
+        "name": "Buckshot Survivors"
     },
     {
         "appid": 4726130,
@@ -142906,6 +143002,10 @@
     {
         "appid": 4733550,
         "name": "White Signal"
+    },
+    {
+        "appid": 4733560,
+        "name": "Cooking Adventure - World 3 Pack"
     },
     {
         "appid": 4733570,
@@ -151992,6 +152092,10 @@
         "name": "TALES: INK GUARDIAN"
     },
     {
+        "appid": 4789250,
+        "name": "Sigilborne"
+    },
+    {
         "appid": 4789340,
         "name": "MoveMe"
     },
@@ -156542,6 +156646,10 @@
     {
         "appid": 4817690,
         "name": "Maid Cafe Simulator: Jersey Maid Uniform (Mina)"
+    },
+    {
+        "appid": 4817740,
+        "name": "I Hate Beans"
     },
     {
         "appid": 4817760,
@@ -163220,6 +163328,10 @@
         "name": "plink"
     },
     {
+        "appid": 4851610,
+        "name": "A House Divided"
+    },
+    {
         "appid": 4851620,
         "name": "Royal Flush"
     },
@@ -168364,6 +168476,10 @@
         "name": "Net Worthless"
     },
     {
+        "appid": 4878950,
+        "name": "Raise a Mischievous Little Dinosaur"
+    },
+    {
         "appid": 4878990,
         "name": "Gentle Doctor's Exclusive Shelter"
     },
@@ -171310,6 +171426,10 @@
     {
         "appid": 4895300,
         "name": "Hack And Slash Fury 2: Lancelot Betrayal"
+    },
+    {
+        "appid": 4895320,
+        "name": "Shitties"
     },
     {
         "appid": 4895330,
@@ -180268,6 +180388,10 @@
         "name": "Galactic Sentinels"
     },
     {
+        "appid": 4941530,
+        "name": "RavenWeave: Narrative Design & Dialogue Editor"
+    },
+    {
         "appid": 4941550,
         "name": "SDETA - SUPER DEATH ENDER THE AVENGER"
     },
@@ -187773,7 +187897,7 @@
     },
     {
         "appid": 4981350,
-        "name": "Buddington"
+        "name": "Buddington Kitchen"
     },
     {
         "appid": 4981360,
@@ -190002,6 +190126,10 @@
     {
         "appid": 4993270,
         "name": "Palisade"
+    },
+    {
+        "appid": 4993320,
+        "name": "SeizeControl - Wallpapers"
     },
     {
         "appid": 4993330,
@@ -195324,6 +195452,10 @@
         "name": "Alien Trilogy: Definitive Edition"
     },
     {
+        "appid": 5023410,
+        "name": "100 Raft Cats - Artbook"
+    },
+    {
         "appid": 5023450,
         "name": "Lucid Rumination"
     },
@@ -199866,137 +199998,5 @@
     {
         "appid": 5047100,
         "name": "WoodsFolk"
-    },
-    {
-        "appid": 5047110,
-        "name": "Wardspire"
-    },
-    {
-        "appid": 5047120,
-        "name": "Depth ReCharged!"
-    },
-    {
-        "appid": 5047150,
-        "name": "Back To School"
-    },
-    {
-        "appid": 5047180,
-        "name": "DEPTH CRUSHING"
-    },
-    {
-        "appid": 5047190,
-        "name": "Goldenwort"
-    },
-    {
-        "appid": 5047230,
-        "name": "Combustor"
-    },
-    {
-        "appid": 5047300,
-        "name": "Run Friend Run"
-    },
-    {
-        "appid": 5047310,
-        "name": "FUTASCOPE"
-    },
-    {
-        "appid": 5047340,
-        "name": "Calcio 98"
-    },
-    {
-        "appid": 5047370,
-        "name": "六界牌鬥 Six Realms"
-    },
-    {
-        "appid": 5047430,
-        "name": "OminouSushi"
-    },
-    {
-        "appid": 5047450,
-        "name": "One of You"
-    },
-    {
-        "appid": 5047460,
-        "name": "Last Stream"
-    },
-    {
-        "appid": 5047620,
-        "name": "Memo"
-    },
-    {
-        "appid": 5047630,
-        "name": "Hasta Agotar Existencias"
-    },
-    {
-        "appid": 5047660,
-        "name": "Anvilborn"
-    },
-    {
-        "appid": 5047680,
-        "name": "Tabletop Galaxy"
-    },
-    {
-        "appid": 5047700,
-        "name": "Stillsun Ark"
-    },
-    {
-        "appid": 5047730,
-        "name": "PC Electro Onna-chan Checker"
-    },
-    {
-        "appid": 5047760,
-        "name": "Conjurariun"
-    },
-    {
-        "appid": 5047770,
-        "name": "Hidden in Plain Sight - Online Multiplayer"
-    },
-    {
-        "appid": 5047800,
-        "name": "Thread Match Festival"
-    },
-    {
-        "appid": 5047810,
-        "name": "Land Of Nowhere"
-    },
-    {
-        "appid": 5047820,
-        "name": "Count My Coins, Coin Counter!"
-    },
-    {
-        "appid": 5047850,
-        "name": "Cosmic Clicker"
-    },
-    {
-        "appid": 5047880,
-        "name": "勇桜～Escape from the Empire～"
-    },
-    {
-        "appid": 5047900,
-        "name": "SunaBox - The Particle Sandbox That Remembers"
-    },
-    {
-        "appid": 5047910,
-        "name": "Myth: Chenxiang"
-    },
-    {
-        "appid": 5047920,
-        "name": "Blind Route"
-    },
-    {
-        "appid": 5047980,
-        "name": "RiftBlade: WarCards"
-    },
-    {
-        "appid": 5047990,
-        "name": "Fish Go Brrr!"
-    },
-    {
-        "appid": 5048000,
-        "name": "Walk in PENUMBRA"
-    },
-    {
-        "appid": 5048020,
-        "name": "HyperION DAW: Standard Edition"
     }
 ]

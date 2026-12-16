@@ -5529,7 +5529,7 @@
     },
     {
         "appid": 1979290,
-        "name": "魔女旅店 Witches Tavern"
+        "name": "魔女酒馆 Witches Tavern"
     },
     {
         "appid": 1979300,
@@ -23326,6 +23326,10 @@
     {
         "appid": 2084520,
         "name": "HENTAI: NAZI GIRL"
+    },
+    {
+        "appid": 2084570,
+        "name": "Away to Me: Sheepdog Trials"
     },
     {
         "appid": 2084580,
@@ -50653,7 +50657,7 @@
     },
     {
         "appid": 2207030,
-        "name": "下山的试炼之江湖遗失录 A test before Jianghu"
+        "name": "A test before Jianghu"
     },
     {
         "appid": 2207040,
@@ -50710,6 +50714,10 @@
     {
         "appid": 2207320,
         "name": "Royal Romances: Battle of the Woods DLC"
+    },
+    {
+        "appid": 2207330,
+        "name": "Lumora: Mistbreakers"
     },
     {
         "appid": 2207350,
@@ -87605,7 +87613,7 @@
     },
     {
         "appid": 2375330,
-        "name": "《蜀山：初章》online"
+        "name": "《蜀山：初章》公测版"
     },
     {
         "appid": 2375380,
@@ -107354,6 +107362,10 @@
     {
         "appid": 2463360,
         "name": "True Abstraction: Rewind"
+    },
+    {
+        "appid": 2463370,
+        "name": "Fallen Leaves"
     },
     {
         "appid": 2463390,
@@ -165072,6 +165084,10 @@
         "name": "Lair of the Leviathan"
     },
     {
+        "appid": 2752030,
+        "name": "Sanctuary of Beasts"
+    },
+    {
         "appid": 2752040,
         "name": "PlayStatus - Media & Controller Battery Overlay"
     },
@@ -173289,7 +173305,7 @@
     },
     {
         "appid": 2793330,
-        "name": "How Many Cockroaches Can You Kill?"
+        "name": "No Bugs Please"
     },
     {
         "appid": 2793350,
@@ -199982,21 +199998,5 @@
     {
         "appid": 2927970,
         "name": "Chronal Stasis"
-    },
-    {
-        "appid": 2927990,
-        "name": "Sleeping With Sakuya Izayoi - ASMR DLC"
-    },
-    {
-        "appid": 2928000,
-        "name": "MX vs ATV Legends - 2024 AMA Pro Motocross Championship"
-    },
-    {
-        "appid": 2928010,
-        "name": "Zenatria"
-    },
-    {
-        "appid": 2928020,
-        "name": "Scunners Run"
     }
 ]
