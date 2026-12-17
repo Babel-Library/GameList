@@ -1,13 +1,5 @@
 [
     {
-        "appid": 2927990,
-        "name": "Sleeping With Sakuya Izayoi - ASMR DLC"
-    },
-    {
-        "appid": 2928000,
-        "name": "MX vs ATV Legends - 2024 AMA Pro Motocross Championship"
-    },
-    {
         "appid": 2928010,
         "name": "Zenatria"
     },
@@ -1362,6 +1354,10 @@
     {
         "appid": 2934940,
         "name": "Do You Remember?"
+    },
+    {
+        "appid": 2934950,
+        "name": "PSYHODEBT"
     },
     {
         "appid": 2934980,
@@ -41208,6 +41204,10 @@
         "name": "Fantasy Grounds - Pathfinder 2 RPG - Curtain Call Adventure Path - Stage Fright (1 of 3)"
     },
     {
+        "appid": 3131730,
+        "name": "Shadow and Flame"
+    },
+    {
         "appid": 3131740,
         "name": "God's Favourite Monster"
     },
@@ -42401,7 +42401,7 @@
     },
     {
         "appid": 3137880,
-        "name": "Anthill Village"
+        "name": "Anthill Keep"
     },
     {
         "appid": 3137910,
@@ -64174,6 +64174,10 @@
     {
         "appid": 3250240,
         "name": "Dimensions of Subconsciousness"
+    },
+    {
+        "appid": 3250250,
+        "name": "backscatter"
     },
     {
         "appid": 3250260,
@@ -100596,6 +100600,10 @@
         "name": "Pogo With Friends"
     },
     {
+        "appid": 3434560,
+        "name": "Gaja Party"
+    },
+    {
         "appid": 3434580,
         "name": "Polyfocus"
     },
@@ -107778,6 +107786,10 @@
     {
         "appid": 3470820,
         "name": "Ball Adventure"
+    },
+    {
+        "appid": 3470830,
+        "name": "Subfactory"
     },
     {
         "appid": 3470850,
@@ -123854,6 +123866,10 @@
     {
         "appid": 3561100,
         "name": "KrvVR"
+    },
+    {
+        "appid": 3561110,
+        "name": "Manifest"
     },
     {
         "appid": 3561120,
@@ -160457,7 +160473,7 @@
     },
     {
         "appid": 3750030,
-        "name": "DELTA '87"
+        "name": "DELTA '87 — Stock Market Simulator"
     },
     {
         "appid": 3750070,
@@ -165844,6 +165860,10 @@
         "name": "Maze Odyssey"
     },
     {
+        "appid": 3781180,
+        "name": "Legends of the Artefact"
+    },
+    {
         "appid": 3781190,
         "name": "Enrobssyba"
     },
@@ -170465,7 +170485,7 @@
     },
     {
         "appid": 3806260,
-        "name": "1931-1945: Their Childhood - Tunnel Warfare/地道战"
+        "name": "1931-1945: Their Childhood"
     },
     {
         "appid": 3806270,
@@ -176652,10 +176672,6 @@
         "name": "蚀心钓局 Mind Lure"
     },
     {
-        "appid": 3837720,
-        "name": "Pray or Die: Tactical Defense"
-    },
-    {
         "appid": 3837750,
         "name": "Gingerbread Holiday"
     },
@@ -178829,7 +178845,7 @@
     },
     {
         "appid": 3848610,
-        "name": "13 The Longed-for Revenge of Undecember"
+        "name": "13 Nostalgic Undecember Vengeance"
     },
     {
         "appid": 3848620,
@@ -178926,6 +178942,10 @@
     {
         "appid": 3849100,
         "name": "Sven Rescues a Princess"
+    },
+    {
+        "appid": 3849140,
+        "name": "Proven Ground: Army Operations"
     },
     {
         "appid": 3849190,
@@ -189308,6 +189328,10 @@
         "name": "Гвалт"
     },
     {
+        "appid": 3898160,
+        "name": "Legends of the Realms: Tactics"
+    },
+    {
         "appid": 3898180,
         "name": "Checkmate Protocol"
     },
@@ -190578,6 +190602,10 @@
     {
         "appid": 3904960,
         "name": "Scribble Bots"
+    },
+    {
+        "appid": 3904970,
+        "name": "Kaiju Princess 3"
     },
     {
         "appid": 3904990,
@@ -199970,33 +199998,5 @@
     {
         "appid": 3950830,
         "name": "007 First Light - Gleaming Pen (Gadget Skin)"
-    },
-    {
-        "appid": 3950840,
-        "name": "Grannies on Wheels"
-    },
-    {
-        "appid": 3950850,
-        "name": "007 First Light - Gleaming Phone (Gadget Skin)"
-    },
-    {
-        "appid": 3950870,
-        "name": "007 First Light - Day of the Dead (Exclusive Outfit)"
-    },
-    {
-        "appid": 3950880,
-        "name": "007 First Light - Desert Explorer (Exclusive Outfit)"
-    },
-    {
-        "appid": 3950890,
-        "name": "Mole or Not"
-    },
-    {
-        "appid": 3950900,
-        "name": "007 First Light - Gentleman Operator (Exclusive Outfit)"
-    },
-    {
-        "appid": 3950910,
-        "name": "007 First Light - Silent Anchor (Exclusive Outfit) "
     }
 ]

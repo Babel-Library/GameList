@@ -1,17 +1,5 @@
 [
     {
-        "appid": 1109800,
-        "name": "Love on Paper"
-    },
-    {
-        "appid": 1109820,
-        "name": "Pile Up! Box by Box"
-    },
-    {
-        "appid": 1109840,
-        "name": "Réussir : Code de la Route - Nouvelle Édition"
-    },
-    {
         "appid": 1109880,
         "name": "Just Random Squares"
     },
@@ -39920,10 +39908,6 @@
         "name": "The Last Day of Adolf"
     },
     {
-        "appid": 1272430,
-        "name": "Girl X Mushrooms -Free DLC"
-    },
-    {
         "appid": 1272440,
         "name": "Don't Starve Together: Starter Pack 2020"
     },
@@ -42461,7 +42445,7 @@
     },
     {
         "appid": 1283970,
-        "name": "YoloMouse - Cursor Changer"
+        "name": "YoloMouse - Universal Cursor Changer"
     },
     {
         "appid": 1283980,
@@ -121052,6 +121036,10 @@
         "name": "TANKBOX"
     },
     {
+        "appid": 1637040,
+        "name": "赤い世界"
+    },
+    {
         "appid": 1637070,
         "name": "My New Memories"
     },
@@ -180312,10 +180300,6 @@
         "name": "素数ガール"
     },
     {
-        "appid": 1868990,
-        "name": "Amnesia - Walkthrough"
-    },
-    {
         "appid": 1869020,
         "name": "TITS OKAY TITS FINE"
     },
@@ -199998,5 +199982,21 @@
     {
         "appid": 1954810,
         "name": "World of Warships — Long Live the King"
+    },
+    {
+        "appid": 1954830,
+        "name": "MILK ME DARLING"
+    },
+    {
+        "appid": 1954840,
+        "name": "Fractured Sanity"
+    },
+    {
+        "appid": 1954880,
+        "name": "剑冢 Swords Tomb"
+    },
+    {
+        "appid": 1954900,
+        "name": "Numina - Part 2"
     }
 ]

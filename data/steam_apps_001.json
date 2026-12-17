@@ -61972,10 +61972,6 @@
         "name": "Moribund"
     },
     {
-        "appid": 500800,
-        "name": "Rogue Fighter"
-    },
-    {
         "appid": 500810,
         "name": "Arcanum: Of Steamworks and Magick Obscura"
     },
@@ -99576,10 +99572,6 @@
         "name": "Explosive Dinosaurs"
     },
     {
-        "appid": 671170,
-        "name": "Great eSports Manager"
-    },
-    {
         "appid": 671180,
         "name": "Elementals Reborn"
     },
@@ -127694,10 +127686,6 @@
     {
         "appid": 796600,
         "name": "DON'T touch the walls"
-    },
-    {
-        "appid": 796620,
-        "name": "X Mushrooms(X蘑菇)"
     },
     {
         "appid": 796640,
@@ -176320,10 +176308,6 @@
         "name": "The Good Left The City"
     },
     {
-        "appid": 1011650,
-        "name": "flyingshapes"
-    },
-    {
         "appid": 1011670,
         "name": "Totally Reliable Delivery Service"
     },
@@ -189384,6 +189368,10 @@
         "name": "Captain Fly and Sexy Girls at the Night Club"
     },
     {
+        "appid": 1066170,
+        "name": "Diceshark"
+    },
+    {
         "appid": 1066180,
         "name": "Crisis Brigade 2 reloaded"
     },
@@ -199998,5 +199986,17 @@
     {
         "appid": 1109750,
         "name": "Terracotta - Shards of Doom"
+    },
+    {
+        "appid": 1109800,
+        "name": "Love on Paper"
+    },
+    {
+        "appid": 1109820,
+        "name": "Pile Up! Box by Box"
+    },
+    {
+        "appid": 1109840,
+        "name": "Réussir : Code de la Route - Nouvelle Édition"
     }
 ]

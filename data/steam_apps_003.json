@@ -1,21 +1,5 @@
 [
     {
-        "appid": 1954830,
-        "name": "MILK ME DARLING"
-    },
-    {
-        "appid": 1954840,
-        "name": "Fractured Sanity"
-    },
-    {
-        "appid": 1954880,
-        "name": "剑冢 Swords Tomb"
-    },
-    {
-        "appid": 1954900,
-        "name": "Numina - Part 2"
-    },
-    {
         "appid": 1954910,
         "name": "Alienate! (A Trivia Game)"
     },
@@ -44580,10 +44564,6 @@
         "name": "Mystery Solitaire. Dreamcatcher 3"
     },
     {
-        "appid": 2180600,
-        "name": "Heartwood Online"
-    },
-    {
         "appid": 2180610,
         "name": "Cabbagers"
     },
@@ -54274,6 +54254,10 @@
     {
         "appid": 2223510,
         "name": "Inkulinati - Supporter Pack"
+    },
+    {
+        "appid": 2223520,
+        "name": "Block Bots"
     },
     {
         "appid": 2223530,
@@ -73376,10 +73360,6 @@
         "name": "Money Maker"
     },
     {
-        "appid": 2312430,
-        "name": "Makato: Your Fantasy Shop"
-    },
-    {
         "appid": 2312450,
         "name": "Slime Slayer"
     },
@@ -81814,6 +81794,10 @@
     {
         "appid": 2349920,
         "name": "Puzzle Panic Island"
+    },
+    {
+        "appid": 2349940,
+        "name": "Sligga Trigger"
     },
     {
         "appid": 2349950,
@@ -90561,7 +90545,7 @@
     },
     {
         "appid": 2386160,
-        "name": "Skeleton Hotel Season 10"
+        "name": "Skeleton Hotel: Horror Reality Show 10"
     },
     {
         "appid": 2386170,
@@ -109437,7 +109421,7 @@
     },
     {
         "appid": 2474280,
-        "name": "OdiChat"
+        "name": "OdiChat: Chatroom Romance"
     },
     {
         "appid": 2474290,
@@ -124856,6 +124840,10 @@
         "name": "Fable Forts! - Tower Defense"
     },
     {
+        "appid": 2552020,
+        "name": "Shadow of Arenthal"
+    },
+    {
         "appid": 2552100,
         "name": "License to Breed"
     },
@@ -136745,7 +136733,7 @@
     },
     {
         "appid": 2613480,
-        "name": "LAN Party "
+        "name": "HANGOUT"
     },
     {
         "appid": 2613490,
@@ -141930,6 +141918,10 @@
     {
         "appid": 2640470,
         "name": "Otherworld Legends - Atomic Girl"
+    },
+    {
+        "appid": 2640500,
+        "name": "江南1024 · Jiangnan 1024"
     },
     {
         "appid": 2640520,
@@ -152729,7 +152721,7 @@
     },
     {
         "appid": 2691090,
-        "name": "14:  Overmind"
+        "name": "14: Overmind"
     },
     {
         "appid": 2691100,
@@ -199998,5 +199990,13 @@
     {
         "appid": 2927970,
         "name": "Chronal Stasis"
+    },
+    {
+        "appid": 2927990,
+        "name": "Sleeping With Sakuya Izayoi - ASMR DLC"
+    },
+    {
+        "appid": 2928000,
+        "name": "MX vs ATV Legends - 2024 AMA Pro Motocross Championship"
     }
 ]
