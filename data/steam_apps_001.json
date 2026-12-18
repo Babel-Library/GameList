@@ -39152,6 +39152,10 @@
         "name": "Zombie Hunter, Inc."
     },
     {
+        "appid": 387180,
+        "name": "Desk Dragon"
+    },
+    {
         "appid": 387190,
         "name": "Steam Marines 2 - Original Soundtrack (OST)"
     },
@@ -68964,6 +68968,10 @@
         "name": "The Wanderer"
     },
     {
+        "appid": 530880,
+        "name": "Scrap Runners"
+    },
+    {
         "appid": 530890,
         "name": "Haydee"
     },
@@ -70706,6 +70714,10 @@
     {
         "appid": 539595,
         "name": "Pathfinder Adventures - Epic and Legendary Cards 1"
+    },
+    {
+        "appid": 539650,
+        "name": "TwelveSky 2 Classic"
     },
     {
         "appid": 539660,
@@ -97376,6 +97388,10 @@
         "name": "The IOTA Project"
     },
     {
+        "appid": 660530,
+        "name": "Sole Strikers"
+    },
+    {
         "appid": 660560,
         "name": "Fishing on the Fly"
     },
@@ -112477,7 +112493,7 @@
     },
     {
         "appid": 729610,
-        "name": "聖剣レイヴランシル物語＆聖剣レイヴランシル物語+(Plus) episode1,2,3"
+        "name": "HolySwordRaveranciel＆HolySwordRaveranciel+(Plus)Episode1,2,3,4,5"
     },
     {
         "appid": 729620,
@@ -132470,6 +132486,10 @@
     {
         "appid": 818480,
         "name": "Eternal Man: Mountain"
+    },
+    {
+        "appid": 818490,
+        "name": "Don't Spit in the Well"
     },
     {
         "appid": 818500,
@@ -167012,10 +167032,6 @@
         "name": "The Wizard's Tower"
     },
     {
-        "appid": 971750,
-        "name": "NITE Team 4: Network Administrator"
-    },
-    {
         "appid": 971760,
         "name": "Just Cause™ 4: Dare Devils of Destruction"
     },
@@ -171073,7 +171089,7 @@
     },
     {
         "appid": 990090,
-        "name": "The Dandelion Girl: Don't You Remember Me?"
+        "name": "The Dandelion Girl: Director's Cut"
     },
     {
         "appid": 990110,
@@ -199982,21 +199998,5 @@
     {
         "appid": 1109740,
         "name": "Kakuro"
-    },
-    {
-        "appid": 1109750,
-        "name": "Terracotta - Shards of Doom"
-    },
-    {
-        "appid": 1109800,
-        "name": "Love on Paper"
-    },
-    {
-        "appid": 1109820,
-        "name": "Pile Up! Box by Box"
-    },
-    {
-        "appid": 1109840,
-        "name": "Réussir : Code de la Route - Nouvelle Édition"
     }
 ]

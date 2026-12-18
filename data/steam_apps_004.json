@@ -1,5 +1,29 @@
 [
     {
+        "appid": 2927900,
+        "name": "Runner"
+    },
+    {
+        "appid": 2927910,
+        "name": "Honey Bee With Guns"
+    },
+    {
+        "appid": 2927960,
+        "name": "Vector Space"
+    },
+    {
+        "appid": 2927970,
+        "name": "Chronal Stasis"
+    },
+    {
+        "appid": 2927990,
+        "name": "Sleeping With Sakuya Izayoi - ASMR DLC"
+    },
+    {
+        "appid": 2928000,
+        "name": "MX vs ATV Legends - 2024 AMA Pro Motocross Championship"
+    },
+    {
         "appid": 2928010,
         "name": "Zenatria"
     },
@@ -12070,6 +12094,10 @@
     {
         "appid": 2987200,
         "name": "Happy Corner"
+    },
+    {
+        "appid": 2987210,
+        "name": "Byte Beasts"
     },
     {
         "appid": 2987230,
@@ -25285,7 +25313,7 @@
     },
     {
         "appid": 3054400,
-        "name": "阴桃花 - 真（Real）结局"
+        "name": "阴桃花 - 真(Real)结局"
     },
     {
         "appid": 3054410,
@@ -45661,7 +45689,7 @@
     },
     {
         "appid": 3154210,
-        "name": "Mighty Metas"
+        "name": "The King's Road"
     },
     {
         "appid": 3154240,
@@ -57644,10 +57672,6 @@
         "name": "Backrooms: Found Footage"
     },
     {
-        "appid": 3215200,
-        "name": "Pumpkin Clicker"
-    },
-    {
         "appid": 3215230,
         "name": "Go Slimey Go!"
     },
@@ -64430,10 +64454,6 @@
     {
         "appid": 3251950,
         "name": "CrapShoot"
-    },
-    {
-        "appid": 3251990,
-        "name": "Glimmer Fighters"
     },
     {
         "appid": 3252020,
@@ -97532,6 +97552,10 @@
         "name": "消失的航班，还有她她她！Lost in the secret!"
     },
     {
+        "appid": 3418700,
+        "name": "极光树屋"
+    },
+    {
         "appid": 3418710,
         "name": "BlackJack: My Succubus Dealer"
     },
@@ -108668,6 +108692,10 @@
         "name": "Fillet Fury"
     },
     {
+        "appid": 3475350,
+        "name": "Pixelchad Adventures"
+    },
+    {
         "appid": 3475360,
         "name": "Sycophant"
     },
@@ -114756,6 +114784,10 @@
         "name": "Through the Edges"
     },
     {
+        "appid": 3509520,
+        "name": "Island at Work"
+    },
+    {
         "appid": 3509550,
         "name": "Pharmacy Management Simulator"
     },
@@ -117604,6 +117636,10 @@
         "name": "Калибр: Симаргл"
     },
     {
+        "appid": 3526060,
+        "name": " Калибр: Нюйва"
+    },
+    {
         "appid": 3526080,
         "name": "Donkey Fart"
     },
@@ -117626,10 +117662,6 @@
     {
         "appid": 3526420,
         "name": "Rebels of the Realm"
-    },
-    {
-        "appid": 3526440,
-        "name": "Annota Line"
     },
     {
         "appid": 3526450,
@@ -121718,10 +121750,6 @@
     {
         "appid": 3550280,
         "name": "Tyrofeud"
-    },
-    {
-        "appid": 3550290,
-        "name": "Escape Observation"
     },
     {
         "appid": 3550300,
@@ -136233,7 +136261,7 @@
     },
     {
         "appid": 3621950,
-        "name": "Shattered Nightmare's"
+        "name": "SHATTERED: FORGOTTEN FOLKLORE"
     },
     {
         "appid": 3621960,
@@ -137389,7 +137417,7 @@
     },
     {
         "appid": 3627570,
-        "name": "Out of hands - Collector's Edition Upgrade Package"
+        "name": "Out Of Hands - Collector's Edition Upgrade Package"
     },
     {
         "appid": 3627580,
@@ -149396,6 +149424,10 @@
         "name": "RPG Maker MV - Comical Music Pack Vol.1"
     },
     {
+        "appid": 3689440,
+        "name": "Dent"
+    },
+    {
         "appid": 3689450,
         "name": "RPG Maker MV - Electro Pop Music Pack Vol.1"
     },
@@ -154904,6 +154936,10 @@
         "name": "Wanna Get Lucky?"
     },
     {
+        "appid": 3718930,
+        "name": "Born to Siege"
+    },
+    {
         "appid": 3718960,
         "name": "Bones: Wandering Soul"
     },
@@ -155990,6 +156026,10 @@
     {
         "appid": 3724950,
         "name": "Walls that Watch"
+    },
+    {
+        "appid": 3724960,
+        "name": "Don't Disturb Together"
     },
     {
         "appid": 3724980,
@@ -157230,6 +157270,10 @@
     {
         "appid": 3731720,
         "name": "Strinova - 潜海逐浪者捆绑包（绯莎）"
+    },
+    {
+        "appid": 3731760,
+        "name": "Frontier Tavern"
     },
     {
         "appid": 3731770,
@@ -169905,7 +169949,7 @@
     },
     {
         "appid": 3803380,
-        "name": "Arena"
+        "name": "Cyclone"
     },
     {
         "appid": 3803390,
@@ -199954,49 +199998,5 @@
     {
         "appid": 3950640,
         "name": "Paid By Blood"
-    },
-    {
-        "appid": 3950670,
-        "name": "Fireworks Incremental"
-    },
-    {
-        "appid": 3950680,
-        "name": "잿빛의 행성 은하편"
-    },
-    {
-        "appid": 3950710,
-        "name": "Achilles: Survivor - Supporter Pack"
-    },
-    {
-        "appid": 3950720,
-        "name": "Wander Her Way VR"
-    },
-    {
-        "appid": 3950730,
-        "name": "Tidy Tidy"
-    },
-    {
-        "appid": 3950740,
-        "name": "Hunting Pack"
-    },
-    {
-        "appid": 3950770,
-        "name": "More Sushi!"
-    },
-    {
-        "appid": 3950780,
-        "name": "MKS BulletML Pattern Builder"
-    },
-    {
-        "appid": 3950810,
-        "name": "007 First Light - Gleaming Earphones (Gadget Skin)"
-    },
-    {
-        "appid": 3950820,
-        "name": "007 First Light - Gleaming Lighter (Gadget Skin)"
-    },
-    {
-        "appid": 3950830,
-        "name": "007 First Light - Gleaming Pen (Gadget Skin)"
     }
 ]

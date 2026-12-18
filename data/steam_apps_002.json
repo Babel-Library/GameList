@@ -1,5 +1,21 @@
 [
     {
+        "appid": 1109750,
+        "name": "Terracotta - Shards of Doom"
+    },
+    {
+        "appid": 1109800,
+        "name": "Love on Paper"
+    },
+    {
+        "appid": 1109820,
+        "name": "Pile Up! Box by Box"
+    },
+    {
+        "appid": 1109840,
+        "name": "Réussir : Code de la Route - Nouvelle Édition"
+    },
+    {
         "appid": 1109880,
         "name": "Just Random Squares"
     },
@@ -21340,6 +21356,10 @@
         "name": "AUDICA - Zedd, Maren Morris & Grey - \"The Middle\""
     },
     {
+        "appid": 1194860,
+        "name": "Mary The Red Hour"
+    },
+    {
         "appid": 1194870,
         "name": "Winter Worm, Summer Grass"
     },
@@ -31138,6 +31158,10 @@
     {
         "appid": 1235480,
         "name": "Abst Clicker Farm"
+    },
+    {
+        "appid": 1235490,
+        "name": "Project Open Wingsuit"
     },
     {
         "appid": 1235510,
@@ -56176,6 +56200,10 @@
         "name": "Hegemony III: Isle of Giants"
     },
     {
+        "appid": 1351800,
+        "name": "Play the Boss"
+    },
+    {
         "appid": 1351820,
         "name": "Shivering Hearts"
     },
@@ -72878,6 +72906,10 @@
     {
         "appid": 1422380,
         "name": "Witches x Warlocks"
+    },
+    {
+        "appid": 1422390,
+        "name": "Rikube"
     },
     {
         "appid": 1422410,
@@ -107216,10 +107248,6 @@
         "name": "TIME FOR YOU - CHAPTER 02 - DIRTY THOUGHTS AND CORPORATE BOTS"
     },
     {
-        "appid": 1574200,
-        "name": "Lucid: Parables of the Ubermensch"
-    },
-    {
         "appid": 1574240,
         "name": "Dread Delusion"
     },
@@ -118040,6 +118068,10 @@
         "name": "Horny Heart"
     },
     {
+        "appid": 1622820,
+        "name": "CoinBro"
+    },
+    {
         "appid": 1622840,
         "name": "Apollo in Outer Space"
     },
@@ -118318,6 +118350,10 @@
     {
         "appid": 1624020,
         "name": "Don't Dive Deep"
+    },
+    {
+        "appid": 1624040,
+        "name": "Desktop Mochi"
     },
     {
         "appid": 1624050,
@@ -125570,10 +125606,6 @@
     {
         "appid": 1657600,
         "name": "Christmas Stories: Puss in Boots Collector's Edition"
-    },
-    {
-        "appid": 1657620,
-        "name": "Party Fishing"
     },
     {
         "appid": 1657630,
@@ -143940,10 +143972,6 @@
         "name": "The Fortress of Varnolis"
     },
     {
-        "appid": 1714020,
-        "name": "RD Mars"
-    },
-    {
         "appid": 1714040,
         "name": "Super Auto Pets"
     },
@@ -145026,10 +145054,6 @@
     {
         "appid": 1719150,
         "name": "Geometric Sniper - Card Game"
-    },
-    {
-        "appid": 1719160,
-        "name": "Wildfall"
     },
     {
         "appid": 1719180,
@@ -169516,6 +169540,10 @@
         "name": "Connectify"
     },
     {
+        "appid": 1821160,
+        "name": "The Chronicles of Numed"
+    },
+    {
         "appid": 1821170,
         "name": "Steph's Revenge"
     },
@@ -177614,10 +177642,6 @@
     {
         "appid": 1856300,
         "name": "Project Voidcraft"
-    },
-    {
-        "appid": 1856320,
-        "name": "Euryale's Gambit AI Voices - Audio Pack"
     },
     {
         "appid": 1856370,
@@ -199974,29 +199998,5 @@
     {
         "appid": 1954720,
         "name": "Tameshi"
-    },
-    {
-        "appid": 1954750,
-        "name": "Acquitted"
-    },
-    {
-        "appid": 1954810,
-        "name": "World of Warships — Long Live the King"
-    },
-    {
-        "appid": 1954830,
-        "name": "MILK ME DARLING"
-    },
-    {
-        "appid": 1954840,
-        "name": "Fractured Sanity"
-    },
-    {
-        "appid": 1954880,
-        "name": "剑冢 Swords Tomb"
-    },
-    {
-        "appid": 1954900,
-        "name": "Numina - Part 2"
     }
 ]

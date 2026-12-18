@@ -1,5 +1,29 @@
 [
     {
+        "appid": 1954750,
+        "name": "Acquitted"
+    },
+    {
+        "appid": 1954810,
+        "name": "World of Warships — Long Live the King"
+    },
+    {
+        "appid": 1954830,
+        "name": "MILK ME DARLING"
+    },
+    {
+        "appid": 1954840,
+        "name": "Fractured Sanity"
+    },
+    {
+        "appid": 1954880,
+        "name": "剑冢 Swords Tomb"
+    },
+    {
+        "appid": 1954900,
+        "name": "Numina - Part 2"
+    },
+    {
         "appid": 1954910,
         "name": "Alienate! (A Trivia Game)"
     },
@@ -1718,10 +1742,6 @@
     {
         "appid": 1961310,
         "name": "The Mystery Cleaner"
-    },
-    {
-        "appid": 1961330,
-        "name": "Yuma Will Burn"
     },
     {
         "appid": 1961370,
@@ -42269,7 +42289,7 @@
     },
     {
         "appid": 2170830,
-        "name": "ROW: Realms Of War"
+        "name": "Realms of War"
     },
     {
         "appid": 2170860,
@@ -62176,6 +62196,10 @@
         "name": "Gridlocke"
     },
     {
+        "appid": 2258310,
+        "name": "Game Store Simulator"
+    },
+    {
         "appid": 2258320,
         "name": "Dreaming Isles"
     },
@@ -75700,6 +75724,10 @@
         "name": "Hank Loves The Beach"
     },
     {
+        "appid": 2321750,
+        "name": "FESTIVAL CLEANUP SIMULATOR"
+    },
+    {
         "appid": 2321770,
         "name": "The Druid"
     },
@@ -85704,6 +85732,10 @@
         "name": "Chrono Crystal"
     },
     {
+        "appid": 2367510,
+        "name": "Formula Heat"
+    },
+    {
         "appid": 2367530,
         "name": "Magic City Detective: Rage Under Moon DLC"
     },
@@ -91002,6 +91034,10 @@
     {
         "appid": 2388200,
         "name": "Cattle Hyperdrive"
+    },
+    {
+        "appid": 2388210,
+        "name": "Dune Field"
     },
     {
         "appid": 2388220,
@@ -101278,10 +101314,6 @@
     {
         "appid": 2435020,
         "name": "怨禍"
-    },
-    {
-        "appid": 2435030,
-        "name": "SIRIUS-4"
     },
     {
         "appid": 2435040,
@@ -142960,6 +142992,10 @@
         "name": "UNCOVER"
     },
     {
+        "appid": 2645310,
+        "name": "Pharmaside"
+    },
+    {
         "appid": 2645340,
         "name": "Trix - Witching World"
     },
@@ -173628,10 +173664,6 @@
         "name": "Timber"
     },
     {
-        "appid": 2795040,
-        "name": "Saikuru Lives"
-    },
-    {
         "appid": 2795060,
         "name": "DREAMIO: AI-Powered Adventures"
     },
@@ -180922,10 +180954,6 @@
     {
         "appid": 2832180,
         "name": "Cyber Tile"
-    },
-    {
-        "appid": 2832220,
-        "name": "Theme Park Architect"
     },
     {
         "appid": 2832230,
@@ -196632,10 +196660,6 @@
         "name": "Goblin Boom"
     },
     {
-        "appid": 2910830,
-        "name": "Feed"
-    },
-    {
         "appid": 2910850,
         "name": "Ghost For Hire"
     },
@@ -199974,29 +199998,5 @@
     {
         "appid": 2927890,
         "name": "Flavors of Fortune"
-    },
-    {
-        "appid": 2927900,
-        "name": "Runner"
-    },
-    {
-        "appid": 2927910,
-        "name": "Honey Bee With Guns"
-    },
-    {
-        "appid": 2927960,
-        "name": "Vector Space"
-    },
-    {
-        "appid": 2927970,
-        "name": "Chronal Stasis"
-    },
-    {
-        "appid": 2927990,
-        "name": "Sleeping With Sakuya Izayoi - ASMR DLC"
-    },
-    {
-        "appid": 2928000,
-        "name": "MX vs ATV Legends - 2024 AMA Pro Motocross Championship"
     }
 ]
