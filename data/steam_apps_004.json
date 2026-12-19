@@ -1,5 +1,33 @@
 [
     {
+        "appid": 2927820,
+        "name": "Prism Indigo DX"
+    },
+    {
+        "appid": 2927830,
+        "name": "DunJaunt"
+    },
+    {
+        "appid": 2927840,
+        "name": "Vedmaak"
+    },
+    {
+        "appid": 2927850,
+        "name": "Jumpers' mountain"
+    },
+    {
+        "appid": 2927860,
+        "name": "Elfengard Hunter Slayer"
+    },
+    {
+        "appid": 2927880,
+        "name": "H.E.N.T.A.L.K.E.R."
+    },
+    {
+        "appid": 2927890,
+        "name": "Flavors of Fortune"
+    },
+    {
         "appid": 2927900,
         "name": "Runner"
     },
@@ -1778,6 +1806,10 @@
     {
         "appid": 2936870,
         "name": "Deathbound DLC - Accepted by Death"
+    },
+    {
+        "appid": 2936900,
+        "name": "Dixie Drive"
     },
     {
         "appid": 2936920,
@@ -5893,7 +5925,7 @@
     },
     {
         "appid": 2956280,
-        "name": "花恋月依"
+        "name": "Flower and Moon"
     },
     {
         "appid": 2956310,
@@ -13296,6 +13328,10 @@
         "name": "Stellar Poetry"
     },
     {
+        "appid": 2993560,
+        "name": "Catpanion"
+    },
+    {
         "appid": 2993570,
         "name": "Supermarket Simulator VR"
     },
@@ -14294,6 +14330,10 @@
     {
         "appid": 2998560,
         "name": "Caïssa Board Dedicated Server"
+    },
+    {
+        "appid": 2998570,
+        "name": "Oops & Hoops"
     },
     {
         "appid": 2998590,
@@ -24070,6 +24110,10 @@
     {
         "appid": 3048210,
         "name": "Farmer's Shop Simulator: Prologue"
+    },
+    {
+        "appid": 3048220,
+        "name": "Nexus Files - Preludes"
     },
     {
         "appid": 3048280,
@@ -58941,7 +58985,7 @@
     },
     {
         "appid": 3221980,
-        "name": "Transfer"
+        "name": "Transfer N.07"
     },
     {
         "appid": 3222020,
@@ -72848,6 +72892,10 @@
         "name": "Yoshima: Hentai Simulator"
     },
     {
+        "appid": 3298270,
+        "name": "BIGBOMB"
+    },
+    {
         "appid": 3298300,
         "name": "sleep_mode"
     },
@@ -75089,7 +75137,7 @@
     },
     {
         "appid": 3308730,
-        "name": "Metropolis Origins"
+        "name": "Metropolis - Fallen City"
     },
     {
         "appid": 3308800,
@@ -98646,6 +98694,10 @@
     {
         "appid": 3424500,
         "name": "Fix-mas"
+    },
+    {
+        "appid": 3424510,
+        "name": "ECHO BAIT"
     },
     {
         "appid": 3424540,
@@ -155088,6 +155140,10 @@
         "name": "Pereelous"
     },
     {
+        "appid": 3719910,
+        "name": "Hentai Shooter 3D: HD Collection"
+    },
+    {
         "appid": 3719920,
         "name": "I am the cat"
     },
@@ -199942,61 +199998,5 @@
     {
         "appid": 3950480,
         "name": "奇蛋生物"
-    },
-    {
-        "appid": 3950490,
-        "name": "Cursed Hospital"
-    },
-    {
-        "appid": 3950510,
-        "name": "XorO"
-    },
-    {
-        "appid": 3950520,
-        "name": "Steak Simulator: Medium Rare"
-    },
-    {
-        "appid": 3950540,
-        "name": "One Hit Wizard"
-    },
-    {
-        "appid": 3950550,
-        "name": "RPG Maker MZ - SERIALGAMES LivingGoodCity TILESET Japanese School"
-    },
-    {
-        "appid": 3950560,
-        "name": "RPG Maker MZ - SERIALGAMES LivingGoodCity Japanese School NPC SET"
-    },
-    {
-        "appid": 3950570,
-        "name": "RPG Maker MZ - Slasher 79 Horror BGM Collection"
-    },
-    {
-        "appid": 3950580,
-        "name": "RPG Maker MZ - Dark Game Music Asset Pack"
-    },
-    {
-        "appid": 3950590,
-        "name": "RPG Maker MV - SERIALGAMES LivingGoodCity TILESET Japanese School"
-    },
-    {
-        "appid": 3950600,
-        "name": "RPG Maker MV - SERIALGAMES LivingGoodCity Japanese School NPC SET"
-    },
-    {
-        "appid": 3950610,
-        "name": "RPG Maker MV - Slasher 79 Horror BGM Collection"
-    },
-    {
-        "appid": 3950620,
-        "name": "RPG Maker MV - Dark Game Music Asset Pack"
-    },
-    {
-        "appid": 3950630,
-        "name": "Corona Bar"
-    },
-    {
-        "appid": 3950640,
-        "name": "Paid By Blood"
     }
 ]

@@ -1,5 +1,17 @@
 [
     {
+        "appid": 1954680,
+        "name": "Story in the Dream World 3 -Sinister Island's Mysterious Mist-"
+    },
+    {
+        "appid": 1954710,
+        "name": "Minion Masters - Frost Dragon's Lair"
+    },
+    {
+        "appid": 1954720,
+        "name": "Tameshi"
+    },
+    {
         "appid": 1954750,
         "name": "Acquitted"
     },
@@ -33348,6 +33360,10 @@
         "name": "ZombieSquad Ghouls Guns N Guts"
     },
     {
+        "appid": 2129740,
+        "name": "Animal Party"
+    },
+    {
         "appid": 2129770,
         "name": "Superhero Girls - Artbook 18+"
     },
@@ -41293,7 +41309,7 @@
     },
     {
         "appid": 2167400,
-        "name": "The Mixer"
+        "name": "One Man Band"
     },
     {
         "appid": 2167430,
@@ -43525,7 +43541,7 @@
     },
     {
         "appid": 2175980,
-        "name": "Ria"
+        "name": "Skyrend"
     },
     {
         "appid": 2176000,
@@ -65276,10 +65292,6 @@
         "name": "GeraScopia"
     },
     {
-        "appid": 2273040,
-        "name": "Illusion of Being - Adult Rated - Chapter 1"
-    },
-    {
         "appid": 2273050,
         "name": "Dirty Dirty Pirates"
     },
@@ -69826,6 +69838,10 @@
     {
         "appid": 2295150,
         "name": "Dragonfall"
+    },
+    {
+        "appid": 2295160,
+        "name": "VStreamer Live"
     },
     {
         "appid": 2295170,
@@ -76594,6 +76610,10 @@
     {
         "appid": 2325880,
         "name": "Battle Of Zodiacs - Card Game"
+    },
+    {
+        "appid": 2325890,
+        "name": "Sufferance"
     },
     {
         "appid": 2325910,
@@ -132720,6 +132740,10 @@
         "name": "Roguevive: Prelude"
     },
     {
+        "appid": 2592140,
+        "name": "Planet Slime"
+    },
+    {
         "appid": 2592160,
         "name": "Dispatch"
     },
@@ -137318,10 +137342,6 @@
     {
         "appid": 2616320,
         "name": "Diesel Burners"
-    },
-    {
-        "appid": 2616390,
-        "name": "MOPCORE"
     },
     {
         "appid": 2616400,
@@ -146270,6 +146290,10 @@
     {
         "appid": 2660880,
         "name": "梅斯勒的騎士"
+    },
+    {
+        "appid": 2660890,
+        "name": "Hero Autobattler"
     },
     {
         "appid": 2660930,
@@ -170828,6 +170852,10 @@
         "name": "ピギーワン SUPER SPARK"
     },
     {
+        "appid": 2780250,
+        "name": "Highground Holdout"
+    },
+    {
         "appid": 2780270,
         "name": "Dead end Exit 8"
     },
@@ -171102,6 +171130,10 @@
     {
         "appid": 2781630,
         "name": "Warriors Waifus Mahjong"
+    },
+    {
+        "appid": 2781650,
+        "name": "Shutdown Declined"
     },
     {
         "appid": 2781660,
@@ -172225,7 +172257,7 @@
     },
     {
         "appid": 2787340,
-        "name": "Island Rise"
+        "name": "Shimmerbound"
     },
     {
         "appid": 2787350,
@@ -186108,10 +186140,6 @@
         "name": "Gao Gao Kid"
     },
     {
-        "appid": 2856930,
-        "name": "PixelCaves"
-    },
-    {
         "appid": 2856970,
         "name": "Coloring Pixels - Machines Pack"
     },
@@ -199970,33 +199998,5 @@
     {
         "appid": 2927810,
         "name": "Alex's Journey to the Grave"
-    },
-    {
-        "appid": 2927820,
-        "name": "Prism Indigo DX"
-    },
-    {
-        "appid": 2927830,
-        "name": "DunJaunt"
-    },
-    {
-        "appid": 2927840,
-        "name": "Vedmaak"
-    },
-    {
-        "appid": 2927850,
-        "name": "Jumpers' mountain"
-    },
-    {
-        "appid": 2927860,
-        "name": "Elfengard Hunter Slayer"
-    },
-    {
-        "appid": 2927880,
-        "name": "H.E.N.T.A.L.K.E.R."
-    },
-    {
-        "appid": 2927890,
-        "name": "Flavors of Fortune"
     }
 ]

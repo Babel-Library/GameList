@@ -55592,6 +55592,10 @@
         "name": "大宋食货志"
     },
     {
+        "appid": 1349160,
+        "name": "Seal Arcade"
+    },
+    {
         "appid": 1349170,
         "name": "Furries & Scalies & Bears OH MY! 2: Return to Kale Bay"
     },
@@ -76276,6 +76280,10 @@
         "name": "Titan78"
     },
     {
+        "appid": 1437090,
+        "name": "EmberKeep"
+    },
+    {
         "appid": 1437100,
         "name": "Blue fencer Resurrection"
     },
@@ -92230,10 +92238,6 @@
     {
         "appid": 1506820,
         "name": "Kiki & Ana - The Child"
-    },
-    {
-        "appid": 1506830,
-        "name": "FIFA 22"
     },
     {
         "appid": 1506850,
@@ -147576,6 +147580,10 @@
         "name": "Dinogotchi"
     },
     {
+        "appid": 1730120,
+        "name": "Carpet Commandos"
+    },
+    {
         "appid": 1730130,
         "name": "저주받은학교 (Cursed School)"
     },
@@ -176604,6 +176612,10 @@
         "name": "Blood Bay: Card History"
     },
     {
+        "appid": 1851700,
+        "name": "SUPERHOTLINE: Hardcore"
+    },
+    {
         "appid": 1851720,
         "name": "Dead Pets: A Punk Rock Slice of Life Sim"
     },
@@ -179250,10 +179262,6 @@
     {
         "appid": 1864400,
         "name": "Outlandia"
-    },
-    {
-        "appid": 1864410,
-        "name": "JAMMO"
     },
     {
         "appid": 1864440,
@@ -187306,6 +187314,10 @@
     {
         "appid": 1900250,
         "name": "Demonschool"
+    },
+    {
+        "appid": 1900270,
+        "name": "F.E.N.T Zombies"
     },
     {
         "appid": 1900280,
@@ -198113,7 +198125,7 @@
     },
     {
         "appid": 1947290,
-        "name": "Babushka and the Forest Folk"
+        "name": "Mushroom Nana and the Forest Folk"
     },
     {
         "appid": 1947300,
@@ -199986,17 +199998,5 @@
     {
         "appid": 1954650,
         "name": "Roley's Arcade Collection"
-    },
-    {
-        "appid": 1954680,
-        "name": "Story in the Dream World 3 -Sinister Island's Mysterious Mist-"
-    },
-    {
-        "appid": 1954710,
-        "name": "Minion Masters - Frost Dragon's Lair"
-    },
-    {
-        "appid": 1954720,
-        "name": "Tameshi"
     }
 ]
