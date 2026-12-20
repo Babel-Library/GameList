@@ -1,5 +1,29 @@
 [
     {
+        "appid": 2927710,
+        "name": "Shop Town Dooter"
+    },
+    {
+        "appid": 2927720,
+        "name": "Pawn Legends"
+    },
+    {
+        "appid": 2927740,
+        "name": "Tears of Tiamat"
+    },
+    {
+        "appid": 2927780,
+        "name": "Last Outpost"
+    },
+    {
+        "appid": 2927800,
+        "name": "Riser of Babel"
+    },
+    {
+        "appid": 2927810,
+        "name": "Alex's Journey to the Grave"
+    },
+    {
         "appid": 2927820,
         "name": "Prism Indigo DX"
     },
@@ -11654,6 +11678,10 @@
     {
         "appid": 2984700,
         "name": "The Silly House"
+    },
+    {
+        "appid": 2984720,
+        "name": "CQB"
     },
     {
         "appid": 2984780,
@@ -125560,6 +125588,10 @@
         "name": "Duck Off!"
     },
     {
+        "appid": 3568890,
+        "name": "Primal Nexus"
+    },
+    {
         "appid": 3568900,
         "name": "Broth Bounty"
     },
@@ -130818,6 +130850,10 @@
     {
         "appid": 3594870,
         "name": "Katana Dragon - Supporter Pack 2"
+    },
+    {
+        "appid": 3594910,
+        "name": "Parkour Festival"
     },
     {
         "appid": 3594920,
@@ -154448,6 +154484,10 @@
         "name": "WAHM | وهم"
     },
     {
+        "appid": 3715990,
+        "name": "Andy's 8-Ball Pool"
+    },
+    {
         "appid": 3716000,
         "name": "Detective Bureau"
     },
@@ -170050,6 +170090,10 @@
     {
         "appid": 3803730,
         "name": "Goblin Shaman"
+    },
+    {
+        "appid": 3803740,
+        "name": "NetSurfer 98: 1990s Web Simulator"
     },
     {
         "appid": 3803750,
@@ -187252,6 +187296,10 @@
         "name": "Monster Slayer: Motion Edition"
     },
     {
+        "appid": 3887770,
+        "name": "Slot Hero"
+    },
+    {
         "appid": 3887790,
         "name": "Castle Siege"
     },
@@ -199950,53 +199998,5 @@
     {
         "appid": 3950250,
         "name": "Flesh Reactor"
-    },
-    {
-        "appid": 3950260,
-        "name": "地下冒险者 Cave Explorers"
-    },
-    {
-        "appid": 3950280,
-        "name": "Feed the Greed"
-    },
-    {
-        "appid": 3950290,
-        "name": "Minacious"
-    },
-    {
-        "appid": 3950300,
-        "name": "Hentai World Wild"
-    },
-    {
-        "appid": 3950320,
-        "name": "Codex Verbra"
-    },
-    {
-        "appid": 3950330,
-        "name": "지구를 구하던가 말던가"
-    },
-    {
-        "appid": 3950360,
-        "name": "四叶派对（Clover Party）"
-    },
-    {
-        "appid": 3950410,
-        "name": "Trainz 2019 DLC - GWR Shunters Wagons"
-    },
-    {
-        "appid": 3950420,
-        "name": "Trainz 2022 DLC - GWR Shunters Wagons"
-    },
-    {
-        "appid": 3950430,
-        "name": "Trainz Plus DLC - GWR Shunters Wagons"
-    },
-    {
-        "appid": 3950440,
-        "name": "Lootbane"
-    },
-    {
-        "appid": 3950480,
-        "name": "奇蛋生物"
     }
 ]

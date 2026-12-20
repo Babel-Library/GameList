@@ -1,5 +1,17 @@
 [
     {
+        "appid": 1954610,
+        "name": "Koh-Lanta: Le Retour des Aventuriers"
+    },
+    {
+        "appid": 1954640,
+        "name": "真空战姬"
+    },
+    {
+        "appid": 1954650,
+        "name": "Roley's Arcade Collection"
+    },
+    {
         "appid": 1954680,
         "name": "Story in the Dream World 3 -Sinister Island's Mysterious Mist-"
     },
@@ -44696,6 +44708,10 @@
         "name": "Primordial Pain"
     },
     {
+        "appid": 2181030,
+        "name": "Streamer Does Not Know"
+    },
+    {
         "appid": 2181060,
         "name": "Obscene Mansion"
     },
@@ -87649,7 +87665,7 @@
     },
     {
         "appid": 2375330,
-        "name": "《蜀山：初章》公测版"
+        "name": "《蜀山：初章》公测区"
     },
     {
         "appid": 2375380,
@@ -117720,6 +117736,10 @@
         "name": "What?!"
     },
     {
+        "appid": 2515900,
+        "name": "Crop & Crime"
+    },
+    {
         "appid": 2515910,
         "name": "Laruaville 14"
     },
@@ -120330,6 +120350,10 @@
     {
         "appid": 2528180,
         "name": "Fantasy Grounds - Cyberpunk RED - Danger Gal Dossier"
+    },
+    {
+        "appid": 2528200,
+        "name": "Shell Clash"
     },
     {
         "appid": 2528210,
@@ -138433,7 +138457,7 @@
     },
     {
         "appid": 2622140,
-        "name": "[Virtual Handheld] Play Non-VR Games in VR!"
+        "name": "[Virtual Handheld] Advanced Non-VR in VR Gaming Overlay"
     },
     {
         "appid": 2622170,
@@ -199974,29 +199998,5 @@
     {
         "appid": 2927700,
         "name": "Fight Life: Vanguard"
-    },
-    {
-        "appid": 2927710,
-        "name": "Shop Town Dooter"
-    },
-    {
-        "appid": 2927720,
-        "name": "Pawn Legends"
-    },
-    {
-        "appid": 2927740,
-        "name": "Tears of Tiamat"
-    },
-    {
-        "appid": 2927780,
-        "name": "Last Outpost"
-    },
-    {
-        "appid": 2927800,
-        "name": "Riser of Babel"
-    },
-    {
-        "appid": 2927810,
-        "name": "Alex's Journey to the Grave"
     }
 ]

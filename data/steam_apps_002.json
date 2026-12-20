@@ -63152,6 +63152,10 @@
         "name": "In the House of Silence"
     },
     {
+        "appid": 1378880,
+        "name": "Eclipse Online"
+    },
+    {
         "appid": 1378890,
         "name": "Indoorlands"
     },
@@ -78482,6 +78486,10 @@
     {
         "appid": 1447870,
         "name": "鬼王~Oni"
+    },
+    {
+        "appid": 1447890,
+        "name": "GYRUXR"
     },
     {
         "appid": 1447900,
@@ -189368,6 +189376,10 @@
         "name": "Towa and the Guardians of the Sacred Tree"
     },
     {
+        "appid": 1910120,
+        "name": "Slimewright"
+    },
+    {
         "appid": 1910130,
         "name": "Qwilight"
     },
@@ -199986,17 +199998,5 @@
     {
         "appid": 1954590,
         "name": "DERELICT KINGDOM: THE ANCIENT LIE"
-    },
-    {
-        "appid": 1954610,
-        "name": "Koh-Lanta: Le Retour des Aventuriers"
-    },
-    {
-        "appid": 1954640,
-        "name": "真空战姬"
-    },
-    {
-        "appid": 1954650,
-        "name": "Roley's Arcade Collection"
     }
 ]
