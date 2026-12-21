@@ -1,5 +1,61 @@
 [
     {
+        "appid": 3950030,
+        "name": "Willian's Magical Pass Level 3D"
+    },
+    {
+        "appid": 3950050,
+        "name": "Touhou Witch's Night Market"
+    },
+    {
+        "appid": 3950060,
+        "name": "Pip & Bones"
+    },
+    {
+        "appid": 3950070,
+        "name": "Muvuca"
+    },
+    {
+        "appid": 3950090,
+        "name": "Island Deck"
+    },
+    {
+        "appid": 3950130,
+        "name": "Database Detective: Minor Crimes Division"
+    },
+    {
+        "appid": 3950150,
+        "name": "Samuel Prince Attorney at Law Chapter 1"
+    },
+    {
+        "appid": 3950160,
+        "name": "Nestling Rush"
+    },
+    {
+        "appid": 3950170,
+        "name": "250ms2"
+    },
+    {
+        "appid": 3950190,
+        "name": "Sport Animals"
+    },
+    {
+        "appid": 3950210,
+        "name": "Paw Pop Fish"
+    },
+    {
+        "appid": 3950220,
+        "name": "Hentai Pirates Survivors"
+    },
+    {
+        "appid": 3950240,
+        "name": "Crush Crush - Fuzzy Festival Event Bundle"
+    },
+    {
+        "appid": 3950250,
+        "name": "Flesh Reactor"
+    },
+    {
         "appid": 3950260,
         "name": "地下冒险者 Cave Explorers"
     },
@@ -44436,6 +44492,10 @@
         "name": "Debauchery & Magic"
     },
     {
+        "appid": 4189150,
+        "name": "Space Janitor"
+    },
+    {
         "appid": 4189160,
         "name": "On Love, On Monsters"
     },
@@ -47914,6 +47974,10 @@
     {
         "appid": 4208050,
         "name": "Tetra Rise"
+    },
+    {
+        "appid": 4208070,
+        "name": "Department Store Simulator"
     },
     {
         "appid": 4208140,
@@ -71561,7 +71625,7 @@
     },
     {
         "appid": 4330420,
-        "name": "岁时断章"
+        "name": "Myth Mash"
     },
     {
         "appid": 4330470,
@@ -142196,6 +142260,10 @@
         "name": "永眠之匣，雪上之樱"
     },
     {
+        "appid": 4725920,
+        "name": "Brew Tycoon"
+    },
+    {
         "appid": 4725930,
         "name": "Idle Tides"
     },
@@ -147460,6 +147528,10 @@
         "name": "Wreck of the Orchid"
     },
     {
+        "appid": 4757850,
+        "name": "The Fallen Castle II: Atoq Sunqu"
+    },
+    {
         "appid": 4757880,
         "name": "Diriyah Tale"
     },
@@ -149478,6 +149550,10 @@
     {
         "appid": 4770750,
         "name": "Waves"
+    },
+    {
+        "appid": 4770780,
+        "name": "Telemus AI"
     },
     {
         "appid": 4770790,
@@ -171916,6 +171992,14 @@
         "name": "BEYBLADE X EVOBATTLE DIGITAL BEYBOOSTER VOL.8"
     },
     {
+        "appid": 4894890,
+        "name": "BEYBLADE X EVOBATTLE DIGITAL BEYBOOSTER VOL.9"
+    },
+    {
+        "appid": 4894900,
+        "name": "BEYBLADE X EVOBATTLE DIGITAL BEYBOOSTER VOL.10"
+    },
+    {
         "appid": 4894910,
         "name": "BEYBLADE X EVOBATTLE BEY COATING PATTERN & COLOR ADD-ON KIT VOL.2"
     },
@@ -172862,6 +172946,10 @@
     {
         "appid": 4899750,
         "name": "Pocket Aquarium 方寸水族"
+    },
+    {
+        "appid": 4899760,
+        "name": "Home Protection Services"
     },
     {
         "appid": 4899770,
@@ -181409,7 +181497,7 @@
     },
     {
         "appid": 4943370,
-        "name": "Emperor Hotline"
+        "name": "Oracle Keeper"
     },
     {
         "appid": 4943380,
@@ -199910,93 +199998,5 @@
     {
         "appid": 5043000,
         "name": "Karten, Klingen & Kleingedrucktes"
-    },
-    {
-        "appid": 5043030,
-        "name": "REBROOD"
-    },
-    {
-        "appid": 5043040,
-        "name": "RAKKA: WAKE 02 - DECEIT"
-    },
-    {
-        "appid": 5043060,
-        "name": "Don't Let Him Cook"
-    },
-    {
-        "appid": 5043070,
-        "name": "HOLY HELL"
-    },
-    {
-        "appid": 5043080,
-        "name": "Deep Digger"
-    },
-    {
-        "appid": 5043180,
-        "name": "CoasterWorks"
-    },
-    {
-        "appid": 5043190,
-        "name": "Silent Tracks"
-    },
-    {
-        "appid": 5043200,
-        "name": "PokeTrack"
-    },
-    {
-        "appid": 5043210,
-        "name": "Pipe or Die"
-    },
-    {
-        "appid": 5043260,
-        "name": "PartyScape Chronicles"
-    },
-    {
-        "appid": 5043330,
-        "name": "Snake Echos"
-    },
-    {
-        "appid": 5043340,
-        "name": "Misdealt"
-    },
-    {
-        "appid": 5043350,
-        "name": "PUGAD"
-    },
-    {
-        "appid": 5043360,
-        "name": "Jumping Jimothy"
-    },
-    {
-        "appid": 5043370,
-        "name": "Konbini Shift"
-    },
-    {
-        "appid": 5043380,
-        "name": "Warlords of Archaios Online"
-    },
-    {
-        "appid": 5043400,
-        "name": "Digging Dudes"
-    },
-    {
-        "appid": 5043410,
-        "name": "Snop"
-    },
-    {
-        "appid": 5043430,
-        "name": "PROJECT_JUMP"
-    },
-    {
-        "appid": 5043500,
-        "name": "That Level Again 3"
-    },
-    {
-        "appid": 5043510,
-        "name": "I Keep Reincarnating as a Rat in the Mad Scientist’s Maze"
-    },
-    {
-        "appid": 5043520,
-        "name": "Squad Weapon Skins - Scout Team Pack"
     }
 ]

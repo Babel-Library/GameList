@@ -1,5 +1,25 @@
 [
     {
+        "appid": 1954440,
+        "name": "OneShotRogue"
+    },
+    {
+        "appid": 1954520,
+        "name": "修理行 Dullpain"
+    },
+    {
+        "appid": 1954550,
+        "name": "Project Hover"
+    },
+    {
+        "appid": 1954570,
+        "name": "死亡地牢 Death Dungeon"
+    },
+    {
+        "appid": 1954590,
+        "name": "DERELICT KINGDOM: THE ANCIENT LIE"
+    },
+    {
         "appid": 1954610,
         "name": "Koh-Lanta: Le Retour des Aventuriers"
     },
@@ -29338,6 +29358,10 @@
     {
         "appid": 2111490,
         "name": "Sins From Magdala"
+    },
+    {
+        "appid": 2111500,
+        "name": "Colony Building Simulator"
     },
     {
         "appid": 2111520,
@@ -68294,6 +68318,10 @@
     {
         "appid": 2287390,
         "name": "Draw the Road"
+    },
+    {
+        "appid": 2287400,
+        "name": "FOB Thunder"
     },
     {
         "appid": 2287420,
@@ -149808,6 +149836,10 @@
         "name": "Concealed - Art Book"
     },
     {
+        "appid": 2677130,
+        "name": "SONNIM"
+    },
+    {
         "appid": 2677140,
         "name": "Temple of Causality"
     },
@@ -180953,7 +180985,7 @@
     },
     {
         "appid": 2831880,
-        "name": "Operation Food to Gold - 18+ Costume - Yukari"
+        "name": "Operation Food to Gold - Working all day DLC"
     },
     {
         "appid": 2831900,
@@ -194856,6 +194888,10 @@
         "name": "MOONY:Black_Lotus"
     },
     {
+        "appid": 2900920,
+        "name": "Tumblenauts"
+    },
+    {
         "appid": 2900950,
         "name": "Mach K9"
     },
@@ -199962,41 +199998,5 @@
     {
         "appid": 2927510,
         "name": "KilaFlow"
-    },
-    {
-        "appid": 2927520,
-        "name": "Tower of Nod"
-    },
-    {
-        "appid": 2927530,
-        "name": "HyperPOP"
-    },
-    {
-        "appid": 2927540,
-        "name": "Terra Foliata"
-    },
-    {
-        "appid": 2927550,
-        "name": "Polda 5"
-    },
-    {
-        "appid": 2927570,
-        "name": "Unearthing Invasions"
-    },
-    {
-        "appid": 2927580,
-        "name": "XPlayer"
-    },
-    {
-        "appid": 2927590,
-        "name": "Project Starcrash"
-    },
-    {
-        "appid": 2927650,
-        "name": "GONZO VR"
-    },
-    {
-        "appid": 2927700,
-        "name": "Fight Life: Vanguard"
     }
 ]

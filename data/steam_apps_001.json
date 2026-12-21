@@ -51384,6 +51384,10 @@
         "name": "Bunker Punks"
     },
     {
+        "appid": 446170,
+        "name": "Earthrise | First Impact"
+    },
+    {
         "appid": 446240,
         "name": "Trawl"
     },
@@ -89337,7 +89341,7 @@
     },
     {
         "appid": 622290,
-        "name": "AVOlight.Space Tits Gtaxia Grand "
+        "name": "AVOlight.Space Tits Games and Media Player"
     },
     {
         "appid": 622300,
@@ -107518,6 +107522,10 @@
     {
         "appid": 706450,
         "name": "Trainz Route: Coal Country"
+    },
+    {
+        "appid": 706470,
+        "name": "Galdmaril"
     },
     {
         "appid": 706480,
@@ -150388,6 +150396,10 @@
         "name": "Juliantli"
     },
     {
+        "appid": 898280,
+        "name": "Reactor Shift"
+    },
+    {
         "appid": 898290,
         "name": "V.O.I.D."
     },
@@ -172202,6 +172214,10 @@
     {
         "appid": 995610,
         "name": "Kindred Spirits on the Roof Full Chorus"
+    },
+    {
+        "appid": 995620,
+        "name": "iGP Manager"
     },
     {
         "appid": 995640,
@@ -199982,21 +199998,5 @@
     {
         "appid": 1109680,
         "name": "Regiments"
-    },
-    {
-        "appid": 1109690,
-        "name": "Asterix & Obelix XXL 3  - The Crystal Menhir"
-    },
-    {
-        "appid": 1109700,
-        "name": "Last warrior"
-    },
-    {
-        "appid": 1109720,
-        "name": "DOTORI"
-    },
-    {
-        "appid": 1109740,
-        "name": "Kakuro"
     }
 ]

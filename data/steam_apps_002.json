@@ -1,5 +1,21 @@
 [
     {
+        "appid": 1109690,
+        "name": "Asterix & Obelix XXL 3  - The Crystal Menhir"
+    },
+    {
+        "appid": 1109700,
+        "name": "Last warrior"
+    },
+    {
+        "appid": 1109720,
+        "name": "DOTORI"
+    },
+    {
+        "appid": 1109740,
+        "name": "Kakuro"
+    },
+    {
         "appid": 1109750,
         "name": "Terracotta - Shards of Doom"
     },
@@ -15897,7 +15913,7 @@
     },
     {
         "appid": 1173510,
-        "name": "XSOverlay"
+        "name": "XSOverlay - VR Desktop Overlay for OVR"
     },
     {
         "appid": 1173550,
@@ -146860,6 +146876,10 @@
         "name": "Go Home, Mr. Fisk - Supporter DLC"
     },
     {
+        "appid": 1726510,
+        "name": "Hoodmen"
+    },
+    {
         "appid": 1726520,
         "name": "Cyber Hook - Lost Numbers DLC"
     },
@@ -162629,7 +162649,7 @@
     },
     {
         "appid": 1795110,
-        "name": "150+ Classic Card Games Pack"
+        "name": "150+ Classic Card Games - Solitaire Collection"
     },
     {
         "appid": 1795150,
@@ -199978,25 +199998,5 @@
     {
         "appid": 1954430,
         "name": "【早咲きのくろゆり】追加シナリオ「花と樹の内緒の話1」"
-    },
-    {
-        "appid": 1954440,
-        "name": "OneShotRogue"
-    },
-    {
-        "appid": 1954520,
-        "name": "修理行 Dullpain"
-    },
-    {
-        "appid": 1954550,
-        "name": "Project Hover"
-    },
-    {
-        "appid": 1954570,
-        "name": "死亡地牢 Death Dungeon"
-    },
-    {
-        "appid": 1954590,
-        "name": "DERELICT KINGDOM: THE ANCIENT LIE"
     }
 ]

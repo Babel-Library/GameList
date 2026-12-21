@@ -1,5 +1,41 @@
 [
     {
+        "appid": 2927520,
+        "name": "Tower of Nod"
+    },
+    {
+        "appid": 2927530,
+        "name": "HyperPOP"
+    },
+    {
+        "appid": 2927540,
+        "name": "Terra Foliata"
+    },
+    {
+        "appid": 2927550,
+        "name": "Polda 5"
+    },
+    {
+        "appid": 2927570,
+        "name": "Unearthing Invasions"
+    },
+    {
+        "appid": 2927580,
+        "name": "XPlayer"
+    },
+    {
+        "appid": 2927590,
+        "name": "Project Starcrash"
+    },
+    {
+        "appid": 2927650,
+        "name": "GONZO VR"
+    },
+    {
+        "appid": 2927700,
+        "name": "Fight Life: Vanguard"
+    },
+    {
         "appid": 2927710,
         "name": "Shop Town Dooter"
     },
@@ -33025,7 +33061,7 @@
     },
     {
         "appid": 3091210,
-        "name": "Operation Food to Gold - Rhythm game from Hell!"
+        "name": "Operation Food to Gold - Dance Dance DLC"
     },
     {
         "appid": 3091230,
@@ -33869,7 +33905,7 @@
     },
     {
         "appid": 3095280,
-        "name": "Survivor Sense"
+        "name": "District 09: Pawn Shop Simulator"
     },
     {
         "appid": 3095300,
@@ -90184,6 +90220,10 @@
         "name": "TOKYO OVERDRIVE"
     },
     {
+        "appid": 3382060,
+        "name": "Vignart"
+    },
+    {
         "appid": 3382070,
         "name": "Queen of treasure isle"
     },
@@ -107394,6 +107434,10 @@
     {
         "appid": 3468200,
         "name": "Eden: Discovery"
+    },
+    {
+        "appid": 3468220,
+        "name": "Grim Bastion"
     },
     {
         "appid": 3468230,
@@ -135406,6 +135450,10 @@
     {
         "appid": 3617530,
         "name": "Endwell"
+    },
+    {
+        "appid": 3617550,
+        "name": "Ukraine 2014"
     },
     {
         "appid": 3617560,
@@ -168764,6 +168812,10 @@
         "name": "FRONT MISSION 3: Remake"
     },
     {
+        "appid": 3795910,
+        "name": "Crownworks"
+    },
+    {
         "appid": 3795920,
         "name": "Ani Idle"
     },
@@ -198400,6 +198452,10 @@
         "name": "Back to Modern World - Fantasy Hero"
     },
     {
+        "appid": 3943070,
+        "name": "Iron Cats"
+    },
+    {
         "appid": 3943110,
         "name": "Goreticulture"
     },
@@ -199942,61 +199998,5 @@
     {
         "appid": 3950020,
         "name": "Duet Night Abyss"
-    },
-    {
-        "appid": 3950030,
-        "name": "Willian's Magical Pass Level 3D"
-    },
-    {
-        "appid": 3950050,
-        "name": "Touhou Witch's Night Market"
-    },
-    {
-        "appid": 3950060,
-        "name": "Pip & Bones"
-    },
-    {
-        "appid": 3950070,
-        "name": "Muvuca"
-    },
-    {
-        "appid": 3950090,
-        "name": "Island Deck"
-    },
-    {
-        "appid": 3950130,
-        "name": "Database Detective: Minor Crimes Division"
-    },
-    {
-        "appid": 3950150,
-        "name": "Samuel Prince Attorney at Law Chapter 1"
-    },
-    {
-        "appid": 3950160,
-        "name": "Nestling Rush"
-    },
-    {
-        "appid": 3950170,
-        "name": "250ms2"
-    },
-    {
-        "appid": 3950190,
-        "name": "Sport Animals"
-    },
-    {
-        "appid": 3950210,
-        "name": "Paw Pop Fish"
-    },
-    {
-        "appid": 3950220,
-        "name": "Hentai Pirates Survivors"
-    },
-    {
-        "appid": 3950240,
-        "name": "Crush Crush - Fuzzy Festival Event Bundle"
-    },
-    {
-        "appid": 3950250,
-        "name": "Flesh Reactor"
     }
 ]
