@@ -1,5 +1,17 @@
 [
     {
+        "appid": 1109650,
+        "name": "Hentai Girls Mosaic"
+    },
+    {
+        "appid": 1109660,
+        "name": "Age of Fear 5: The Day of the Rat"
+    },
+    {
+        "appid": 1109680,
+        "name": "Regiments"
+    },
+    {
         "appid": 1109690,
         "name": "Asterix & Obelix XXL 3  - The Crystal Menhir"
     },
@@ -11740,6 +11752,10 @@
         "name": "FlavorSpace"
     },
     {
+        "appid": 1156800,
+        "name": "Tipsy Nites"
+    },
+    {
         "appid": 1156810,
         "name": "Channel Player"
     },
@@ -15913,7 +15929,7 @@
     },
     {
         "appid": 1173510,
-        "name": "XSOverlay - VR Desktop Overlay for OVR"
+        "name": "XSOverlay - VR / OVR Desktop Overlay"
     },
     {
         "appid": 1173550,
@@ -36532,6 +36548,10 @@
         "name": "Cherry Kisses"
     },
     {
+        "appid": 1259550,
+        "name": "Goats Not Included"
+    },
+    {
         "appid": 1259560,
         "name": "Britannic: Patroness of the Mediterranean"
     },
@@ -47968,6 +47988,10 @@
         "name": "GUN JAM"
     },
     {
+        "appid": 1308390,
+        "name": "Chão Vermelho"
+    },
+    {
         "appid": 1308410,
         "name": "Rolling Cube"
     },
@@ -52449,7 +52473,7 @@
     },
     {
         "appid": 1334570,
-        "name": "Hardship"
+        "name": "Hardship: Planetary Colony Simulation"
     },
     {
         "appid": 1334580,
@@ -95885,7 +95909,7 @@
     },
     {
         "appid": 1523330,
-        "name": "Wayfarers: Call of Osiris"
+        "name": "Call of Osiris"
     },
     {
         "appid": 1523350,
@@ -199974,29 +199998,5 @@
     {
         "appid": 1954310,
         "name": "Doomsday"
-    },
-    {
-        "appid": 1954330,
-        "name": "洪荒五行界"
-    },
-    {
-        "appid": 1954340,
-        "name": "Aeons Past"
-    },
-    {
-        "appid": 1954360,
-        "name": "Hotel Paradise"
-    },
-    {
-        "appid": 1954380,
-        "name": "挖掘机大战挖掘机 / Mine Clash"
-    },
-    {
-        "appid": 1954420,
-        "name": "『麻雀一番街』×『赌博默示录 破戒录篇』 联动决定！"
-    },
-    {
-        "appid": 1954430,
-        "name": "【早咲きのくろゆり】追加シナリオ「花と樹の内緒の話1」"
     }
 ]

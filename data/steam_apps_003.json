@@ -1,5 +1,29 @@
 [
     {
+        "appid": 1954330,
+        "name": "洪荒五行界"
+    },
+    {
+        "appid": 1954340,
+        "name": "Aeons Past"
+    },
+    {
+        "appid": 1954360,
+        "name": "Hotel Paradise"
+    },
+    {
+        "appid": 1954380,
+        "name": "挖掘机大战挖掘机 / Mine Clash"
+    },
+    {
+        "appid": 1954420,
+        "name": "『麻雀一番街』×『赌博默示录 破戒录篇』 联动决定！"
+    },
+    {
+        "appid": 1954430,
+        "name": "【早咲きのくろゆり】追加シナリオ「花と樹の内緒の話1」"
+    },
+    {
         "appid": 1954440,
         "name": "OneShotRogue"
     },
@@ -55848,10 +55872,6 @@
         "name": "方寸文明"
     },
     {
-        "appid": 2230290,
-        "name": "DADOO: Twists, Turns, and Mischiefs"
-    },
-    {
         "appid": 2230320,
         "name": "Sumtune"
     },
@@ -56282,6 +56302,10 @@
     {
         "appid": 2232120,
         "name": "Answenarium"
+    },
+    {
+        "appid": 2232150,
+        "name": "Visualis Waves"
     },
     {
         "appid": 2232180,
@@ -62161,7 +62185,7 @@
     },
     {
         "appid": 2257880,
-        "name": "Project-Starbound"
+        "name": "Edenwake"
     },
     {
         "appid": 2257900,
@@ -66742,10 +66766,6 @@
     {
         "appid": 2280540,
         "name": "Last Saintess"
-    },
-    {
-        "appid": 2280590,
-        "name": "Reborn To VeeR"
     },
     {
         "appid": 2280630,
@@ -115956,6 +115976,10 @@
         "name": "The Riftbreaker: Heart of the Swamp"
     },
     {
+        "appid": 2506620,
+        "name": "Until We Breathe Again"
+    },
+    {
         "appid": 2506660,
         "name": "Wizard with a Gun - Digital Artbook"
     },
@@ -124290,10 +124314,6 @@
     {
         "appid": 2548730,
         "name": "Fatrifice 2 Artbook"
-    },
-    {
-        "appid": 2548770,
-        "name": "Roach Royale"
     },
     {
         "appid": 2548780,
@@ -132772,6 +132792,10 @@
         "name": "Brick on the Head"
     },
     {
+        "appid": 2592010,
+        "name": "Trash Troopers: Earth Reclaim"
+    },
+    {
         "appid": 2592030,
         "name": "Dating Killmulator"
     },
@@ -138493,7 +138517,7 @@
     },
     {
         "appid": 2622180,
-        "name": "Detective Fantasia: EXCALIMURDER"
+        "name": "Detective Fantasia: Excalimurder"
     },
     {
         "appid": 2622200,
@@ -199974,29 +199998,5 @@
     {
         "appid": 2927430,
         "name": "Lady Godiva Naked Eye"
-    },
-    {
-        "appid": 2927440,
-        "name": "Silenus"
-    },
-    {
-        "appid": 2927450,
-        "name": "Wings of Seduction Art Book"
-    },
-    {
-        "appid": 2927470,
-        "name": "Wander"
-    },
-    {
-        "appid": 2927480,
-        "name": "AMAP"
-    },
-    {
-        "appid": 2927490,
-        "name": "Dwellink: War of the Nine"
-    },
-    {
-        "appid": 2927510,
-        "name": "KilaFlow"
     }
 ]

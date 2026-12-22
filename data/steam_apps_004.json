@@ -1,5 +1,29 @@
 [
     {
+        "appid": 2927440,
+        "name": "Silenus"
+    },
+    {
+        "appid": 2927450,
+        "name": "Wings of Seduction Art Book"
+    },
+    {
+        "appid": 2927470,
+        "name": "Wander"
+    },
+    {
+        "appid": 2927480,
+        "name": "AMAP"
+    },
+    {
+        "appid": 2927490,
+        "name": "Dwellink: War of the Nine"
+    },
+    {
+        "appid": 2927510,
+        "name": "KilaFlow"
+    },
+    {
         "appid": 2927520,
         "name": "Tower of Nod"
     },
@@ -18676,6 +18700,10 @@
         "name": "Tiny Warlords"
     },
     {
+        "appid": 3019680,
+        "name": "PaperRace"
+    },
+    {
         "appid": 3019700,
         "name": "Phoebe Eridani"
     },
@@ -33096,6 +33124,10 @@
         "name": "Metal Thunder"
     },
     {
+        "appid": 3091350,
+        "name": "Minipals Idle: Mines, Monsters & Glory"
+    },
+    {
         "appid": 3091360,
         "name": "Dull Skies -1"
     },
@@ -38188,10 +38220,6 @@
         "name": "Sexy Girl Next Door - Virtual Valentine Sex"
     },
     {
-        "appid": 3115850,
-        "name": "Swordia"
-    },
-    {
         "appid": 3115860,
         "name": "Meal: Mystery Escape Room"
     },
@@ -39954,6 +39982,10 @@
     {
         "appid": 3124600,
         "name": "of the Devil - Episode 3"
+    },
+    {
+        "appid": 3124610,
+        "name": "of the Devil - Episode 4"
     },
     {
         "appid": 3124670,
@@ -68752,6 +68784,10 @@
         "name": "Unpeaceful"
     },
     {
+        "appid": 3275990,
+        "name": "Mills of the Gods"
+    },
+    {
         "appid": 3276020,
         "name": "Progress Bar Simulator - HergornTV"
     },
@@ -81426,6 +81462,10 @@
     {
         "appid": 3339780,
         "name": "Desktop Survivors 98"
+    },
+    {
+        "appid": 3339790,
+        "name": "Battle of Rock"
     },
     {
         "appid": 3339800,
@@ -109917,7 +109957,7 @@
     },
     {
         "appid": 3481340,
-        "name": "Potion in Motion"
+        "name": "Rue's Moving Apothecary"
     },
     {
         "appid": 3481360,
@@ -122008,6 +122048,10 @@
         "name": "Master of Pieces © Jigsaw Puzzle DLC - Women's Day"
     },
     {
+        "appid": 3551030,
+        "name": "Urban Dash & Drop - Delivery Tycoon"
+    },
+    {
         "appid": 3551040,
         "name": "The Nurse"
     },
@@ -123922,6 +123966,10 @@
     {
         "appid": 3560690,
         "name": "Astro Fighters"
+    },
+    {
+        "appid": 3560700,
+        "name": "Rosenrot Manor"
     },
     {
         "appid": 3560730,
@@ -128610,10 +128658,6 @@
     {
         "appid": 3583310,
         "name": "Hellkind"
-    },
-    {
-        "appid": 3583320,
-        "name": "The Little Shelter Demo"
     },
     {
         "appid": 3583330,
@@ -146280,6 +146324,10 @@
         "name": "We Need An Army"
     },
     {
+        "appid": 3671340,
+        "name": "Dream Spectra - Behind-The-Scenes Artbook"
+    },
+    {
         "appid": 3671350,
         "name": "Wildbound"
     },
@@ -150266,6 +150314,10 @@
     {
         "appid": 3692780,
         "name": "Cresata"
+    },
+    {
+        "appid": 3692870,
+        "name": "10 Million Blocks"
     },
     {
         "appid": 3692880,
@@ -154857,7 +154909,7 @@
     },
     {
         "appid": 3717660,
-        "name": "Project SARA"
+        "name": "Anomaly Office"
     },
     {
         "appid": 3717700,
@@ -162276,6 +162328,10 @@
         "name": "下一站江湖Ⅱ-纯玩法DLC（免费）《塞外风云》"
     },
     {
+        "appid": 3759090,
+        "name": "A Thousand Quiet Elsewheres"
+    },
+    {
         "appid": 3759100,
         "name": "Operation Drizzle!"
     },
@@ -168958,6 +169014,10 @@
     {
         "appid": 3796630,
         "name": "Metawork - Antique Shop Simulator"
+    },
+    {
+        "appid": 3796640,
+        "name": "WARGODS: Battlegrounds"
     },
     {
         "appid": 3796670,
@@ -182452,6 +182512,10 @@
         "name": "Escape from Spikes"
     },
     {
+        "appid": 3864870,
+        "name": "CODEXIUM: The Girl Who Did Not Sing"
+    },
+    {
         "appid": 3864880,
         "name": "Adrenaline High"
     },
@@ -188506,6 +188570,10 @@
     {
         "appid": 3893480,
         "name": "SUM"
+    },
+    {
+        "appid": 3893490,
+        "name": "Fizbits Kingdom"
     },
     {
         "appid": 3893500,
@@ -198036,6 +198104,10 @@
         "name": "Reflections of Life: Call of the Ancestors Collector's Edition"
     },
     {
+        "appid": 3941180,
+        "name": "Five Nights at Pearl's"
+    },
+    {
         "appid": 3941200,
         "name": "P.A.C."
     },
@@ -199926,77 +199998,5 @@
     {
         "appid": 3949730,
         "name": "打炮的女孩"
-    },
-    {
-        "appid": 3949740,
-        "name": "(BURIED TAPES) The Cleaner"
-    },
-    {
-        "appid": 3949750,
-        "name": "(BURIED TAPES) The Parking"
-    },
-    {
-        "appid": 3949760,
-        "name": "AVERNO - Condena -"
-    },
-    {
-        "appid": 3949770,
-        "name": "大明·戚继光传"
-    },
-    {
-        "appid": 3949790,
-        "name": "Ooble Gardens"
-    },
-    {
-        "appid": 3949810,
-        "name": "Cozy Pages: Find & Color"
-    },
-    {
-        "appid": 3949820,
-        "name": "Parking Garage Rally Circuit - European Tour"
-    },
-    {
-        "appid": 3949860,
-        "name": "Typing Challenge"
-    },
-    {
-        "appid": 3949870,
-        "name": "Wonderdeck"
-    },
-    {
-        "appid": 3949880,
-        "name": "Impulse"
-    },
-    {
-        "appid": 3949890,
-        "name": "#Oyster Sooource 2120bb"
-    },
-    {
-        "appid": 3949900,
-        "name": "Mecha Harem: Bonds of the Abyss"
-    },
-    {
-        "appid": 3949920,
-        "name": "CYCLIA JOURNEY"
-    },
-    {
-        "appid": 3949960,
-        "name": "CUSTOM ORDER MAID 3D2 Personality Pack Active, Sporty Tomboy"
-    },
-    {
-        "appid": 3949970,
-        "name": "Gloom Punks"
-    },
-    {
-        "appid": 3949990,
-        "name": "Evenfall"
-    },
-    {
-        "appid": 3950000,
-        "name": "Factory Works Idle"
-    },
-    {
-        "appid": 3950020,
-        "name": "Duet Night Abyss"
     }
 ]
