@@ -82444,10 +82444,6 @@
         "name": "Pinball FX - Garfield Pinball"
     },
     {
-        "appid": 2351841,
-        "name": "Pinball FX - MY LITTLE PONY Pinball"
-    },
-    {
         "appid": 2351842,
         "name": "Pinball FX - Peanuts' Snoopy Pinball"
     },
@@ -93638,6 +93634,10 @@
     {
         "appid": 2399910,
         "name": "Byakuya Museum"
+    },
+    {
+        "appid": 2399920,
+        "name": "Exotic Creatures: Breeding and Crossbreeding RPG"
     },
     {
         "appid": 2399930,
@@ -110808,6 +110808,10 @@
         "name": "BANKWAVE: Neon Networth"
     },
     {
+        "appid": 2480460,
+        "name": "Seawars: The Beginning"
+    },
+    {
         "appid": 2480480,
         "name": "Tomorrow Will Be Dying"
     },
@@ -118698,6 +118702,10 @@
     {
         "appid": 2520030,
         "name": "Random Blocks"
+    },
+    {
+        "appid": 2520050,
+        "name": "Too Many Nails"
     },
     {
         "appid": 2520100,
@@ -129561,7 +129569,7 @@
     },
     {
         "appid": 2574470,
-        "name": "Exit the Backrooms"
+        "name": "Liminal Threshold"
     },
     {
         "appid": 2574520,
@@ -138509,7 +138517,7 @@
     },
     {
         "appid": 2622140,
-        "name": "[Virtual Handheld] Advanced Non-VR in VR Gaming Overlay"
+        "name": "[Virtual Handheld] Non-VR in VR Gaming Toolkit"
     },
     {
         "appid": 2622170,
@@ -156373,7 +156381,7 @@
     },
     {
         "appid": 2707980,
-        "name": "DRÓN: Rogue Planet"
+        "name": "DRON: Rogue Planet"
     },
     {
         "appid": 2707990,
@@ -185437,7 +185445,7 @@
     },
     {
         "appid": 2853060,
-        "name": "Riftstrider"
+        "name": "Into the Orbelisk"
     },
     {
         "appid": 2853100,
@@ -186346,10 +186354,6 @@
     {
         "appid": 2857810,
         "name": "Sleight of Hand"
-    },
-    {
-        "appid": 2857820,
-        "name": "Lightphobe - Supporter Pack"
     },
     {
         "appid": 2857840,
@@ -194892,6 +194896,10 @@
         "name": "Physical Spheres"
     },
     {
+        "appid": 2900810,
+        "name": "Rude Tower Defence"
+    },
+    {
         "appid": 2900830,
         "name": "Fionas Dream of Atlantis"
     },
@@ -199990,13 +199998,5 @@
     {
         "appid": 2927400,
         "name": "Final Frost"
-    },
-    {
-        "appid": 2927420,
-        "name": "Moon Rat"
-    },
-    {
-        "appid": 2927430,
-        "name": "Lady Godiva Naked Eye"
     }
 ]
