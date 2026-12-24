@@ -1,5 +1,73 @@
 [
     {
+        "appid": 3949280,
+        "name": "Machiavelli"
+    },
+    {
+        "appid": 3949290,
+        "name": "Ys X: Proud Nordics"
+    },
+    {
+        "appid": 3949360,
+        "name": "Gummy Bear Idle: No Job, Just Jelly-3D Model and Skin"
+    },
+    {
+        "appid": 3949370,
+        "name": "Gummy Bear Idle: No Job, Just Jelly - Chibi Stickers"
+    },
+    {
+        "appid": 3949380,
+        "name": "Gummy Bear Idle: No Job, Just Jelly - Artbook"
+    },
+    {
+        "appid": 3949390,
+        "name": "Gummy Bear Idle: No Job, Just Jelly - ASMR"
+    },
+    {
+        "appid": 3949400,
+        "name": "Gummy Bear Idle: No Job, Just Jelly - Morning Call"
+    },
+    {
+        "appid": 3949420,
+        "name": "Runic Tower"
+    },
+    {
+        "appid": 3949430,
+        "name": "Farmer's Market"
+    },
+    {
+        "appid": 3949440,
+        "name": "Scalpers' Spoils"
+    },
+    {
+        "appid": 3949460,
+        "name": "Phantom Fools"
+    },
+    {
+        "appid": 3949470,
+        "name": "La Voie du Réveil"
+    },
+    {
+        "appid": 3949500,
+        "name": "Goth Phone"
+    },
+    {
+        "appid": 3949530,
+        "name": "Chesscape Room"
+    },
+    {
+        "appid": 3949550,
+        "name": "1666: Amsterdam"
+    },
+    {
+        "appid": 3949560,
+        "name": "Ritual"
+    },
+    {
+        "appid": 3949580,
+        "name": "Lunar Strike"
+    },
+    {
         "appid": 3949590,
         "name": "No Such Luck - Walkthrough"
     },
@@ -11809,7 +11877,7 @@
     },
     {
         "appid": 4011290,
-        "name": "ZOOP WORLD"
+        "name": "SCHWONK WORLD"
     },
     {
         "appid": 4011300,
@@ -16528,6 +16596,10 @@
         "name": "Fantasy Grounds - Deadlands: Carnage in the Cascades"
     },
     {
+        "appid": 4038220,
+        "name": "Hold My Hay"
+    },
+    {
         "appid": 4038230,
         "name": "Turbo Overkill - \"Art of Paradise\" Digital Art Book"
     },
@@ -18082,6 +18154,10 @@
     {
         "appid": 4047440,
         "name": "Vault of the Void: The Weaver"
+    },
+    {
+        "appid": 4047470,
+        "name": "CRTG-64: A Roguelike Deckbuilder"
     },
     {
         "appid": 4047480,
@@ -25562,6 +25638,10 @@
     {
         "appid": 4089890,
         "name": "Lusty Rhythm: JOI Combat"
+    },
+    {
+        "appid": 4089900,
+        "name": "Beat Fountain"
     },
     {
         "appid": 4089910,
@@ -35404,6 +35484,10 @@
         "name": "Dare Up Adrenaline"
     },
     {
+        "appid": 4141630,
+        "name": "Chronicle"
+    },
+    {
         "appid": 4141640,
         "name": "The Fury Protocol"
     },
@@ -42256,6 +42340,10 @@
         "name": "Heyoo 3D Platformer"
     },
     {
+        "appid": 4176680,
+        "name": "Slaves of Rome - Caravan from Gaul"
+    },
+    {
         "appid": 4176690,
         "name": "暗月法则 Nightlune Rule"
     },
@@ -43765,7 +43853,7 @@
     },
     {
         "appid": 4184650,
-        "name": "War Thunder - BMPT-72 “Terminator-2” Pack"
+        "name": "War Thunder - BMPT-72 Pack"
     },
     {
         "appid": 4184660,
@@ -55885,7 +55973,7 @@
     },
     {
         "appid": 4247520,
-        "name": "Morbus: The Burden Of The Apothecary"
+        "name": "The Burden of the Apothecary"
     },
     {
         "appid": 4247560,
@@ -81493,7 +81581,7 @@
     },
     {
         "appid": 4388140,
-        "name": "一款全屏打码的游戏"
+        "name": "直播搭子"
     },
     {
         "appid": 4388150,
@@ -82374,6 +82462,10 @@
     {
         "appid": 4394200,
         "name": "Trial Zones"
+    },
+    {
+        "appid": 4394210,
+        "name": "Smiley's"
     },
     {
         "appid": 4394220,
@@ -103564,6 +103656,10 @@
         "name": "Room Craft"
     },
     {
+        "appid": 4509150,
+        "name": "VSKHODY: Coming home"
+    },
+    {
         "appid": 4509160,
         "name": "Divide TCG"
     },
@@ -109804,6 +109900,10 @@
         "name": "Nothing Remains"
     },
     {
+        "appid": 4541810,
+        "name": "Realms Below"
+    },
+    {
         "appid": 4541820,
         "name": "Aditore"
     },
@@ -111364,8 +111464,24 @@
         "name": "BRAINBUGS: The Game"
     },
     {
+        "appid": 4549360,
+        "name": "わちゃキャン：衣装追加パック第3弾"
+    },
+    {
+        "appid": 4549370,
+        "name": "わちゃキャン：衣装追加パック第4弾"
+    },
+    {
         "appid": 4549380,
         "name": "Stuck in the Sewers"
+    },
+    {
+        "appid": 4549390,
+        "name": "わちゃキャン：衣装追加パック第5弾"
+    },
+    {
+        "appid": 4549430,
+        "name": "わちゃキャン：ストーリー追加パック第1弾"
     },
     {
         "appid": 4549460,
@@ -112150,10 +112266,6 @@
     {
         "appid": 4553320,
         "name": "ZoneZeroSurvival"
-    },
-    {
-        "appid": 4553330,
-        "name": "Hemlotrion: Broken Mirror"
     },
     {
         "appid": 4553340,
@@ -124150,6 +124262,10 @@
     {
         "appid": 4617520,
         "name": "Diggems"
+    },
+    {
+        "appid": 4617580,
+        "name": "Helitra"
     },
     {
         "appid": 4617610,
@@ -153864,6 +153980,10 @@
         "name": "Food Truck Rush"
     },
     {
+        "appid": 4794640,
+        "name": "Dungeon Raids Idle"
+    },
+    {
         "appid": 4794650,
         "name": "Bloodwright"
     },
@@ -155182,6 +155302,10 @@
     {
         "appid": 4803210,
         "name": "Employees Only"
+    },
+    {
+        "appid": 4803230,
+        "name": "WHITE ALBUM2 Visual Enhanced"
     },
     {
         "appid": 4803250,
@@ -159602,6 +159726,10 @@
     {
         "appid": 4829390,
         "name": "Kick The Wallet"
+    },
+    {
+        "appid": 4829420,
+        "name": "KRAKEN KERNEL"
     },
     {
         "appid": 4829430,
@@ -164960,6 +165088,10 @@
         "name": " idle koi!"
     },
     {
+        "appid": 4855690,
+        "name": "Mouse Pointer"
+    },
+    {
         "appid": 4855720,
         "name": "Latticefall"
     },
@@ -168776,6 +168908,10 @@
         "name": "Femboy Dormmate"
     },
     {
+        "appid": 4876140,
+        "name": "Candle Light Dinner"
+    },
+    {
         "appid": 4876150,
         "name": "Pore Cleaning Simulator"
     },
@@ -170772,6 +170908,10 @@
         "name": "Squarelings"
     },
     {
+        "appid": 4887330,
+        "name": "Orcsbane"
+    },
+    {
         "appid": 4887350,
         "name": "This Little World"
     },
@@ -172270,6 +172410,10 @@
     {
         "appid": 4895080,
         "name": "Ronan Rage: The Rugged Space Chase"
+    },
+    {
+        "appid": 4895090,
+        "name": "Purrapy"
     },
     {
         "appid": 4895140,
@@ -173828,6 +173972,10 @@
         "name": "O0 to Hero"
     },
     {
+        "appid": 4903200,
+        "name": "Idle Guilds - Cozy Idle MMO"
+    },
+    {
         "appid": 4903220,
         "name": "TaskBound Saga"
     },
@@ -174786,6 +174934,10 @@
     {
         "appid": 4908300,
         "name": "Magnet Hunt"
+    },
+    {
+        "appid": 4908320,
+        "name": "Vozan"
     },
     {
         "appid": 4908340,
@@ -178840,6 +178992,10 @@
         "name": "Lumenfall"
     },
     {
+        "appid": 4929140,
+        "name": "Golf Gone Wrong"
+    },
+    {
         "appid": 4929160,
         "name": "We Need More GUTS"
     },
@@ -179290,6 +179446,10 @@
     {
         "appid": 4931730,
         "name": "Wild Myth"
+    },
+    {
+        "appid": 4931740,
+        "name": "Clearance Please"
     },
     {
         "appid": 4931760,
@@ -181673,7 +181833,7 @@
     },
     {
         "appid": 4943050,
-        "name": "Working with Montabi"
+        "name": "Working with Montabi Desktop Companion"
     },
     {
         "appid": 4943060,
@@ -181710,6 +181870,10 @@
     {
         "appid": 4943170,
         "name": "Catetris"
+    },
+    {
+        "appid": 4943200,
+        "name": "Delivery Guys"
     },
     {
         "appid": 4943220,
@@ -181930,6 +182094,10 @@
     {
         "appid": 4944200,
         "name": "Diamonds and Spades"
+    },
+    {
+        "appid": 4944230,
+        "name": "MATSURI TRUCK SIMULATOR"
     },
     {
         "appid": 4944270,
@@ -182796,6 +182964,10 @@
         "name": "Lifeless"
     },
     {
+        "appid": 4948930,
+        "name": "UnderBelly"
+    },
+    {
         "appid": 4948940,
         "name": "Swarmbreaker"
     },
@@ -182814,6 +182986,10 @@
     {
         "appid": 4949010,
         "name": "100 Easy Maths"
+    },
+    {
+        "appid": 4949020,
+        "name": "Cue Circuit: Break & Run"
     },
     {
         "appid": 4949030,
@@ -187057,7 +187233,7 @@
     },
     {
         "appid": 4971110,
-        "name": "Annihilation Plus Plus"
+        "name": "Portal Annihilation"
     },
     {
         "appid": 4971130,
@@ -192978,6 +193154,10 @@
     {
         "appid": 5003390,
         "name": "Static Dread: The Submarine - Digital Art Collection"
+    },
+    {
+        "appid": 5003430,
+        "name": "Bloodwalk"
     },
     {
         "appid": 5003440,
@@ -199818,185 +199998,5 @@
     {
         "appid": 5040690,
         "name": "GridEnergy"
-    },
-    {
-        "appid": 5040750,
-        "name": "Pharmacy Simulator: Big Pharma"
-    },
-    {
-        "appid": 5040820,
-        "name": "Hide Your Cash From Broke Roommates"
-    },
-    {
-        "appid": 5040830,
-        "name": "Break Of Dawn"
-    },
-    {
-        "appid": 5040850,
-        "name": "Stay in Your Lane"
-    },
-    {
-        "appid": 5040880,
-        "name": "4Way: Driving"
-    },
-    {
-        "appid": 5040900,
-        "name": "Dungeon Overtime"
-    },
-    {
-        "appid": 5040910,
-        "name": "Box of Life"
-    },
-    {
-        "appid": 5040950,
-        "name": "Raider Pheasant"
-    },
-    {
-        "appid": 5040960,
-        "name": "Hush Darling"
-    },
-    {
-        "appid": 5040970,
-        "name": "Magic Shop Chaos"
-    },
-    {
-        "appid": 5040980,
-        "name": "MATE THEM ALL"
-    },
-    {
-        "appid": 5040990,
-        "name": "FEMBOY FUTA BEACH HOUSE Supporter Pack"
-    },
-    {
-        "appid": 5041000,
-        "name": "FEMBOY FUTA BEACH HOUSE Wallpaper Pack"
-    },
-    {
-        "appid": 5041010,
-        "name": "The Final Exhibit"
-    },
-    {
-        "appid": 5041030,
-        "name": "Cubiciousflage"
-    },
-    {
-        "appid": 5041040,
-        "name": "Sketchy Business"
-    },
-    {
-        "appid": 5041060,
-        "name": "O2GETHER"
-    },
-    {
-        "appid": 5041070,
-        "name": "PulseCross - Crosshair Generator"
-    },
-    {
-        "appid": 5041120,
-        "name": "Coloring Game 5.7"
-    },
-    {
-        "appid": 5041150,
-        "name": "Phantom Blade Zero Deluxe Edition Upgrade"
-    },
-    {
-        "appid": 5041160,
-        "name": "HELL IS FUEL"
-    },
-    {
-        "appid": 5041170,
-        "name": "Roadless"
-    },
-    {
-        "appid": 5041180,
-        "name": "Ultracode"
-    },
-    {
-        "appid": 5041190,
-        "name": "Air Defence Simulator VR"
-    },
-    {
-        "appid": 5041210,
-        "name": "Tile & Error"
-    },
-    {
-        "appid": 5041220,
-        "name": "kamicast"
-    },
-    {
-        "appid": 5041230,
-        "name": "Capy Cake"
-    },
-    {
-        "appid": 5041240,
-        "name": "Astral shifter"
-    },
-    {
-        "appid": 5041260,
-        "name": "Ritual : House Sitting"
-    },
-    {
-        "appid": 5041270,
-        "name": "Angel Legion-DLC Myriad Splendor G"
-    },
-    {
-        "appid": 5041280,
-        "name": "Angel Legion-DLC Myriad Splendor H"
-    },
-    {
-        "appid": 5041300,
-        "name": "Climb & Punishment"
-    },
-    {
-        "appid": 5041310,
-        "name": "Harvesys: Farming Factory"
-    },
-    {
-        "appid": 5041320,
-        "name": "Roadkill"
-    },
-    {
-        "appid": 5041330,
-        "name": "Groundwork"
-    },
-    {
-        "appid": 5041360,
-        "name": "Wild Trail"
-    },
-    {
-        "appid": 5041370,
-        "name": "Pixel: The Challenge – Level & Creator Pack"
-    },
-    {
-        "appid": 5041430,
-        "name": "Escape Failed"
-    },
-    {
-        "appid": 5041450,
-        "name": "Lying Thieves: Amsterdam"
-    },
-    {
-        "appid": 5041470,
-        "name": "Liminal Heist"
-    },
-    {
-        "appid": 5041480,
-        "name": "Crowns of Medieval Europe"
-    },
-    {
-        "appid": 5041500,
-        "name": "I Cheated on my Girlfriend with a Sexy Succubus"
-    },
-    {
-        "appid": 5041520,
-        "name": "Backrooms: Outpost 998"
-    },
-    {
-        "appid": 5041530,
-        "name": "Put Your Toys Away Together!"
-    },
-    {
-        "appid": 5041550,
-        "name": "Whistle Stop"
     }
 ]

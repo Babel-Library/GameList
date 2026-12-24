@@ -1,5 +1,41 @@
 [
     {
+        "appid": 2927170,
+        "name": "2D Top Racing"
+    },
+    {
+        "appid": 2927200,
+        "name": "Mount & Blade II: Bannerlord - War Sails"
+    },
+    {
+        "appid": 2927260,
+        "name": "Hentai Misuzu"
+    },
+    {
+        "appid": 2927290,
+        "name": "The Adventures of Lily & Leo"
+    },
+    {
+        "appid": 2927310,
+        "name": "Legends Of The Eternal Flame"
+    },
+    {
+        "appid": 2927320,
+        "name": "Touhou Danmaku Maze"
+    },
+    {
+        "appid": 2927330,
+        "name": "Mama's Quesadillaria"
+    },
+    {
+        "appid": 2927380,
+        "name": "Paw Pirates"
+    },
+    {
+        "appid": 2927400,
+        "name": "Final Frost"
+    },
+    {
         "appid": 2927420,
         "name": "Moon Rat"
     },
@@ -18652,6 +18688,10 @@
         "name": "On Your Hands - Rainbringer's Extras"
     },
     {
+        "appid": 3019260,
+        "name": "Rival Rites"
+    },
+    {
         "appid": 3019270,
         "name": "Let's Café"
     },
@@ -33216,6 +33256,10 @@
         "name": "Color Soldiers"
     },
     {
+        "appid": 3091800,
+        "name": "Wayhaven Chronicles: Book Four"
+    },
+    {
         "appid": 3091830,
         "name": "Space Duck: Escape"
     },
@@ -40746,6 +40790,10 @@
     {
         "appid": 3128310,
         "name": "Modern Fear"
+    },
+    {
+        "appid": 3128320,
+        "name": "关于我们不断讨伐魔王这件事RE"
     },
     {
         "appid": 3128360,
@@ -64942,6 +64990,10 @@
     {
         "appid": 3253830,
         "name": "坦克竞技场：全面行动"
+    },
+    {
+        "appid": 3253850,
+        "name": "Core Drillers"
     },
     {
         "appid": 3253860,
@@ -96984,6 +97036,10 @@
         "name": "No One's Island"
     },
     {
+        "appid": 3414660,
+        "name": "GLAD"
+    },
+    {
         "appid": 3414690,
         "name": "Tales Of The Lost: Ghosts Of The Past"
     },
@@ -121936,6 +121992,10 @@
         "name": "Tyrofeud"
     },
     {
+        "appid": 3550290,
+        "name": "Escape Observation"
+    },
+    {
         "appid": 3550300,
         "name": "Through the Trees"
     },
@@ -122061,7 +122121,7 @@
     },
     {
         "appid": 3550940,
-        "name": "叫魂"
+        "name": "JIAOHUN"
     },
     {
         "appid": 3550990,
@@ -140524,6 +140584,10 @@
         "name": "VR Naughty"
     },
     {
+        "appid": 3642870,
+        "name": "Gnome Fortress"
+    },
+    {
         "appid": 3642900,
         "name": "jUMp!"
     },
@@ -144106,6 +144170,10 @@
     {
         "appid": 3660900,
         "name": "Rogue Scum"
+    },
+    {
+        "appid": 3660980,
+        "name": "The Escape Before Christmas"
     },
     {
         "appid": 3660990,
@@ -199930,73 +199998,5 @@
     {
         "appid": 3949270,
         "name": "Vanguard Princess Mobile"
-    },
-    {
-        "appid": 3949280,
-        "name": "Machiavelli"
-    },
-    {
-        "appid": 3949290,
-        "name": "Ys X: Proud Nordics"
-    },
-    {
-        "appid": 3949360,
-        "name": "Gummy Bear Idle: No Job, Just Jelly-3D Model and Skin"
-    },
-    {
-        "appid": 3949370,
-        "name": "Gummy Bear Idle: No Job, Just Jelly - Chibi Stickers"
-    },
-    {
-        "appid": 3949380,
-        "name": "Gummy Bear Idle: No Job, Just Jelly - Artbook"
-    },
-    {
-        "appid": 3949390,
-        "name": "Gummy Bear Idle: No Job, Just Jelly - ASMR"
-    },
-    {
-        "appid": 3949400,
-        "name": "Gummy Bear Idle: No Job, Just Jelly - Morning Call"
-    },
-    {
-        "appid": 3949420,
-        "name": "Runic Tower"
-    },
-    {
-        "appid": 3949430,
-        "name": "Farmer's Market"
-    },
-    {
-        "appid": 3949440,
-        "name": "Scalpers' Spoils"
-    },
-    {
-        "appid": 3949460,
-        "name": "Phantom Fools"
-    },
-    {
-        "appid": 3949470,
-        "name": "La Voie du Réveil"
-    },
-    {
-        "appid": 3949500,
-        "name": "Goth Phone"
-    },
-    {
-        "appid": 3949530,
-        "name": "Chesscape Room"
-    },
-    {
-        "appid": 3949550,
-        "name": "1666: Amsterdam"
-    },
-    {
-        "appid": 3949560,
-        "name": "Ritual"
-    },
-    {
-        "appid": 3949580,
-        "name": "Lunar Strike"
     }
 ]

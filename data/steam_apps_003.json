@@ -1,5 +1,17 @@
 [
     {
+        "appid": 1954260,
+        "name": "RhyVerse"
+    },
+    {
+        "appid": 1954300,
+        "name": "Porcupine's Fate"
+    },
+    {
+        "appid": 1954310,
+        "name": "Doomsday"
+    },
+    {
         "appid": 1954330,
         "name": "洪荒五行界"
     },
@@ -33212,6 +33224,10 @@
         "name": "Super Block Crush-超级破坏球"
     },
     {
+        "appid": 2128700,
+        "name": "Squarmation"
+    },
+    {
         "appid": 2128710,
         "name": "Chilljong"
     },
@@ -59889,7 +59905,7 @@
     },
     {
         "appid": 2248250,
-        "name": "听说这里有怪兽"
+        "name": "They Say: Idle Monsters"
     },
     {
         "appid": 2248270,
@@ -83809,7 +83825,7 @@
     },
     {
         "appid": 2358150,
-        "name": "Not Waste Wood"
+        "name": "真男人"
     },
     {
         "appid": 2358170,
@@ -116876,6 +116892,10 @@
         "name": "Pro Shooter VR"
     },
     {
+        "appid": 2511150,
+        "name": "SlopCraft"
+    },
+    {
         "appid": 2511160,
         "name": "Clean-up Squad"
     },
@@ -137706,6 +137726,10 @@
     {
         "appid": 2617870,
         "name": "PSYCHOFINGER"
+    },
+    {
+        "appid": 2617880,
+        "name": "Rhythm & Bills – The Ultimate Music Tycoon"
     },
     {
         "appid": 2617930,
@@ -162117,7 +162141,7 @@
     },
     {
         "appid": 2737000,
-        "name": "PAPERWORKS"
+        "name": "Kandy"
     },
     {
         "appid": 2737030,
@@ -170952,6 +170976,10 @@
         "name": "Spirit Summoner"
     },
     {
+        "appid": 2780300,
+        "name": "SQUEAKSHIFT"
+    },
+    {
         "appid": 2780310,
         "name": "Silicon War:Blitz"
     },
@@ -178458,6 +178486,10 @@
     {
         "appid": 2818980,
         "name": "The Gravedigger"
+    },
+    {
+        "appid": 2818990,
+        "name": "The Dispensary"
     },
     {
         "appid": 2819000,
@@ -197136,6 +197168,10 @@
         "name": "Monster Jam™ Showdown - Spike Unleashed"
     },
     {
+        "appid": 2912330,
+        "name": "Lost Lair"
+    },
+    {
         "appid": 2912420,
         "name": "Too Far 2 Fall"
     },
@@ -199962,41 +199998,5 @@
     {
         "appid": 2927140,
         "name": "The horrible inside"
-    },
-    {
-        "appid": 2927170,
-        "name": "2D Top Racing"
-    },
-    {
-        "appid": 2927200,
-        "name": "Mount & Blade II: Bannerlord - War Sails"
-    },
-    {
-        "appid": 2927260,
-        "name": "Hentai Misuzu"
-    },
-    {
-        "appid": 2927290,
-        "name": "The Adventures of Lily & Leo"
-    },
-    {
-        "appid": 2927310,
-        "name": "Legends Of The Eternal Flame"
-    },
-    {
-        "appid": 2927320,
-        "name": "Touhou Danmaku Maze"
-    },
-    {
-        "appid": 2927330,
-        "name": "Mama's Quesadillaria"
-    },
-    {
-        "appid": 2927380,
-        "name": "Paw Pirates"
-    },
-    {
-        "appid": 2927400,
-        "name": "Final Frost"
     }
 ]
