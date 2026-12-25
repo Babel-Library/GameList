@@ -1,5 +1,17 @@
 [
     {
+        "appid": 2927080,
+        "name": "follow dream"
+    },
+    {
+        "appid": 2927100,
+        "name": "Detective Dana"
+    },
+    {
+        "appid": 2927140,
+        "name": "The horrible inside"
+    },
+    {
         "appid": 2927170,
         "name": "2D Top Racing"
     },
@@ -1554,6 +1566,10 @@
     {
         "appid": 2935030,
         "name": "Horny Kingdom"
+    },
+    {
+        "appid": 2935050,
+        "name": "No Iceberg"
     },
     {
         "appid": 2935120,
@@ -4410,6 +4426,10 @@
     {
         "appid": 2948890,
         "name": "AirFlow: Sky Is The Limit"
+    },
+    {
+        "appid": 2948900,
+        "name": "Aveyrin"
     },
     {
         "appid": 2948920,
@@ -24396,6 +24416,10 @@
         "name": "Little Hero Adventure"
     },
     {
+        "appid": 3049100,
+        "name": "Project Zero"
+    },
+    {
         "appid": 3049110,
         "name": "The Father's Story"
     },
@@ -42696,6 +42720,10 @@
         "name": "Lap of the Gods: A Visual Novel"
     },
     {
+        "appid": 3138260,
+        "name": "Murky Motives"
+    },
+    {
         "appid": 3138270,
         "name": "STUX.net"
     },
@@ -44074,10 +44102,6 @@
     {
         "appid": 3145370,
         "name": "Muffles' Life Sentence: Definitive Edition"
-    },
-    {
-        "appid": 3145430,
-        "name": "アッシュエコーズ"
     },
     {
         "appid": 3145440,
@@ -129504,6 +129528,10 @@
         "name": "Color-A-Cube - Farm Animal Pack #1"
     },
     {
+        "appid": 3587190,
+        "name": "EnergyPlanstation"
+    },
+    {
         "appid": 3587200,
         "name": "PARTY Basketball!"
     },
@@ -133061,7 +133089,7 @@
     },
     {
         "appid": 3604580,
-        "name": "The Light Of Vertical"
+        "name": "The Light of Vertical"
     },
     {
         "appid": 3604600,
@@ -138990,6 +139018,10 @@
     {
         "appid": 3634340,
         "name": "吾皇万岁"
+    },
+    {
+        "appid": 3634360,
+        "name": "Crimson Business"
     },
     {
         "appid": 3634370,
@@ -178464,6 +178496,10 @@
         "name": "ASTROBURROW"
     },
     {
+        "appid": 3845040,
+        "name": "Monster Garden"
+    },
+    {
         "appid": 3845050,
         "name": "Not The End"
     },
@@ -199962,41 +199998,5 @@
     {
         "appid": 3949080,
         "name": "These Are Them"
-    },
-    {
-        "appid": 3949120,
-        "name": "Connect Quest"
-    },
-    {
-        "appid": 3949170,
-        "name": "你好晚安公寓"
-    },
-    {
-        "appid": 3949180,
-        "name": "Splood"
-    },
-    {
-        "appid": 3949190,
-        "name": "Melted Valor"
-    },
-    {
-        "appid": 3949200,
-        "name": "Diving Bear"
-    },
-    {
-        "appid": 3949210,
-        "name": "Creature Evolution"
-    },
-    {
-        "appid": 3949220,
-        "name": "Patch Hero"
-    },
-    {
-        "appid": 3949260,
-        "name": "Alt Tab Toolkit - Power Tools"
-    },
-    {
-        "appid": 3949270,
-        "name": "Vanguard Princess Mobile"
     }
 ]

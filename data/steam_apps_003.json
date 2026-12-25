@@ -1,5 +1,9 @@
 [
     {
+        "appid": 1954250,
+        "name": "Dragon's Dilemma"
+    },
+    {
         "appid": 1954260,
         "name": "RhyVerse"
     },
@@ -92562,6 +92566,10 @@
     {
         "appid": 2395410,
         "name": "Sol: Last Light"
+    },
+    {
+        "appid": 2395440,
+        "name": "HYPER FLIGHT"
     },
     {
         "appid": 2395450,
@@ -188492,6 +188500,10 @@
         "name": "Card Survival: Fantasy Forest"
     },
     {
+        "appid": 2868870,
+        "name": "Gravel & Gravity"
+    },
+    {
         "appid": 2868920,
         "name": "Loot Goblins"
     },
@@ -199986,17 +199998,5 @@
     {
         "appid": 2927070,
         "name": "Meowstery of a Growing Aurora"
-    },
-    {
-        "appid": 2927080,
-        "name": "follow dream"
-    },
-    {
-        "appid": 2927100,
-        "name": "Detective Dana"
-    },
-    {
-        "appid": 2927140,
-        "name": "The horrible inside"
     }
 ]

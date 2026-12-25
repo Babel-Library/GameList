@@ -1,5 +1,41 @@
 [
     {
+        "appid": 3949120,
+        "name": "Connect Quest"
+    },
+    {
+        "appid": 3949170,
+        "name": "你好晚安公寓"
+    },
+    {
+        "appid": 3949180,
+        "name": "Splood"
+    },
+    {
+        "appid": 3949190,
+        "name": "Melted Valor"
+    },
+    {
+        "appid": 3949200,
+        "name": "Diving Bear"
+    },
+    {
+        "appid": 3949210,
+        "name": "Creature Evolution"
+    },
+    {
+        "appid": 3949220,
+        "name": "Patch Hero"
+    },
+    {
+        "appid": 3949260,
+        "name": "Alt Tab Toolkit - Power Tools"
+    },
+    {
+        "appid": 3949270,
+        "name": "Vanguard Princess Mobile"
+    },
+    {
         "appid": 3949280,
         "name": "Machiavelli"
     },
@@ -11958,6 +11994,10 @@
     {
         "appid": 4011630,
         "name": "Not My Base!"
+    },
+    {
+        "appid": 4011660,
+        "name": "Kül ve Taç"
     },
     {
         "appid": 4011700,
@@ -34196,6 +34236,10 @@
         "name": "Mega Load On"
     },
     {
+        "appid": 4134540,
+        "name": "Prehistoric Haven"
+    },
+    {
         "appid": 4134570,
         "name": "Raptor Evolution: Vectoraptor"
     },
@@ -39048,6 +39092,10 @@
         "name": "Your Canvas"
     },
     {
+        "appid": 4160040,
+        "name": "萌学亜電"
+    },
+    {
         "appid": 4160050,
         "name": "CircuitGig"
     },
@@ -40438,6 +40486,10 @@
     {
         "appid": 4167350,
         "name": "Little Desktop Runner"
+    },
+    {
+        "appid": 4167390,
+        "name": "We Joined a Cult"
     },
     {
         "appid": 4167440,
@@ -69608,6 +69660,10 @@
         "name": "Gladiotron"
     },
     {
+        "appid": 4316790,
+        "name": "Bindled"
+    },
+    {
         "appid": 4316820,
         "name": "Motioncade"
     },
@@ -94568,6 +94624,10 @@
         "name": "Fun Park Simulator"
     },
     {
+        "appid": 4460370,
+        "name": "Super Maid Café™: After Hours"
+    },
+    {
         "appid": 4460380,
         "name": "Southfield Manor"
     },
@@ -118036,6 +118096,10 @@
         "name": "Terrastone"
     },
     {
+        "appid": 4583470,
+        "name": "Brannsburrow: Tails from the Den | Live as a fox!"
+    },
+    {
         "appid": 4583500,
         "name": "MagFighter - Skin Pack 1"
     },
@@ -133204,6 +133268,10 @@
         "name": "Theorycraft: Raiding Guild Simulator"
     },
     {
+        "appid": 4670320,
+        "name": "KAKA GO!"
+    },
+    {
         "appid": 4670330,
         "name": "Case: Nightraid"
     },
@@ -146716,6 +146784,10 @@
         "name": "Medieval Fantasy"
     },
     {
+        "appid": 4750250,
+        "name": "Gloomward"
+    },
+    {
         "appid": 4750280,
         "name": "Ninehells Ch 2"
     },
@@ -149302,10 +149374,6 @@
     {
         "appid": 4766820,
         "name": "Pandora's Arcade"
-    },
-    {
-        "appid": 4766830,
-        "name": "Attack on Titan 3 / A.O.T. 3 - Character Customization: Wings of Freedom Hoodie"
     },
     {
         "appid": 4766870,
@@ -155456,6 +155524,10 @@
         "name": "Mecha Wars: Kitbash Rebuilt"
     },
     {
+        "appid": 4804200,
+        "name": "廃棄神譚"
+    },
+    {
         "appid": 4804220,
         "name": "Rust of New York"
     },
@@ -157076,6 +157148,10 @@
         "name": "Cat a Photo"
     },
     {
+        "appid": 4814470,
+        "name": "Estotiland: Regatta"
+    },
+    {
         "appid": 4814480,
         "name": "Columbine"
     },
@@ -157221,7 +157297,7 @@
     },
     {
         "appid": 4815450,
-        "name": "Shoji Flow"
+        "name": "Shoji Flow – Window Manager"
     },
     {
         "appid": 4815530,
@@ -165970,6 +166046,10 @@
     {
         "appid": 4860040,
         "name": "RPG Developer Bakin LowPoly Pixel Knight"
+    },
+    {
+        "appid": 4860060,
+        "name": "FARR BEYOND"
     },
     {
         "appid": 4860070,
@@ -190908,6 +190988,10 @@
         "name": "职场判官"
     },
     {
+        "appid": 4991320,
+        "name": "ETCH: Tower Defense"
+    },
+    {
         "appid": 4991330,
         "name": "OVERHEAT"
     },
@@ -199914,89 +199998,5 @@
     {
         "appid": 5040230,
         "name": "摆烂大学生会遇到废物神"
-    },
-    {
-        "appid": 5040240,
-        "name": "Rampartloom: PvP Tower Defense"
-    },
-    {
-        "appid": 5040250,
-        "name": "Construct Zero"
-    },
-    {
-        "appid": 5040280,
-        "name": "Orbion Online"
-    },
-    {
-        "appid": 5040290,
-        "name": "LiTER"
-    },
-    {
-        "appid": 5040300,
-        "name": "Blargle and the Quest for the Nothing Burger"
-    },
-    {
-        "appid": 5040330,
-        "name": "Life Snake"
-    },
-    {
-        "appid": 5040390,
-        "name": "GemSlasher"
-    },
-    {
-        "appid": 5040400,
-        "name": "Road to Millionaire – Investing"
-    },
-    {
-        "appid": 5040450,
-        "name": "CydonMan"
-    },
-    {
-        "appid": 5040510,
-        "name": "In Silent Walls : Inside The House"
-    },
-    {
-        "appid": 5040520,
-        "name": "memory cafe"
-    },
-    {
-        "appid": 5040570,
-        "name": "Pocket Studio Desktop Companion"
-    },
-    {
-        "appid": 5040580,
-        "name": "おやすみ冒険隊-ボクと最後の夏休み-"
-    },
-    {
-        "appid": 5040590,
-        "name": "NULL FACTORY Survival Horror"
-    },
-    {
-        "appid": 5040600,
-        "name": "Relaxation Massage Studio"
-    },
-    {
-        "appid": 5040610,
-        "name": "Moon Swarm"
-    },
-    {
-        "appid": 5040640,
-        "name": "Next Level: Tower Defense"
-    },
-    {
-        "appid": 5040660,
-        "name": "策马三国志"
-    },
-    {
-        "appid": 5040670,
-        "name": "Monster Girl Invasion RPG - Part 2"
-    },
-    {
-        "appid": 5040680,
-        "name": "Spacejunk"
-    },
-    {
-        "appid": 5040690,
-        "name": "GridEnergy"
     }
 ]
