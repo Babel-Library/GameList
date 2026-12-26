@@ -1,5 +1,29 @@
 [
     {
+        "appid": 3948980,
+        "name": "Age of Damnation"
+    },
+    {
+        "appid": 3949000,
+        "name": "Incralife"
+    },
+    {
+        "appid": 3949030,
+        "name": "LeapTerra"
+    },
+    {
+        "appid": 3949040,
+        "name": "RV There Yet?"
+    },
+    {
+        "appid": 3949060,
+        "name": "Astro Industry Wars"
+    },
+    {
+        "appid": 3949080,
+        "name": "These Are Them"
+    },
+    {
         "appid": 3949120,
         "name": "Connect Quest"
     },
@@ -75504,6 +75528,10 @@
         "name": "Super Robot Survivors"
     },
     {
+        "appid": 4351320,
+        "name": "Elinia & Mimi ~Women Who Dress Up and Men Who Get Attacked~"
+    },
+    {
         "appid": 4351330,
         "name": "The Larcenist"
     },
@@ -132449,7 +132477,7 @@
     },
     {
         "appid": 4665510,
-        "name": "HarvestCo."
+        "name": "Holy Crop!"
     },
     {
         "appid": 4665540,
@@ -142380,6 +142408,10 @@
         "name": "Aethelgard - 1,000 Astralite Pack"
     },
     {
+        "appid": 4724510,
+        "name": "E.C.H.O."
+    },
+    {
         "appid": 4724530,
         "name": "Aethelgard - 5,500 Astralite Pack"
     },
@@ -145930,6 +145962,10 @@
     {
         "appid": 4745100,
         "name": "Devolution Duel"
+    },
+    {
+        "appid": 4745130,
+        "name": "At Your Earliest Convenience"
     },
     {
         "appid": 4745170,
@@ -180688,6 +180724,10 @@
         "name": "KAREI - ENDLESS DEATH MATCH"
     },
     {
+        "appid": 4937330,
+        "name": "Caribbean Chaos"
+    },
+    {
         "appid": 4937340,
         "name": "Boobs & Hexes"
     },
@@ -185656,6 +185696,10 @@
         "name": "Pass the Blunt"
     },
     {
+        "appid": 4962470,
+        "name": "Calendar Crunch"
+    },
+    {
         "appid": 4962480,
         "name": "THE DOUBLE - CHAPTER 2"
     },
@@ -188286,6 +188330,10 @@
     {
         "appid": 4976700,
         "name": "Chill Wizard"
+    },
+    {
+        "appid": 4976720,
+        "name": "Out of Service"
     },
     {
         "appid": 4976750,
@@ -199950,53 +199998,5 @@
     {
         "appid": 5040080,
         "name": "DOA6LR Nyotengu Enigmatic Tengu Princess: Silver Plate"
-    },
-    {
-        "appid": 5040090,
-        "name": "DOA6LR Nyotengu Enigmatic Tengu Princess: Ruby Plate"
-    },
-    {
-        "appid": 5040100,
-        "name": "DOA6LR Nyotengu Enigmatic Tengu Princess: Golden Plate"
-    },
-    {
-        "appid": 5040110,
-        "name": "DOA6LR Nyotengu Enigmatic Tengu Princess: Onyx Plate"
-    },
-    {
-        "appid": 5040120,
-        "name": "方舟天劫：幸存者"
-    },
-    {
-        "appid": 5040130,
-        "name": "Sluggernauts"
-    },
-    {
-        "appid": 5040160,
-        "name": "Ruinbloom"
-    },
-    {
-        "appid": 5040170,
-        "name": "Cat Smash"
-    },
-    {
-        "appid": 5040180,
-        "name": "Proyecto Jacky - Supporter Pack"
-    },
-    {
-        "appid": 5040200,
-        "name": "Desktop Mate 弦巻マキ DLC"
-    },
-    {
-        "appid": 5040210,
-        "name": "Desktop Mate 宮舞モカ DLC"
-    },
-    {
-        "appid": 5040220,
-        "name": "HoloCozy"
-    },
-    {
-        "appid": 5040230,
-        "name": "摆烂大学生会遇到废物神"
     }
 ]

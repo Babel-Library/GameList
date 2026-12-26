@@ -1,5 +1,9 @@
 [
     {
+        "appid": 2927070,
+        "name": "Meowstery of a Growing Aurora"
+    },
+    {
         "appid": 2927080,
         "name": "follow dream"
     },
@@ -7442,6 +7446,10 @@
     {
         "appid": 2962780,
         "name": "BeastLink"
+    },
+    {
+        "appid": 2962790,
+        "name": "Yambify"
     },
     {
         "appid": 2962810,
@@ -30500,6 +30508,10 @@
         "name": "Spammerina"
     },
     {
+        "appid": 3077940,
+        "name": "Elden Brother"
+    },
+    {
         "appid": 3077950,
         "name": "INGRISS"
     },
@@ -34226,6 +34238,10 @@
     {
         "appid": 3096230,
         "name": "DOGENSTEIN"
+    },
+    {
+        "appid": 3096250,
+        "name": "WasteLands VR"
     },
     {
         "appid": 3096260,
@@ -55240,6 +55256,10 @@
         "name": "VoiceHealer"
     },
     {
+        "appid": 3201490,
+        "name": "BUB"
+    },
+    {
         "appid": 3201530,
         "name": "巴哈姆特1-REMAKE(BAHAMUT1-REMAKE)"
     },
@@ -59481,7 +59501,7 @@
     },
     {
         "appid": 3223470,
-        "name": "Conquero : Rise or Kneel"
+        "name": "Conquero: Rise or Kneel"
     },
     {
         "appid": 3223480,
@@ -59693,7 +59713,7 @@
     },
     {
         "appid": 3224800,
-        "name": "Reckfell"
+        "name": "Maralys"
     },
     {
         "appid": 3224810,
@@ -152781,7 +152801,7 @@
     },
     {
         "appid": 3705410,
-        "name": "Hundredfold: Hero's Ascent"
+        "name": "Fall for Me!"
     },
     {
         "appid": 3705430,
@@ -192016,6 +192036,10 @@
         "name": "Lustborn - Latex & Lace Outfit Pack"
     },
     {
+        "appid": 3910240,
+        "name": "Fantasy Odyssey"
+    },
+    {
         "appid": 3910270,
         "name": "Claymo"
     },
@@ -199974,29 +199998,5 @@
     {
         "appid": 3948970,
         "name": "Space Salvage: Ship Happens"
-    },
-    {
-        "appid": 3948980,
-        "name": "Age of Damnation"
-    },
-    {
-        "appid": 3949000,
-        "name": "Incralife"
-    },
-    {
-        "appid": 3949030,
-        "name": "LeapTerra"
-    },
-    {
-        "appid": 3949040,
-        "name": "RV There Yet?"
-    },
-    {
-        "appid": 3949060,
-        "name": "Astro Industry Wars"
-    },
-    {
-        "appid": 3949080,
-        "name": "These Are Them"
     }
 ]
